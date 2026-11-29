@@ -31,6 +31,7 @@ from handover.visibility.compare import compare
 from handover.visibility.consensus import rank
 from handover.visibility.engines import Engine, engines_from_env
 from handover.visibility.google import PLACES_EST_USD, GoogleSnapshot, load_snapshot, places_search
+from handover.visibility.presence import fetch_texts, presence, retrieval_set
 from handover.visibility.questions import QUESTIONS
 from handover.visibility.questions import Query as LabQuery
 from handover.visibility.run import ask_one
@@ -77,6 +78,7 @@ class SearchService:
         self._cache: dict[str, tuple[float, dict[str, Any]]] = {}
         self._ip_live: dict[str, tuple[str, int]] = {}  # ip -> (day, count)
         self._google: dict[str, tuple[float, GoogleSnapshot | None]] = {}
+        self._texts: dict[str, tuple[float, str | None]] = {}  # cited page text, a day
         self.budget = DailyBudget(Decimal(os.environ.get("MEERADA_SEARCH_DAILY_USD", "5")))
         self.engines: list[Engine] = []
         self.skipped: dict[str, str] = {}
@@ -145,6 +147,24 @@ class SearchService:
             return None
         self.budget.record(PLACES_EST_USD)
         return snap
+
+    def presence_for(self, q: str, business: str, website: str, phone: str) -> dict[str, Any]:
+        """Where the business is, and is not, among the pages the engines cite for the
+        measured question closest to ``q``. Page texts are cached for a day."""
+        lq = self.lab_match(normalize(q))
+        if lq is None:
+            return {"source": "unavailable", "reason": "not a measured question yet"}
+        answers = [a for a in self.state().answers if a.query_id == lq.id and not a.error]
+        urls = [u for u, _, _ in retrieval_set(answers)]
+        now = time.time()
+        stale = [u for u in urls if u not in self._texts or now - self._texts[u][0] > 86400]
+        if stale:
+            for u, t in fetch_texts(stale).items():
+                self._texts[u] = (now, t)
+        texts = {u: self._texts[u][1] for u in urls if u in self._texts}
+        snap = load_snapshot(lq.id) or self.published_snapshot(lq.id)
+        report = presence(business, [], website, phone, answers, snap, texts=texts, query_id=lq.id)
+        return {"source": "lab", "matched": lq.id, "query": lq.text, **report.as_dict()}
 
     # ---- live -------------------------------------------------------------------
     def _allow_live(self, ip: str) -> bool:
@@ -239,6 +259,15 @@ def mount_search(app: FastAPI, service: SearchService | None = None) -> SearchSe
         if not re.match(r"^(https?://)?[\w.-]+\.[a-z]{2,}", url, re.I):
             raise HTTPException(400, "not a site")
         return audit(url, name).as_dict()
+
+    @router.get("/presence")
+    def presence_route(
+        q: str = Query(..., min_length=2, max_length=200),
+        business: str = Query(..., min_length=1, max_length=120),
+        website: str = "",
+        phone: str = "",
+    ) -> dict[str, Any]:
+        return svc.presence_for(q, business, website, phone)
 
     @router.get("/status")
     def status() -> dict[str, Any]:

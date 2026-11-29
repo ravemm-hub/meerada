@@ -83,8 +83,13 @@
     }).join('');
     var engines = Object.keys(d.engines || {}).map(function(e){ return (labels[e]||e)+' ×'+d.engines[e]; }).join(', ');
     var errs = d.errors && Object.keys(d.errors).length ? '<div class="s">Not answering right now: '+Object.keys(d.errors).join(', ')+'</div>' : '';
+    var byEngine = Object.keys(d.engines || {}).map(function(e){
+      var mine = (d.results || []).filter(function(r){ return r.engines && r.engines[e] && r.engines[e].named > 0; }).sort(function(a, b){ return (b.engines[e].named - a.engines[e].named) || ((a.engines[e].best_position || 99) - (b.engines[e].best_position || 99)); }).slice(0, 6);
+      return '<div class="eng-col"><h3>'+esc(labels[e]||e)+' <span class="s">'+d.engines[e]+' answers</span></h3><ol>'+(mine.map(function(r){ return '<li>'+esc(r.name)+' <span class="s">'+r.engines[e].named+'/'+r.engines[e].runs+'</span></li>'; }).join('') || '<li class="s">named no specific option</li>')+'</ol></div>';
+    }).join('');
+    var engineBlock = byEngine ? '<div class="byengine"><h2>Each engine on its own</h2><div class="eng-grid">'+byEngine+'</div></div>' : '';
     $('out').innerHTML = '<h2'+rtl+'>'+esc(d.query || d.text)+'</h2><div class="meta">'+esc(note)+' · '+(d.runs||0)+' answers · '+esc(engines)+(d.last_asked ? ' · last asked '+esc(String(d.last_asked).slice(0,10)) : '')+(d.matched ? ' · <a href="s/'+esc(d.matched)+'.html">permanent page</a>' : '')+'</div>'+errs
-      + '<div class="cols"><div class="col ai"><h2>What the AI engines show</h2><ol class="results"'+rtl+'>'+(rows || '<li class="none">The engines named no specific option for this question.</li>')+'</ol></div>'+googleCol(d)+'</div>'+gapBlock(d);
+      + '<div class="cols"><div class="col ai"><h2>What the AI engines show</h2><ol class="results"'+rtl+'>'+(rows || '<li class="none">The engines named no specific option for this question.</li>')+'</ol></div>'+googleCol(d)+'</div>'+engineBlock+gapBlock(d);
     $('claim').style.display = '';
     $('claimTitle').textContent = rows ? 'Is your business here?' : 'Your business is not here — nobody is.';
     $('status').textContent = '';

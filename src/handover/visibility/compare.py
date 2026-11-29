@@ -43,6 +43,8 @@ def same_business(a: str, b: str, ignore: frozenset[str] = GENERIC) -> bool:
     shared_b = {y for y in tb if any(words_match(x, y) for x in ta)}
     if not shared_a:
         return False
+    if len(shared_a) == 1 and len(next(iter(shared_a))) < 3:
+        return False  # one short shared word proves nothing
     if shared_a == ta or shared_b == tb:
         return True
     return len(shared_a) / min(len(ta), len(tb)) >= 0.6

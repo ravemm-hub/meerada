@@ -136,14 +136,18 @@ def pages_cmd(
 def gap_cmd(
     state: Annotated[str, typer.Option("--state")] = "visibility_state.json",
     out: Annotated[str, typer.Option("--out")] = "site/gap",
+    no_fetch: Annotated[bool, typer.Option("--no-fetch")] = False,
 ) -> None:
     """Build the public gap page for every business Google lists that the engines rarely name."""
     from pathlib import Path
 
+    from handover.visibility.audit import http_get
     from handover.visibility.gap import build_gap_pages
     from handover.visibility.state import load_state
 
-    written = build_gap_pages(load_state(Path(state)), Path(out))
+    written = build_gap_pages(
+        load_state(Path(state)), Path(out), fetch=None if no_fetch else http_get
+    )
     typer.echo(f"wrote {len(written)} files to {out}")
 
 

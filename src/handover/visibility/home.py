@@ -187,7 +187,7 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 .engines{display:grid;gap:.35rem;margin-top:1rem}
 .eng{display:flex;justify-content:space-between;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.86rem}
 .eng .st{font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted)}.eng.done .st{color:var(--good)}.eng.hit .st{color:var(--good);font-weight:600}.eng.miss .st{color:var(--bad)}.eng.na{opacity:.5}
-.res{margin-top:1rem;display:none}.res .big{font-family:Archivo,system-ui;font-weight:900;font-size:1.7rem;letter-spacing:-.02em}.res .big.bad{color:var(--bad)}.res .big.good{color:var(--good)}
+.res{margin-top:1rem;display:none}.fixbox{margin-top:.9rem;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-size:.9rem}.fixbox .k{font-family:"IBM Plex Mono",monospace;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}.res .big{font-family:Archivo,system-ui;font-weight:900;font-size:1.7rem;letter-spacing:-.02em}.res .big.bad{color:var(--bad)}.res .big.good{color:var(--good)}
 /* how + plan */
 .steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1rem 0}
 .steps4>div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;font-size:.88rem;color:var(--muted)}.steps4 b{display:block;font-family:Archivo,system-ui;color:var(--text);margin-bottom:.3rem;font-size:.95rem}.steps4 b i{font-style:normal;color:var(--teal);margin-right:.4rem}
@@ -308,6 +308,15 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
       html += '<p><a class="cta" href="#claim">Start the free month for ' + esc(biz) + ' →</a></p>';
       $('res').innerHTML = html; $('res').style.display = 'block';
       var sf = $('sf'); sf.business.value = biz; sf.website.value = site || ''; sf.q.value = q;
+      if (d && d.matched) {
+        var fixBox = document.createElement('div'); fixBox.className = 'fixbox'; fixBox.innerHTML = '<span class="spin"></span>reading the pages the engines cite for this question…'; $('res').appendChild(fixBox);
+        fetch(API + '/presence?q=' + encodeURIComponent(q) + '&business=' + encodeURIComponent(biz) + '&website=' + encodeURIComponent(site || '')).then(function(r){ return r.json(); }).then(function(p){
+          if (!p || !p.pages) { fixBox.remove(); return; }
+          var maps = p.google_maps_rank ? 'listed #' + p.google_maps_rank : 'not in the recorded list';
+          var fix = (p.fix_first || []).map(function(f){ return '<li><b>' + esc(f.host) + '</b> <span class="s">cited ' + f.weight + 'x</span> — ' + esc(f.action) + '</li>'; }).join('');
+          fixBox.innerHTML = '<div class="k">Where the engines read for this question</div><div><b>' + esc(biz) + '</b> is on ' + p.present_on + ' of ' + p.checked + ' pages the engines cite · Google Maps: ' + maps + '.</div>' + (fix ? '<div class="k" style="margin-top:.5rem">Fix first</div><ol class="steps">' + fix + '</ol>' : '<div class="s">Present on every page we could read.</div>');
+        }).catch(function(){ fixBox.remove(); });
+      }
     });
   });
   $('sf').addEventListener('submit', function(e){

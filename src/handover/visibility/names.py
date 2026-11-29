@@ -31,6 +31,17 @@ GENERIC = frozenset(
         "beauty cosmetics nails de da do das la le el il "
         "london nyc new york city tel aviv tlv manhattan brooklyn soho israel haifa jerusalem "
         "lisbon lisboa chiado baixa alfama belem bairro alto avenida liberdade rome roma "
+        # the professional set: forms, verticals and cities
+        "real estate realty brokerage broker brokers commercial property properties "
+        "school schools international academy college education fertility ivf reproductive "
+        "reproduction implants implant law legal solicitors solicitor attorneys barristers "
+        "chambers immigration visa visas wealth management financial advisers advisors "
+        "advisory planners "
+        "planner capital partners private bank banking executive search recruitment recruiting "
+        "talent headhunting staffing dermatology dermatologist skin laser aesthetic aesthetics "
+        "medical praxis praxisklinik klinik klinikum cabinet dentaire implantologie consultants "
+        "consulting associates services solutions md pte gmbh sarl llp pllc pc ag plc limited "
+        "berlin paris amsterdam madrid dubai singapore toronto sydney "
         # Hebrew: the same, as Google Business Profiles write them
         "אינסטלטור אינסטלטורים אינסטלציה שרברב שירותי שרותי פתרונות חשמל חשמלאי חשמלאים "
         "מוסמך חירום שעות ביממה מרפאת מרפאה רופא רופאת שיניים לרפואת דר עו עורך עורכי דין משרד "

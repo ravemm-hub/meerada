@@ -23,9 +23,11 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
+from handover.visibility.audit import Fetch, http_get
 from handover.visibility.compare import compare
 from handover.visibility.consensus import rank
 from handover.visibility.google import DATA_DIR, load_snapshot
+from handover.visibility.presence import fetch_texts, presence, retrieval_set
 from handover.visibility.questions import QUESTIONS, Query
 from handover.visibility.state import State
 
@@ -68,6 +70,37 @@ def _chips(engines: dict[str, Any], labels: dict[str, str], runs_by_engine: dict
     return "".join(out)
 
 
+def render_presence(pres: dict[str, Any] | None) -> str:
+    """Where the engines read for this question, and whether this business is there."""
+    if not pres or not pres.get("pages"):
+        return ""
+    rows = []
+    for p in pres["pages"]:
+        if p["present"] is None:
+            mark, cls, txt = "?", "na", "page could not be read"
+        elif p["present"]:
+            mark, cls, txt = "✓", "ok", p["evidence"]
+        else:
+            mark, cls, txt = "✗", "err", p["action"]
+        rows.append(
+            f'<li><div class="rank {cls}">{mark}</div><div class="body"><div class="name">{escape(p["host"])} <span class="s">cited {p["weight"]}x</span></div><div class="src">{escape(txt)}</div></div></li>'
+        )
+    fix = pres.get("fix_first") or []
+    first = (
+        "<ol class='steps'>"
+        + "".join(f"<li><b>{escape(f['host'])}</b> — {escape(f['action'])}</li>" for f in fix)
+        + "</ol>"
+        if fix
+        else "<p class='s'>Present on every page we could read. The remaining work is on your own site and listing.</p>"
+    )
+    maps = pres.get("google_maps_rank")
+    return (
+        f'<div class="gap"><h2>Where the engines read for this question — and where you are</h2>'
+        f'<p class="s">Google Maps: {("listed #" + str(maps)) if maps else "not in the recorded list"} · present on {pres["present_on"]} of {pres["checked"]} pages we could read.</p>'
+        f'<ol class="results presence">{"".join(rows)}</ol><h2>Fix first</h2>{first}</div>'
+    )
+
+
 def render_gap_page(
     q: Query,
     row: dict[str, Any],
@@ -75,6 +108,7 @@ def render_gap_page(
     cmp: dict[str, Any],
     hosts: list[tuple[str, int]],
     slug: str,
+    pres: dict[str, Any] | None = None,
 ) -> str:
     name = row["name"]
     named, runs = int(row.get("named_runs", 0)), int(row.get("runs") or ranking["runs"])
@@ -133,6 +167,7 @@ def render_gap_page(
 <div class="chips">{_chips(engines, ranking["engine_labels"], ranking["engines"])}</div>
 <div class="gap"><h2>Who the engines name instead</h2><ol class="results">{instead or '<li class="none">No option named by any engine yet.</li>'}</ol>
 <p>For this question the engines cited: {reads}. A business that is not on those pages is not in the answer, however well it ranks on Google.</p></div>
+{render_presence(pres)}
 <div class="lift"><div class="lift-head"><b>What closes the gap, in order</b></div><div class="bar-note">{bar}</div><ol class="steps">{steps}</ol>
 <a class="cta" href="{cta}">Start a free pilot for {escape(name)} →</a>
 <p class="s">One month, no card. Meerada publishes a factual entity page in English and the local language, checks the pages the engines cite for this question, sends the fix list, and re-measures every week. The before/after is published only with your permission.</p></div>
@@ -142,7 +177,11 @@ def render_gap_page(
 
 
 def build_gap_pages(
-    state: State, out_dir: Path, queries: tuple[Query, ...] = QUESTIONS, google_dir: Path = DATA_DIR
+    state: State,
+    out_dir: Path,
+    queries: tuple[Query, ...] = QUESTIONS,
+    google_dir: Path = DATA_DIR,
+    fetch: Fetch | None = http_get,
 ) -> list[Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
     by_query: dict[str, list[Any]] = {}
@@ -160,11 +199,26 @@ def build_gap_pages(
         if not cmp:
             continue
         hosts = cited_hosts(answers)
+        texts = fetch_texts([u for u, _, _ in retrieval_set(answers)], fetch) if fetch else None
         for row in sorted(cmp["google_only"] + cmp["both"], key=lambda r: r["google_rank"]):
             key = next((g.key for g in snap.results if g.name == row["name"]), row["name"])
             slug = slug_for(row["name"], q.id, key)
+            pres = (
+                presence(
+                    row["name"],
+                    [],
+                    row.get("website") or "",
+                    "",
+                    answers,
+                    snap,
+                    texts=texts,
+                    query_id=q.id,
+                ).as_dict()
+                if texts is not None
+                else None
+            )
             (out_dir / f"{slug}.html").write_text(
-                render_gap_page(q, row, ranking, cmp, hosts, slug), encoding="utf-8"
+                render_gap_page(q, row, ranking, cmp, hosts, slug, pres), encoding="utf-8"
             )
             written.append(out_dir / f"{slug}.html")
             leads.append(

@@ -1,5 +1,7 @@
 """Gap pages (public lead pages) and the outreach drafts, on fixtures only."""
 
+# ruff: noqa: E501
+
 from __future__ import annotations
 
 import json
@@ -131,3 +133,35 @@ def test_outreach_drafts_use_measured_numbers(tmp_path: Path) -> None:
     text = written[0].read_text(encoding="utf-8")
     assert "named 1 times (chatgpt 1/2, claude 0/1)" in text and "meerada.app/gap/" in text
     assert "one-time message" in text and "פנייה חד-פעמית" in text and "149 ₪" in text
+
+
+def test_gap_page_shows_presence_when_pages_are_fetched(tmp_path: Path) -> None:
+    def fetch(url: str) -> tuple[int, dict[str, str], str]:
+        return (
+            200,
+            {},
+            "<html><body>Best electricians: Asher Electric and Jacob electrician Tel Aviv 24 hours</body></html>",
+        )
+
+    st = _state()
+    st.answers[0].citations.append("https://easy.co.il/electricians")
+    out = tmp_path / "gap"
+    gdir = _snapshot(tmp_path)
+    build_gap_pages(st, out, (Q,), gdir, fetch=fetch)
+    leads = json.loads((out / "leads.json").read_text(encoding="utf-8"))["leads"]
+    by_name = {r["business"]: r for r in leads}
+    jacob = (out / f"{by_name['Jacob electrician Tel Aviv 24 hours']['slug']}.html").read_text(
+        encoding="utf-8"
+    )
+    assert (
+        "Where the engines read for this question" in jacob
+        and "easy.co.il" in jacob
+        and "present on 3 of 3" in jacob
+    )
+    amnon = (out / f"{by_name['אמנון חשמל']['slug']}.html").read_text(encoding="utf-8")
+    assert "Fix first" in amnon and "Claim the easy.co.il listing" in amnon
+    quiet = tmp_path / "gap2"
+    build_gap_pages(st, quiet, (Q,), gdir, fetch=None)
+    assert "Where the engines read" not in (
+        quiet / f"{by_name['אמנון חשמל']['slug']}.html"
+    ).read_text(encoding="utf-8")
