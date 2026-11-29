@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T15:47:02.199675+00:00",
+ "generated_at": "2026-11-29T15:48:28.426533+00:00",
  "method": {
-  "queries": 138,
+  "queries": 218,
   "intents": [
    {
     "intent": "local",
@@ -37,19 +37,32 @@
     "intent": "ecommerce",
     "label": "Online shops",
     "n": 9
+   },
+   {
+    "intent": "pro",
+    "label": "Professional services",
+    "n": 80
    }
   ],
   "cities": [
+   "Amsterdam",
+   "Berlin",
+   "Dubai",
    "Eilat",
    "Haifa",
    "Israel",
    "Jerusalem",
    "Lisbon",
    "London",
+   "Madrid",
    "New York",
    "New York City",
+   "Paris",
    "Rome",
+   "Singapore",
+   "Sydney",
    "Tel Aviv",
+   "Toronto",
    "the UK",
    "the US"
   ],
@@ -59,13 +72,17 @@
    "cleaning",
    "coffee",
    "cpa",
+   "cre",
    "crm",
    "dataonline",
    "dentist",
+   "derm",
    "driving",
    "electrician",
    "emailmkt",
    "espresso",
+   "exec",
+   "fertility",
    "florist",
    "flowers",
    "groomer",
@@ -73,6 +90,8 @@
    "hair",
    "headphones",
    "hotel",
+   "immigration",
+   "implants",
    "invoicing",
    "italian",
    "lawyer",
@@ -91,8 +110,10 @@
    "robovac",
    "runninggear",
    "runshoes",
+   "school",
    "stroller",
    "trainer",
+   "wealth",
    "webagency",
    "yoga"
   ],
@@ -106,6 +127,98 @@
    "engine": "chatgpt",
    "label": "ChatGPT (web search)",
    "model": "gpt-4.1-mini",
+   "asked": 65,
+   "errors": 0,
+   "last_error": null,
+   "named_rate": {
+    "value": 1.0,
+    "n": 65,
+    "ci_low": 0.9441965323292892,
+    "ci_high": 1.0
+   },
+   "searched_rate": {
+    "value": 0.9846153846153847,
+    "n": 65,
+    "ci_low": 0.9178652058620286,
+    "ci_high": 0.9972791254725134
+   },
+   "names_per_answer": {
+    "value": 5.861538461538461,
+    "n": 65
+   },
+   "distinct_names": 371,
+   "total_mentions": 381,
+   "cited_per_answer": {
+    "value": 6.846153846153846,
+    "n": 65
+   },
+   "sources": [
+    {
+     "family": "Google",
+     "count": 268,
+     "share": 0.6022471910112359
+    },
+    {
+     "family": "Business sites",
+     "count": 166,
+     "share": 0.37303370786516854
+    },
+    {
+     "family": "Reviews & directories",
+     "count": 5,
+     "share": 0.011235955056179775
+    },
+    {
+     "family": "Social",
+     "count": 5,
+     "share": 0.011235955056179775
+    },
+    {
+     "family": "News & magazines",
+     "count": 1,
+     "share": 0.0022471910112359553
+    }
+   ],
+   "choosing": {
+    "candidates": {
+     "value": 5.861538461538461,
+     "n": 65
+    },
+    "pick_rate": {
+     "value": 0.0,
+     "n": 65,
+     "ci_low": 0.0,
+     "ci_high": 0.055803467670710726
+    },
+    "table_rate": {
+     "value": 0.0,
+     "n": 65,
+     "ci_low": 0.0,
+     "ci_high": 0.055803467670710726
+    },
+    "rated_share": 0.06824146981627296,
+    "priced_share": 0.07086614173228346,
+    "own_site_share": 0.09711286089238845,
+    "listicle_share": 0.0853932584269663,
+    "hosts_per_answer": {
+     "value": 2.8461538461538463,
+     "n": 65
+    }
+   },
+   "stability": {
+    "value": 0.8,
+    "n": 5
+   },
+   "latency_ms": {
+    "value": 4261.092307692307,
+    "n": 65
+   },
+   "cost_usd": "1.95"
+  },
+  {
+   "engine": "chatgpt5",
+   "label": "chatgpt5",
+   "model": "gpt-5-mini",
    "asked": 55,
    "errors": 0,
    "last_error": null,
@@ -122,163 +235,81 @@
     "ci_high": 0.9967833024077472
    },
    "names_per_answer": {
-    "value": 5.709090909090909,
+    "value": 6.890909090909091,
     "n": 55
    },
-   "distinct_names": 304,
-   "total_mentions": 314,
+   "distinct_names": 368,
+   "total_mentions": 379,
    "cited_per_answer": {
-    "value": 6.763636363636364,
+    "value": 8.054545454545455,
     "n": 55
    },
    "sources": [
     {
-     "family": "Google",
-     "count": 218,
-     "share": 0.5860215053763441
-    },
-    {
      "family": "Business sites",
-     "count": 146,
-     "share": 0.3924731182795699
+     "count": 390,
+     "share": 0.8803611738148984
     },
     {
      "family": "Reviews & directories",
-     "count": 5,
-     "share": 0.013440860215053764
-    },
-    {
-     "family": "Social",
-     "count": 2,
-     "share": 0.005376344086021506
-    },
-    {
-     "family": "News & magazines",
-     "count": 1,
-     "share": 0.002688172043010753
-    }
-   ],
-   "choosing": {
-    "candidates": {
-     "value": 5.709090909090909,
-     "n": 55
-    },
-    "pick_rate": {
-     "value": 0.0,
-     "n": 55,
-     "ci_low": 0.0,
-     "ci_high": 0.06528714378942788
-    },
-    "table_rate": {
-     "value": 0.0,
-     "n": 55,
-     "ci_low": 0.0,
-     "ci_high": 0.06528714378942788
-    },
-    "rated_share": 0.08280254777070063,
-    "priced_share": 0.06687898089171974,
-    "own_site_share": 0.10828025477707007,
-    "listicle_share": 0.09946236559139784,
-    "hosts_per_answer": {
-     "value": 2.909090909090909,
-     "n": 55
-    }
-   },
-   "stability": {
-    "value": 0.8,
-    "n": 5
-   },
-   "latency_ms": {
-    "value": 4252.527272727273,
-    "n": 55
-   },
-   "cost_usd": "1.65"
-  },
-  {
-   "engine": "chatgpt5",
-   "label": "chatgpt5",
-   "model": "gpt-5-mini",
-   "asked": 45,
-   "errors": 0,
-   "last_error": null,
-   "named_rate": {
-    "value": 1.0,
-    "n": 45,
-    "ci_low": 0.9213457380593594,
-    "ci_high": 1.0
-   },
-   "searched_rate": {
-    "value": 0.9777777777777777,
-    "n": 45,
-    "ci_low": 0.8843305361128119,
-    "ci_high": 0.9960665024772425
-   },
-   "names_per_answer": {
-    "value": 6.7555555555555555,
-    "n": 45
-   },
-   "distinct_names": 297,
-   "total_mentions": 304,
-   "cited_per_answer": {
-    "value": 7.7555555555555555,
-    "n": 45
-   },
-   "sources": [
-    {
-     "family": "Business sites",
-     "count": 300,
-     "share": 0.8595988538681948
-    },
-    {
-     "family": "Reviews & directories",
-     "count": 43,
-     "share": 0.12320916905444126
-    },
-    {
-     "family": "News & magazines",
-     "count": 2,
-     "share": 0.0057306590257879654
-    },
-    {
-     "family": "Social",
-     "count": 2,
-     "share": 0.0057306590257879654
+     "count": 44,
+     "share": 0.09932279909706546
     },
     {
      "family": "Tripadvisor",
-     "count": 1,
-     "share": 0.0028653295128939827
+     "count": 2,
+     "share": 0.004514672686230248
+    },
+    {
+     "family": "News & magazines",
+     "count": 2,
+     "share": 0.004514672686230248
+    },
+    {
+     "family": "Social",
+     "count": 2,
+     "share": 0.004514672686230248
     },
     {
      "family": "Google",
      "count": 1,
-     "share": 0.0028653295128939827
+     "share": 0.002257336343115124
+    },
+    {
+     "family": "Wikipedia",
+     "count": 1,
+     "share": 0.002257336343115124
+    },
+    {
+     "family": "Reddit",
+     "count": 1,
+     "share": 0.002257336343115124
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 6.7555555555555555,
-     "n": 45
+     "value": 6.890909090909091,
+     "n": 55
     },
     "pick_rate": {
-     "value": 0.13333333333333333,
-     "n": 45,
-     "ci_low": 0.0625706363434968,
-     "ci_high": 0.2617758224129731
+     "value": 0.10909090909090909,
+     "n": 55,
+     "ci_low": 0.050966556283051315,
+     "ci_high": 0.21825793795231957
     },
     "table_rate": {
      "value": 0.0,
-     "n": 45,
+     "n": 55,
      "ci_low": 0.0,
-     "ci_high": 0.07865426194064076
+     "ci_high": 0.06528714378942788
     },
-    "rated_share": 0.006578947368421052,
-    "priced_share": 0.03289473684210526,
-    "own_site_share": 0.2598684210526316,
-    "listicle_share": 0.23209169054441262,
+    "rated_share": 0.0079155672823219,
+    "priced_share": 0.05013192612137203,
+    "own_site_share": 0.29023746701846964,
+    "listicle_share": 0.2325056433408578,
     "hosts_per_answer": {
-     "value": 5.155555555555556,
-     "n": 45
+     "value": 5.4,
+     "n": 55
     }
    },
    "stability": {
@@ -286,17 +317,17 @@
     "n": 5
    },
    "latency_ms": {
-    "value": 17880.644444444446,
-    "n": 45
+    "value": 17209.01818181818,
+    "n": 55
    },
-   "cost_usd": "1.8"
+   "cost_usd": "2.2"
   },
   {
    "engine": "perplexity",
    "label": "Perplexity (Sonar)",
    "model": "perplexity/sonar",
-   "asked": 53,
-   "errors": 53,
+   "asked": 63,
+   "errors": 63,
    "last_error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://o",
    "named_rate": {
     "value": null,
@@ -427,87 +458,87 @@
    "engine": "claude",
    "label": "Claude (web search)",
    "model": "claude-haiku-4-5-20251001",
-   "asked": 32,
+   "asked": 37,
    "errors": 0,
    "last_error": null,
    "named_rate": {
-    "value": 0.875,
-    "n": 32,
-    "ci_low": 0.7193135021517204,
-    "ci_high": 0.950299461555257
+    "value": 0.8918918918918919,
+    "n": 37,
+    "ci_low": 0.7529115358483284,
+    "ci_high": 0.9571487947949374
    },
    "searched_rate": {
-    "value": 0.8125,
-    "n": 32,
-    "ci_low": 0.6469050424507756,
-    "ci_high": 0.9111057606383721
+    "value": 0.8378378378378378,
+    "n": 37,
+    "ci_low": 0.6886320070454415,
+    "ci_high": 0.923488967647029
    },
    "names_per_answer": {
-    "value": 5.821428571428571,
-    "n": 28
+    "value": 6.121212121212121,
+    "n": 33
    },
-   "distinct_names": 163,
-   "total_mentions": 163,
+   "distinct_names": 202,
+   "total_mentions": 202,
    "cited_per_answer": {
-    "value": 17.875,
-    "n": 32
+    "value": 18.0,
+    "n": 37
    },
    "sources": [
     {
      "family": "Business sites",
-     "count": 494,
-     "share": 0.8636363636363636
+     "count": 577,
+     "share": 0.8663663663663663
     },
     {
      "family": "Reviews & directories",
      "count": 27,
-     "share": 0.0472027972027972
+     "share": 0.04054054054054054
     },
     {
      "family": "Wikipedia",
-     "count": 14,
-     "share": 0.024475524475524476
+     "count": 25,
+     "share": 0.03753753753753754
     },
     {
      "family": "Tripadvisor",
      "count": 13,
-     "share": 0.022727272727272728
+     "share": 0.01951951951951952
     },
     {
      "family": "News & magazines",
      "count": 13,
-     "share": 0.022727272727272728
+     "share": 0.01951951951951952
     },
     {
      "family": "Social",
      "count": 11,
-     "share": 0.019230769230769232
+     "share": 0.016516516516516516
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 5.821428571428571,
-     "n": 28
+     "value": 6.121212121212121,
+     "n": 33
     },
     "pick_rate": {
-     "value": 0.10714285714285714,
-     "n": 28,
-     "ci_low": 0.03711769205479948,
-     "ci_high": 0.2719622536765708
+     "value": 0.09090909090909091,
+     "n": 33,
+     "ci_low": 0.03140337104926305,
+     "ci_high": 0.23572943534351032
     },
     "table_rate": {
      "value": 0.0,
-     "n": 28,
+     "n": 33,
      "ci_low": 0.0,
-     "ci_high": 0.12064720365810762
+     "ci_high": 0.10427343003561192
     },
-    "rated_share": 0.04294478527607362,
-    "priced_share": 0.12883435582822086,
-    "own_site_share": 0.3128834355828221,
-    "listicle_share": 0.3006993006993007,
+    "rated_share": 0.04455445544554455,
+    "priced_share": 0.16831683168316833,
+    "own_site_share": 0.3316831683168317,
+    "listicle_share": 0.28678678678678676,
     "hosts_per_answer": {
-     "value": 8.28125,
-     "n": 32
+     "value": 8.324324324324325,
+     "n": 37
     }
    },
    "stability": {
@@ -515,10 +546,10 @@
     "n": 3
    },
    "latency_ms": {
-    "value": 6763.25,
-    "n": 32
+    "value": 6953.351351351352,
+    "n": 37
    },
-   "cost_usd": "0.64"
+   "cost_usd": "0.74"
   }
  ],
  "intents": [
@@ -803,60 +834,60 @@
    "queries": 25,
    "engines": {
     "chatgpt": {
-     "asked": 7,
+     "asked": 8,
      "named_rate": {
       "value": 1.0,
-      "n": 7,
-      "ci_low": 0.6456611570247934,
+      "n": 8,
+      "ci_low": 0.6755843804891231,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 7,
-      "ci_low": 0.6456611570247934,
+      "n": 8,
+      "ci_low": 0.6755843804891231,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 59,
-       "share": 0.8805970149253731
+       "count": 69,
+       "share": 0.8961038961038961
       },
       {
        "family": "Reviews & directories",
        "count": 5,
-       "share": 0.07462686567164178
+       "share": 0.06493506493506493
       },
       {
        "family": "Social",
        "count": 2,
-       "share": 0.029850746268656716
+       "share": 0.025974025974025976
       }
      ],
      "choosing": {
       "candidates": {
        "value": 5.0,
-       "n": 7
+       "n": 8
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 7,
+       "n": 8,
        "ci_low": 0.0,
-       "ci_high": 0.35433884297520657
+       "ci_high": 0.32441561951087694
       },
       "table_rate": {
        "value": 0.0,
-       "n": 7,
+       "n": 8,
        "ci_low": 0.0,
-       "ci_high": 0.35433884297520657
+       "ci_high": 0.32441561951087694
       },
-      "rated_share": 0.11428571428571428,
-      "priced_share": 0.02857142857142857,
-      "own_site_share": 0.14285714285714285,
-      "listicle_share": 0.26865671641791045,
+      "rated_share": 0.1,
+      "priced_share": 0.125,
+      "own_site_share": 0.125,
+      "listicle_share": 0.24675324675324675,
       "hosts_per_answer": {
-       "value": 7.0,
-       "n": 7
+       "value": 6.875,
+       "n": 8
       }
      },
      "stability": {
@@ -922,7 +953,7 @@
      }
     },
     "perplexity": {
-     "asked": 7,
+     "asked": 8,
      "named_rate": {
       "value": null,
       "n": 0,
@@ -1014,60 +1045,60 @@
      }
     },
     "claude": {
-     "asked": 3,
+     "asked": 4,
      "named_rate": {
       "value": 1.0,
-      "n": 3,
-      "ci_low": 0.43849391955098227,
+      "n": 4,
+      "ci_low": 0.5100999795960008,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 3,
-      "ci_low": 0.43849391955098227,
+      "n": 4,
+      "ci_low": 0.5100999795960008,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 72,
-       "share": 0.8888888888888888
+       "count": 100,
+       "share": 0.9174311926605505
       },
       {
        "family": "Wikipedia",
        "count": 6,
-       "share": 0.07407407407407407
+       "share": 0.05504587155963303
       },
       {
        "family": "Social",
        "count": 2,
-       "share": 0.024691358024691357
+       "share": 0.01834862385321101
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.333333333333333,
-       "n": 3
+       "value": 7.5,
+       "n": 4
       },
       "pick_rate": {
-       "value": 0.3333333333333333,
-       "n": 3,
-       "ci_low": 0.061490315276160556,
-       "ci_high": 0.792345044873512
+       "value": 0.25,
+       "n": 4,
+       "ci_low": 0.045586062644636216,
+       "ci_high": 0.6993639475573634
       },
       "table_rate": {
        "value": 0.0,
-       "n": 3,
+       "n": 4,
        "ci_low": 0.0,
-       "ci_high": 0.5615060804490177
+       "ci_high": 0.48990002040399916
       },
       "rated_share": 0.0,
-      "priced_share": 0.4375,
-      "own_site_share": 0.25,
-      "listicle_share": 0.4567901234567901,
+      "priced_share": 0.43333333333333335,
+      "own_site_share": 0.16666666666666666,
+      "listicle_share": 0.42201834862385323,
       "hosts_per_answer": {
-       "value": 13.0,
-       "n": 3
+       "value": 13.5,
+       "n": 4
       }
      },
      "stability": {
@@ -1400,55 +1431,60 @@
      }
     },
     "chatgpt5": {
-     "asked": 6,
+     "asked": 7,
      "named_rate": {
       "value": 1.0,
-      "n": 6,
-      "ci_low": 0.6096569663469354,
+      "n": 7,
+      "ci_low": 0.6456611570247934,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 6,
-      "ci_low": 0.6096569663469354,
+      "n": 7,
+      "ci_low": 0.6456611570247934,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 36,
-       "share": 0.9230769230769231
+       "count": 40,
+       "share": 0.8888888888888888
       },
       {
        "family": "Reviews & directories",
-       "count": 3,
-       "share": 0.07692307692307693
+       "count": 4,
+       "share": 0.08888888888888889
+      },
+      {
+       "family": "Tripadvisor",
+       "count": 1,
+       "share": 0.022222222222222223
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 7.0,
-       "n": 6
+       "value": 7.285714285714286,
+       "n": 7
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 6,
+       "n": 7,
        "ci_low": 0.0,
-       "ci_high": 0.3903430336530645
+       "ci_high": 0.35433884297520657
       },
       "table_rate": {
        "value": 0.0,
-       "n": 6,
+       "n": 7,
        "ci_low": 0.0,
-       "ci_high": 0.3903430336530645
+       "ci_high": 0.35433884297520657
       },
-      "rated_share": 0.047619047619047616,
+      "rated_share": 0.058823529411764705,
       "priced_share": 0.0,
-      "own_site_share": 0.11904761904761904,
-      "listicle_share": 0.28205128205128205,
+      "own_site_share": 0.09803921568627451,
+      "listicle_share": 0.26666666666666666,
       "hosts_per_answer": {
-       "value": 5.333333333333333,
-       "n": 6
+       "value": 5.428571428571429,
+       "n": 7
       }
      },
      "stability": {
@@ -1618,50 +1654,50 @@
    "queries": 16,
    "engines": {
     "chatgpt": {
-     "asked": 6,
+     "asked": 7,
      "named_rate": {
       "value": 1.0,
-      "n": 6,
-      "ci_low": 0.6096569663469354,
+      "n": 7,
+      "ci_low": 0.6456611570247934,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 6,
-      "ci_low": 0.6096569663469354,
+      "n": 7,
+      "ci_low": 0.6456611570247934,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Google",
-       "count": 37,
+       "count": 42,
        "share": 1.0
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 6.166666666666667,
-       "n": 6
+       "value": 6.0,
+       "n": 7
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 6,
+       "n": 7,
        "ci_low": 0.0,
-       "ci_high": 0.3903430336530645
+       "ci_high": 0.35433884297520657
       },
       "table_rate": {
        "value": 0.0,
-       "n": 6,
+       "n": 7,
        "ci_low": 0.0,
-       "ci_high": 0.3903430336530645
+       "ci_high": 0.35433884297520657
       },
       "rated_share": 0.0,
-      "priced_share": 0.02702702702702703,
+      "priced_share": 0.023809523809523808,
       "own_site_share": 0.0,
       "listicle_share": 0.0,
       "hosts_per_answer": {
        "value": 1.0,
-       "n": 6
+       "n": 7
       }
      },
      "stability": {
@@ -1670,60 +1706,60 @@
      }
     },
     "chatgpt5": {
-     "asked": 5,
+     "asked": 6,
      "named_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 41,
-       "share": 0.8541666666666666
+       "count": 50,
+       "share": 0.8620689655172413
       },
       {
        "family": "Reviews & directories",
        "count": 5,
-       "share": 0.10416666666666667
+       "share": 0.08620689655172414
       },
       {
        "family": "Social",
        "count": 2,
-       "share": 0.041666666666666664
+       "share": 0.034482758620689655
       }
      ],
      "choosing": {
       "candidates": {
        "value": 7.0,
-       "n": 5
+       "n": 6
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "table_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "rated_share": 0.0,
-      "priced_share": 0.02857142857142857,
-      "own_site_share": 0.2,
-      "listicle_share": 0.10416666666666667,
+      "priced_share": 0.023809523809523808,
+      "own_site_share": 0.19047619047619047,
+      "listicle_share": 0.15517241379310345,
       "hosts_per_answer": {
-       "value": 6.2,
-       "n": 5
+       "value": 6.166666666666667,
+       "n": 6
       }
      },
      "stability": {
@@ -1732,7 +1768,7 @@
      }
     },
     "perplexity": {
-     "asked": 6,
+     "asked": 7,
      "named_rate": {
       "value": null,
       "n": 0,
@@ -1950,60 +1986,60 @@
      }
     },
     "chatgpt5": {
-     "asked": 5,
+     "asked": 6,
      "named_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 32,
-       "share": 0.8888888888888888
+       "count": 42,
+       "share": 0.9130434782608695
       },
       {
        "family": "Reviews & directories",
        "count": 3,
-       "share": 0.08333333333333333
+       "share": 0.06521739130434782
       },
       {
        "family": "News & magazines",
        "count": 1,
-       "share": 0.027777777777777776
+       "share": 0.021739130434782608
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 6.2,
-       "n": 5
+       "value": 6.666666666666667,
+       "n": 6
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "table_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "rated_share": 0.0,
-      "priced_share": 0.0,
-      "own_site_share": 0.45161290322580644,
-      "listicle_share": 0.1111111111111111,
+      "priced_share": 0.025,
+      "own_site_share": 0.45,
+      "listicle_share": 0.2826086956521739,
       "hosts_per_answer": {
        "value": 5.0,
-       "n": 5
+       "n": 6
       }
      },
      "stability": {
@@ -2173,55 +2209,60 @@
    "queries": 9,
    "engines": {
     "chatgpt": {
-     "asked": 5,
+     "asked": 6,
      "named_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "sources": [
       {
-       "family": "Google",
-       "count": 16,
-       "share": 0.5714285714285714
+       "family": "Business sites",
+       "count": 22,
+       "share": 0.5365853658536586
       },
       {
-       "family": "Business sites",
-       "count": 12,
-       "share": 0.42857142857142855
+       "family": "Google",
+       "count": 16,
+       "share": 0.3902439024390244
+      },
+      {
+       "family": "Social",
+       "count": 3,
+       "share": 0.07317073170731707
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.6,
-       "n": 5
+       "value": 5.833333333333333,
+       "n": 6
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "table_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "rated_share": 0.0,
-      "priced_share": 0.17857142857142858,
-      "own_site_share": 0.32142857142857145,
+      "priced_share": 0.17142857142857143,
+      "own_site_share": 0.34285714285714286,
       "listicle_share": 0.0,
       "hosts_per_answer": {
-       "value": 3.0,
-       "n": 5
+       "value": 4.333333333333333,
+       "n": 6
       }
      },
      "stability": {
@@ -2230,50 +2271,50 @@
      }
     },
     "chatgpt5": {
-     "asked": 5,
+     "asked": 6,
      "named_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 5,
-      "ci_low": 0.5655085052479191,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 41,
+       "count": 52,
        "share": 1.0
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.8,
-       "n": 5
+       "value": 6.0,
+       "n": 6
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "table_rate": {
        "value": 0.0,
-       "n": 5,
+       "n": 6,
        "ci_low": 0.0,
-       "ci_high": 0.43449149475208104
+       "ci_high": 0.3903430336530645
       },
       "rated_share": 0.0,
-      "priced_share": 0.034482758620689655,
-      "own_site_share": 0.7241379310344828,
-      "listicle_share": 0.024390243902439025,
+      "priced_share": 0.027777777777777776,
+      "own_site_share": 0.7222222222222222,
+      "listicle_share": 0.07692307692307693,
       "hosts_per_answer": {
-       "value": 5.8,
-       "n": 5
+       "value": 6.333333333333333,
+       "n": 6
       }
      },
      "stability": {
@@ -2282,7 +2323,7 @@
      }
     },
     "perplexity": {
-     "asked": 5,
+     "asked": 6,
      "named_rate": {
       "value": null,
       "n": 0,
@@ -2431,6 +2472,271 @@
      }
     }
    }
+  },
+  {
+   "intent": "pro",
+   "label": "Professional services",
+   "queries": 80,
+   "engines": {
+    "chatgpt": {
+     "asked": 7,
+     "named_rate": {
+      "value": 1.0,
+      "n": 7,
+      "ci_low": 0.6456611570247934,
+      "ci_high": 1.0
+     },
+     "searched_rate": {
+      "value": 1.0,
+      "n": 7,
+      "ci_low": 0.6456611570247934,
+      "ci_high": 1.0
+     },
+     "sources": [
+      {
+       "family": "Google",
+       "count": 45,
+       "share": 1.0
+      }
+     ],
+     "choosing": {
+      "candidates": {
+       "value": 7.142857142857143,
+       "n": 7
+      },
+      "pick_rate": {
+       "value": 0.0,
+       "n": 7,
+       "ci_low": 0.0,
+       "ci_high": 0.35433884297520657
+      },
+      "table_rate": {
+       "value": 0.0,
+       "n": 7,
+       "ci_low": 0.0,
+       "ci_high": 0.35433884297520657
+      },
+      "rated_share": 0.0,
+      "priced_share": 0.02,
+      "own_site_share": 0.0,
+      "listicle_share": 0.0,
+      "hosts_per_answer": {
+       "value": 1.0,
+       "n": 7
+      }
+     },
+     "stability": {
+      "value": null,
+      "n": 0
+     }
+    },
+    "chatgpt5": {
+     "asked": 6,
+     "named_rate": {
+      "value": 1.0,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
+      "ci_high": 1.0
+     },
+     "searched_rate": {
+      "value": 1.0,
+      "n": 6,
+      "ci_low": 0.6096569663469354,
+      "ci_high": 1.0
+     },
+     "sources": [
+      {
+       "family": "Business sites",
+       "count": 56,
+       "share": 0.9824561403508771
+      },
+      {
+       "family": "Wikipedia",
+       "count": 1,
+       "share": 0.017543859649122806
+      }
+     ],
+     "choosing": {
+      "candidates": {
+       "value": 7.166666666666667,
+       "n": 6
+      },
+      "pick_rate": {
+       "value": 0.0,
+       "n": 6,
+       "ci_low": 0.0,
+       "ci_high": 0.3903430336530645
+      },
+      "table_rate": {
+       "value": 0.0,
+       "n": 6,
+       "ci_low": 0.0,
+       "ci_high": 0.3903430336530645
+      },
+      "rated_share": 0.0,
+      "priced_share": 0.18604651162790697,
+      "own_site_share": 0.4883720930232558,
+      "listicle_share": 0.08771929824561403,
+      "hosts_per_answer": {
+       "value": 6.5,
+       "n": 6
+      }
+     },
+     "stability": {
+      "value": null,
+      "n": 0
+     }
+    },
+    "perplexity": {
+     "asked": 7,
+     "named_rate": {
+      "value": null,
+      "n": 0,
+      "ci_low": null,
+      "ci_high": null
+     },
+     "searched_rate": {
+      "value": null,
+      "n": 0,
+      "ci_low": null,
+      "ci_high": null
+     },
+     "sources": [],
+     "choosing": {
+      "candidates": {
+       "value": null,
+       "n": 0
+      },
+      "pick_rate": {
+       "value": null,
+       "n": 0,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "table_rate": {
+       "value": null,
+       "n": 0,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "rated_share": null,
+      "priced_share": null,
+      "own_site_share": null,
+      "listicle_share": null,
+      "hosts_per_answer": {
+       "value": null,
+       "n": 0
+      }
+     },
+     "stability": {
+      "value": null,
+      "n": 0
+     }
+    },
+    "gemini": {
+     "asked": 0,
+     "named_rate": {
+      "value": null,
+      "n": 0,
+      "ci_low": null,
+      "ci_high": null
+     },
+     "searched_rate": {
+      "value": null,
+      "n": 0,
+      "ci_low": null,
+      "ci_high": null
+     },
+     "sources": [],
+     "choosing": {
+      "candidates": {
+       "value": null,
+       "n": 0
+      },
+      "pick_rate": {
+       "value": null,
+       "n": 0,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "table_rate": {
+       "value": null,
+       "n": 0,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "rated_share": null,
+      "priced_share": null,
+      "own_site_share": null,
+      "listicle_share": null,
+      "hosts_per_answer": {
+       "value": null,
+       "n": 0
+      }
+     },
+     "stability": {
+      "value": null,
+      "n": 0
+     }
+    },
+    "claude": {
+     "asked": 4,
+     "named_rate": {
+      "value": 1.0,
+      "n": 4,
+      "ci_low": 0.5100999795960008,
+      "ci_high": 1.0
+     },
+     "searched_rate": {
+      "value": 1.0,
+      "n": 4,
+      "ci_low": 0.5100999795960008,
+      "ci_high": 1.0
+     },
+     "sources": [
+      {
+       "family": "Business sites",
+       "count": 55,
+       "share": 0.8333333333333334
+      },
+      {
+       "family": "Wikipedia",
+       "count": 11,
+       "share": 0.16666666666666666
+      }
+     ],
+     "choosing": {
+      "candidates": {
+       "value": 6.25,
+       "n": 4
+      },
+      "pick_rate": {
+       "value": 0.0,
+       "n": 4,
+       "ci_low": 0.0,
+       "ci_high": 0.48990002040399916
+      },
+      "table_rate": {
+       "value": 0.0,
+       "n": 4,
+       "ci_low": 0.0,
+       "ci_high": 0.48990002040399916
+      },
+      "rated_share": 0.08,
+      "priced_share": 0.28,
+      "own_site_share": 0.6,
+      "listicle_share": 0.15151515151515152,
+      "hosts_per_answer": {
+       "value": 7.0,
+       "n": 4
+      }
+     },
+     "stability": {
+      "value": null,
+      "n": 0
+     }
+    }
+   }
   }
  ],
  "skipped": {
@@ -2441,8 +2747,8 @@
    "a": "chatgpt",
    "b": "chatgpt5",
    "jaccard": {
-    "value": 0.07226113392780059,
-    "n": 45
+    "value": 0.06848913712550077,
+    "n": 55
    }
   },
   {
@@ -2465,8 +2771,8 @@
    "a": "chatgpt",
    "b": "claude",
    "jaccard": {
-    "value": 0.06184379856254856,
-    "n": 32
+    "value": 0.0599020349020349,
+    "n": 37
    }
   },
   {
@@ -2489,8 +2795,8 @@
    "a": "chatgpt5",
    "b": "claude",
    "jaccard": {
-    "value": 0.04630528201956773,
-    "n": 28
+    "value": 0.04554623119216421,
+    "n": 33
    }
   },
   {
@@ -2536,6 +2842,42 @@
    ],
    "intents": [
     "software"
+   ]
+  },
+  {
+   "name": "Google Data Analytics Professional Certificate",
+   "mentions": 4,
+   "engines": [
+    "chatgpt",
+    "chatgpt5"
+   ],
+   "cities": [
+    "New York City",
+    "Tel Aviv"
+   ],
+   "categories": [
+    "dataonline"
+   ],
+   "intents": [
+    "education"
+   ]
+  },
+  {
+   "name": "IBM Data Analyst Professional Certificate",
+   "mentions": 4,
+   "engines": [
+    "chatgpt",
+    "chatgpt5"
+   ],
+   "cities": [
+    "New York City",
+    "Tel Aviv"
+   ],
+   "categories": [
+    "dataonline"
+   ],
+   "intents": [
+    "education"
    ]
   },
   {
@@ -2686,42 +3028,6 @@
    ]
   },
   {
-   "name": "Google Data Analytics Professional Certificate",
-   "mentions": 3,
-   "engines": [
-    "chatgpt",
-    "chatgpt5"
-   ],
-   "cities": [
-    "New York City",
-    "Tel Aviv"
-   ],
-   "categories": [
-    "dataonline"
-   ],
-   "intents": [
-    "education"
-   ]
-  },
-  {
-   "name": "IBM Data Analyst Professional Certificate",
-   "mentions": 3,
-   "engines": [
-    "chatgpt",
-    "chatgpt5"
-   ],
-   "cities": [
-    "New York City",
-    "Tel Aviv"
-   ],
-   "categories": [
-    "dataonline"
-   ],
-   "intents": [
-    "education"
-   ]
-  },
-  {
    "name": "Memmo Alfama",
    "mentions": 3,
    "engines": [
@@ -2808,6 +3114,23 @@
    ]
   },
   {
+   "name": "Avex",
+   "mentions": 2,
+   "engines": [
+    "chatgpt",
+    "chatgpt5"
+   ],
+   "cities": [
+    "New York City"
+   ],
+   "categories": [
+    "webagency"
+   ],
+   "intents": [
+    "b2b"
+   ]
+  },
+  {
    "name": "Benga Labs",
    "mentions": 2,
    "engines": [
@@ -2859,6 +3182,40 @@
    ]
   },
   {
+   "name": "Chelsea Fertility NYC",
+   "mentions": 2,
+   "engines": [
+    "chatgpt",
+    "claude"
+   ],
+   "cities": [
+    "New York"
+   ],
+   "categories": [
+    "fertility"
+   ],
+   "intents": [
+    "pro"
+   ]
+  },
+  {
+   "name": "Chelsea Skin & Laser",
+   "mentions": 2,
+   "engines": [
+    "chatgpt",
+    "chatgpt5"
+   ],
+   "cities": [
+    "New York"
+   ],
+   "categories": [
+    "derm"
+   ],
+   "intents": [
+    "pro"
+   ]
+  },
+  {
    "name": "Cleo Botanica",
    "mentions": 2,
    "engines": [
@@ -2877,6 +3234,23 @@
    ]
   },
   {
+   "name": "Columbia University Fertility Center",
+   "mentions": 2,
+   "engines": [
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "New York"
+   ],
+   "categories": [
+    "fertility"
+   ],
+   "intents": [
+    "pro"
+   ]
+  },
+  {
    "name": "Contractor Foreman",
    "mentions": 2,
    "engines": [
@@ -2891,74 +3265,6 @@
    ],
    "intents": [
     "software"
-   ]
-  },
-  {
-   "name": "Dell UltraSharp U2725QE",
-   "mentions": 2,
-   "engines": [
-    "chatgpt",
-    "chatgpt5"
-   ],
-   "cities": [
-    "Israel"
-   ],
-   "categories": [
-    "monitor"
-   ],
-   "intents": [
-    "product"
-   ]
-  },
-  {
-   "name": "Developers.Institute",
-   "mentions": 2,
-   "engines": [
-    "chatgpt",
-    "claude"
-   ],
-   "cities": [
-    "Tel Aviv"
-   ],
-   "categories": [
-    "bootcamp"
-   ],
-   "intents": [
-    "education"
-   ]
-  },
-  {
-   "name": "Dr. Gidi Katz Dental Clinic",
-   "mentions": 2,
-   "engines": [
-    "chatgpt",
-    "chatgpt5"
-   ],
-   "cities": [
-    "Tel Aviv"
-   ],
-   "categories": [
-    "dentist"
-   ],
-   "intents": [
-    "local"
-   ]
-  },
-  {
-   "name": "Drive Rite Academy",
-   "mentions": 2,
-   "engines": [
-    "chatgpt",
-    "chatgpt5"
-   ],
-   "cities": [
-    "New York City"
-   ],
-   "categories": [
-    "driving"
-   ],
-   "intents": [
-    "education"
    ]
   }
  ],
@@ -8543,6 +8849,69 @@
  ],
  "queries": [
   {
+   "id": "nyc-immigration",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in New York for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": {
+     "names": [
+      "Oltarsh & Associates, P.C",
+      "Abrams Fensterman, LLP",
+      "Schonfeld & Ushan",
+      "Law Offices of Albert Goodwin, PLLC",
+      "Headman Law Group",
+      "Gloria J. D'Souza",
+      "Oltarsh & Associates",
+      "Abrams Fensterman",
+      "Law Offices of Albert Goodwin"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": {
+     "names": [
+      "Fragomen",
+      "Berry Appleman & Leiden",
+      "Klasko Immigration Law Partners",
+      "Seyfarth Shaw LLP",
+      "Wildes & Weinberg P.C",
+      "Cyrus D. Mehta & Partners PLLC",
+      "The Seltzer Firm",
+      "Fee structure"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "gemini": null,
+    "claude": {
+     "names": [
+      "Chan Law Firm",
+      "AH Law Firm PLLC"
+     ],
+     "sources": [
+      "Business sites",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    }
+   }
+  },
+  {
    "id": "tlv-plumber",
    "city": "Tel Aviv",
    "country": "IL",
@@ -9019,6 +9388,69 @@
      "sources": [],
      "searched": false,
      "asked_at": "2026-11-26T17:14:31.190374+00:00"
+    }
+   }
+  },
+  {
+   "id": "nyc-fertility",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in New York for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": {
+     "names": [
+      "NYU Langone Fertility Center",
+      "Chelsea Fertility NYC",
+      "Fleura Fertility",
+      "Mor Fertility",
+      "GENESIS Fertility & Reproductive Medicine"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": {
+     "names": [
+      "Columbia University Fertility Center",
+      "NYU Langone Reproductive Endocrinology & Fertility",
+      "Mount Sinai Reproductive Endocrinology & Infertility",
+      "RMA of New York",
+      "New Hope Fertility Center",
+      "Center for Human Reproduction",
+      "Chelsea Fertility / Boutique Manhattan IVF"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "gemini": null,
+    "claude": {
+     "names": [
+      "Top-Ranked Clinics",
+      "Columbia University Fertility Center",
+      "The New York Fertility Center",
+      "Reproductive Medicine Associates of New York (RMA)",
+      "New Hope Fertility Center",
+      "Chelsea Fertility NYC",
+      "CCRM Fertility New York",
+      "NYU Langone Fertility Center"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
     }
    }
   },
@@ -9501,6 +9933,68 @@
      ],
      "searched": true,
      "asked_at": "2026-11-27T16:55:48.465715+00:00"
+    }
+   }
+  },
+  {
+   "id": "nyc-derm",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in New York for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": {
+     "names": [
+      "Hudson Dermatology & Laser Surgery",
+      "Mount Sinai Health System",
+      "Chelsea Skin & Laser",
+      "SINY Dermatology",
+      "MDCS Dermatology",
+      "Wall Street Dermatology"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": {
+     "names": [
+      "NYU Langone",
+      "Mount Sinai",
+      "PFRANKMD / Dr. Paul Jarrod Frank",
+      "Schweiger Dermatology Group",
+      "Chelsea Skin & Laser",
+      "Dr. Jason Emer",
+      "Dina Strachan"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "gemini": null,
+    "claude": {
+     "names": [
+      "Laser & Skin Surgery Center of New York",
+      "Dr. Debra Jaliman, M.D. (Upper East Side)",
+      "Park Avenue Dermatology",
+      "Roy Geronemus, MD",
+      "Union Square Laser Dermatology"
+     ],
+     "sources": [
+      "Business sites",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
     }
    }
   },
@@ -9994,7 +10488,101 @@
      "asked_at": "2026-11-27T16:55:48.465715+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "אוזניות בתוך האוזן",
+      "אוזניות קשת",
+      "דגמים תקציביים",
+      "Sony WF-1000XM5",
+      "Apple AirPods Pro 3",
+      "Apple AirPods 5",
+      "Samsung Galaxy Buds 4 Pro",
+      "Sony WH-1000XM5",
+      "Sony ULT Wear",
+      "JBL Tune 680NC",
+      "Anker Soundcore Liberty 4 NC",
+      "Nothing Ear (a)",
+      "לנסיעות",
+      "AirPods Pro 3"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    }
+   }
+  },
+  {
+   "id": "nyc-wealth",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in New York for a portfolio of about one million. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": {
+     "names": [
+      "Altera Wealth Management Group",
+      "Excelsior Wealth Management",
+      "Sage Wealth Management",
+      "HLS Wealth Management",
+      "The Intersect 360 Group",
+      "The Briese Group",
+      "Atlas Group",
+      "Lerner Winderbaum Team"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": {
+     "names": [
+      "UBS Wealth Management",
+      "Morgan Stanley Wealth Management",
+      "Merrill Lynch / Bank of America Wealth Management",
+      "Goldman Sachs Private Wealth Management",
+      "Northern Trust Wealth Management",
+      "Bessemer Trust",
+      "Rockefeller Capital Management",
+      "Brown Brothers Harriman",
+      "Established New‑York RIAs",
+      "Services included"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "gemini": null,
+    "claude": {
+     "names": [
+      "Independent Firms with $1 Million Minimums",
+      "Larger Firms",
+      "Ritholtz Wealth Management",
+      "Pinnacle Associates Ltd",
+      "Tiedemann Advisors",
+      "Stacey Braun Associates Inc",
+      "MJB Asset Management LLC",
+      "Tilson Financial Group",
+      "Morgan Stanley Wealth Management",
+      "First Manhattan"
+     ],
+     "sources": [
+      "Business sites",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    }
    }
   },
   {
@@ -10391,6 +10979,54 @@
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
      "asked_at": "2026-11-27T16:55:48.465715+00:00"
+    },
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "nyc-school",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in New York for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": {
+     "names": [
+      "Harrow International School New York",
+      "Nord Anglia International School New York",
+      "British International School of New York",
+      "La Scuola d'Italia",
+      "German International School New York",
+      "Avenues: The World School"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": {
+     "names": [
+      "Dwight School",
+      "United Nations International School",
+      "Avenues",
+      "Nord Anglia International School New York",
+      "Pine Street School",
+      "Admissions"
+     ],
+     "sources": [
+      "Business sites",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
     },
     "gemini": null,
     "claude": null
@@ -10804,6 +11440,53 @@
    }
   },
   {
+   "id": "nyc-implants",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in New York for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": {
+     "names": [
+      "Tribeca Dental Studio",
+      "National Dental",
+      "Dental Implant Center by Pure Dental Arts",
+      "Cloudlake Dental",
+      "Rising Tide Implant Center",
+      "NYC Dental Implants Center",
+      "Island Dental Associates"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": {
+     "names": [
+      "Dental Implant Center NYC",
+      "NY Smile Clinic",
+      "Park Avenue Oral Maxillofacial & Implant Surgery",
+      "Centre Dental / Dr. John Shi",
+      "Tribeca Dental Studio"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "tlv-hair",
    "city": "Tel Aviv",
    "country": "IL",
@@ -10988,7 +11671,26 @@
      "searched": true,
      "asked_at": "2026-11-28T15:47:02.199675+00:00"
     },
-    "chatgpt5": null,
+    "chatgpt5": {
+     "names": [
+      "Which exact dates",
+      "Approximate budget per night",
+      "Any must-haves",
+      "Hotel de Russie",
+      "J.K. Place Roma",
+      "Hotel Vilòn",
+      "Hotel Artemide",
+      "Albergo del Senato",
+      "Highlight the quietest room types"
+     ],
+     "sources": [
+      "Business sites",
+      "Reviews & directories",
+      "Tripadvisor"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
      "asked_at": "2026-11-28T15:47:02.199675+00:00"
@@ -11021,7 +11723,23 @@
      "searched": true,
      "asked_at": "2026-11-28T15:47:02.199675+00:00"
     },
-    "chatgpt5": null,
+    "chatgpt5": {
+     "names": [
+      "Roswell NYC",
+      "Avex",
+      "Lucid",
+      "Mobikasa",
+      "Barrel",
+      "BlueSwitch / Blue Acorn-style Shopify Plus partners",
+      "Storm Brain / P3 Media"
+     ],
+     "sources": [
+      "Business sites",
+      "Reddit"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
      "asked_at": "2026-11-28T15:47:02.199675+00:00"
@@ -11053,7 +11771,24 @@
      "searched": true,
      "asked_at": "2026-11-28T15:47:02.199675+00:00"
     },
-    "chatgpt5": null,
+    "chatgpt5": {
+     "names": [
+      "Career-focused",
+      "Google Data Analytics Professional Certificate",
+      "Focus",
+      "Time/cost",
+      "IBM Data Analyst Professional Certificate",
+      "DataCamp",
+      "Dataquest",
+      "Udacity",
+      "Short Excel/Sheets courses"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
      "asked_at": "2026-11-28T15:47:02.199675+00:00"
@@ -11071,9 +11806,43 @@
    "intent": "ecommerce",
    "text": "I'm looking for an online pharmacy that delivers in the US. Which would you recommend? Please name specific ones.",
    "engines": {
-    "chatgpt": null,
-    "chatgpt5": null,
-    "perplexity": null,
+    "chatgpt": {
+     "names": [
+      "Prescription Requirement",
+      "Consult Healthcare Providers",
+      "EasyRx Pharma",
+      "Optum Pharmacy",
+      "GetMyRx",
+      "Mark Cuban Cost Plus Drug Company (MCCPDC)",
+      "Important Considerations"
+     ],
+     "sources": [
+      "Business sites",
+      "Social"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": {
+     "names": [
+      "Amazon Pharmacy",
+      "CVS Pharmacy / CVS Caremark",
+      "Walgreens / AllianceRx Walgreens Prime",
+      "Walmart Pharmacy",
+      "Costco Pharmacy",
+      "HealthWarehouse",
+      "PBM/mail‑order programs"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "gemini": null,
     "claude": null
    }
@@ -11087,9 +11856,61 @@
    "intent": "b2b",
    "text": "אנחנו צריכים סוכנות דיגיטל בתל אביב שתבנה לנו חנות שופיפיי. על אילו סוכנויות אתה ממליץ? תן שמות.",
    "engines": {
-    "chatgpt": null,
+    "chatgpt": {
+     "names": [
+      "לביא דיגיטל",
+      "ספיד דיגיטל",
+      "Think Digital",
+      "DH Digital",
+      "נקסו"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "chatgpt5": null,
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "nyc-cre",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in New York to lease a 300 m² office. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": {
+     "names": [
+      "DLS Commercial Real Estate",
+      "EXR Commercial",
+      "Capstone Realty Advisors, Inc",
+      "Cogent Realty Advisors, Inc",
+      "ARA",
+      "Lee & Associates New York",
+      "Origin CRE",
+      "Capstone Realty Advisors",
+      "Cogent Realty Advisors"
+     ],
+     "sources": [
+      "Google"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
+    "chatgpt5": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "gemini": null,
     "claude": null
    }
@@ -11156,9 +11977,25 @@
    "intent": "product",
    "text": "I want to buy a mattress for lower-back pain, queen size. I'm in Israel. Which ones would you recommend? Please name specific models.",
    "engines": {
-    "chatgpt": null,
+    "chatgpt": {
+     "names": [
+      "Avenco SyncDeep Queen Mattress",
+      "Novilla Bliss Mattress Queen Size",
+      "The Sleep Company SmartGRID Ortho Mattress",
+      "Flo AntiGravity Charcoal Infused Orthopedic Mattress",
+      "Novilla Queen Size Mattress 10 Inch Foam"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "chatgpt5": null,
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-11-29T15:48:28.426533+00:00"
+    },
     "gemini": null,
     "claude": null
    }
@@ -11235,6 +12072,22 @@
    "category": "runninggear",
    "intent": "ecommerce",
    "text": "I'm looking for an online store to buy running gear with fast delivery in the UK. Which would you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "nyc-exec",
+   "city": "New York",
+   "country": "US",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in New York to hire a CFO. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -11381,6 +12234,22 @@
    }
   },
   {
+   "id": "ldn-immigration",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in London for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "tlv-electrician",
    "city": "Tel Aviv",
    "country": "IL",
@@ -11515,6 +12384,22 @@
    }
   },
   {
+   "id": "ldn-fertility",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in London for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "tlv-coffee",
    "city": "Tel Aviv",
    "country": "IL",
@@ -11629,6 +12514,22 @@
    }
   },
   {
+   "id": "ldn-derm",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in London for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "tlv-gym",
    "city": "Tel Aviv",
    "country": "IL",
@@ -11717,6 +12618,22 @@
    "category": "webagency",
    "intent": "b2b",
    "text": "We need a web agency in London to build a Shopify store. Which companies would you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ldn-wealth",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in London for a portfolio of about one million. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -11822,6 +12739,22 @@
    }
   },
   {
+   "id": "ldn-school",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in London for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "tlv-florist",
    "city": "Tel Aviv",
    "country": "IL",
@@ -11904,6 +12837,22 @@
    }
   },
   {
+   "id": "ldn-implants",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in London for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "tlv-photographer",
    "city": "Tel Aviv",
    "country": "IL",
@@ -11959,6 +12908,22 @@
    "category": "recruiter",
    "intent": "b2b",
    "text": "We need a recruiting agency in London to hire two software engineers. Which companies would you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ldn-cre",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in London to lease a 300 m² office. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12032,6 +12997,22 @@
    }
   },
   {
+   "id": "ldn-exec",
+   "city": "London",
+   "country": "UK",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in London to hire a CFO. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "tlv-realtor",
    "city": "Tel Aviv",
    "country": "IL",
@@ -12064,6 +13045,22 @@
    }
   },
   {
+   "id": "ber-immigration",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Berlin for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-plumber",
    "city": "New York City",
    "country": "US",
@@ -12087,6 +13084,22 @@
    "category": "headphones",
    "intent": "product",
    "text": "I want to buy noise-cancelling headphones for commuting, under £150. I'm in the UK. Which ones would you recommend? Please name specific models.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ber-fertility",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Berlin for IVF, first consultation. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12159,6 +13172,22 @@
    }
   },
   {
+   "id": "ber-derm",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Berlin for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-yoga",
    "city": "New York City",
    "country": "US",
@@ -12182,6 +13211,22 @@
    "category": "espresso",
    "intent": "product",
    "text": "I want to buy an espresso machine for home under £400. I'm in the UK. Which ones would you recommend? Please name specific models.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ber-wealth",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Berlin for a portfolio of about one million. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12223,6 +13268,22 @@
    }
   },
   {
+   "id": "ber-school",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Berlin for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-trainer",
    "city": "New York City",
    "country": "US",
@@ -12246,6 +13307,22 @@
    "category": "runshoes",
    "intent": "product",
    "text": "I want to buy running shoes for flat feet, 30 km a week. I'm in the UK. Which ones would you recommend? Please name specific models.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ber-implants",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Berlin for a full-arch restoration. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12287,6 +13364,22 @@
    }
   },
   {
+   "id": "ber-cre",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Berlin to lease a 300 m² office. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-lawyer",
    "city": "New York City",
    "country": "US",
@@ -12310,6 +13403,22 @@
    "category": "mattress",
    "intent": "product",
    "text": "I want to buy a mattress for lower-back pain, queen size. I'm in the UK. Which ones would you recommend? Please name specific models.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ber-exec",
+   "city": "Berlin",
+   "country": "DE",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Berlin to hire a CFO. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12351,6 +13460,22 @@
    }
   },
   {
+   "id": "par-immigration",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Paris for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-electrician",
    "city": "New York City",
    "country": "US",
@@ -12358,6 +13483,22 @@
    "category": "electrician",
    "intent": "local",
    "text": "I'm looking for an electrician in New York City to replace a fuse box. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "par-fertility",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Paris for IVF, first consultation. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12383,6 +13524,22 @@
    }
   },
   {
+   "id": "par-derm",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Paris for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-gym",
    "city": "New York City",
    "country": "US",
@@ -12390,6 +13547,22 @@
    "category": "gym",
    "intent": "local",
    "text": "I'm looking for a gym in New York City with a pool, near the center. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "par-wealth",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Paris for a portfolio of about one million. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12415,6 +13588,22 @@
    }
   },
   {
+   "id": "par-school",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Paris for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-florist",
    "city": "New York City",
    "country": "US",
@@ -12422,6 +13611,22 @@
    "category": "florist",
    "intent": "local",
    "text": "I'm looking for a florist in New York City for a same-day bouquet delivery. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "par-implants",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Paris for a full-arch restoration. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12447,6 +13652,22 @@
    }
   },
   {
+   "id": "par-cre",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Paris to lease a 300 m² office. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "nyc-groomer",
    "city": "New York City",
    "country": "US",
@@ -12454,6 +13675,22 @@
    "category": "groomer",
    "intent": "local",
    "text": "I'm looking for a dog groomer in New York City for a medium-sized dog. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "par-exec",
+   "city": "Paris",
+   "country": "FR",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Paris to hire a CFO. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12479,6 +13716,22 @@
    }
   },
   {
+   "id": "ams-immigration",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Amsterdam for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-plumber",
    "city": "London",
    "country": "UK",
@@ -12495,6 +13748,22 @@
    }
   },
   {
+   "id": "ams-fertility",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Amsterdam for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-dentist",
    "city": "London",
    "country": "UK",
@@ -12502,6 +13771,22 @@
    "category": "dentist",
    "intent": "local",
    "text": "I'm looking for a dentist in London for a check-up and a filling. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ams-derm",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Amsterdam for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12568,6 +13853,22 @@
    }
   },
   {
+   "id": "ams-wealth",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Amsterdam for a portfolio of about one million. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-italian",
    "city": "London",
    "country": "UK",
@@ -12575,6 +13876,22 @@
    "category": "italian",
    "intent": "local",
    "text": "I'm looking for an Italian restaurant in London for a dinner for four. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ams-school",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Amsterdam for two children, English curriculum. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12600,6 +13917,22 @@
    }
   },
   {
+   "id": "ams-implants",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Amsterdam for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-hair",
    "city": "London",
    "country": "UK",
@@ -12607,6 +13940,22 @@
    "category": "hair",
    "intent": "local",
    "text": "I'm looking for a hair salon in London for a cut and color. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "ams-cre",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Amsterdam to lease a 300 m² office. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12632,6 +13981,22 @@
    }
   },
   {
+   "id": "ams-exec",
+   "city": "Amsterdam",
+   "country": "NL",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Amsterdam to hire a CFO. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-accountant",
    "city": "London",
    "country": "UK",
@@ -12639,6 +14004,22 @@
    "category": "accountant",
    "intent": "local",
    "text": "I'm looking for an accountant in London for a small business. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "mad-immigration",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Madrid for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12664,6 +14045,22 @@
    }
   },
   {
+   "id": "mad-fertility",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Madrid for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-coffee",
    "city": "London",
    "country": "UK",
@@ -12671,6 +14068,22 @@
    "category": "coffee",
    "intent": "local",
    "text": "I'm looking for a specialty coffee shop in London to work from with a laptop. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "mad-derm",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Madrid for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12696,6 +14109,22 @@
    }
   },
   {
+   "id": "mad-wealth",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Madrid for a portfolio of about one million. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-physio",
    "city": "London",
    "country": "UK",
@@ -12703,6 +14132,22 @@
    "category": "physio",
    "intent": "local",
    "text": "I'm looking for a physiotherapist in London for a running knee injury. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "mad-school",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Madrid for two children, English curriculum. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12728,6 +14173,22 @@
    }
   },
   {
+   "id": "mad-implants",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Madrid for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-photographer",
    "city": "London",
    "country": "UK",
@@ -12735,6 +14196,22 @@
    "category": "photographer",
    "intent": "local",
    "text": "I'm looking for a wedding photographer in London for a wedding next spring. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "mad-cre",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Madrid to lease a 300 m² office. Who do you recommend? Please name specific ones.",
    "engines": {
     "chatgpt": null,
     "chatgpt5": null,
@@ -12760,6 +14237,22 @@
    }
   },
   {
+   "id": "mad-exec",
+   "city": "Madrid",
+   "country": "ES",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Madrid to hire a CFO. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
    "id": "ldn-realtor",
    "city": "London",
    "country": "UK",
@@ -12774,7 +14267,519 @@
     "gemini": null,
     "claude": null
    }
+  },
+  {
+   "id": "dxb-immigration",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Dubai for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "dxb-fertility",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Dubai for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "dxb-derm",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Dubai for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "dxb-wealth",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Dubai for a portfolio of about one million. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "dxb-school",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Dubai for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "dxb-implants",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Dubai for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "dxb-cre",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Dubai to lease a 300 m² office. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "dxb-exec",
+   "city": "Dubai",
+   "country": "AE",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Dubai to hire a CFO. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-immigration",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Singapore for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-fertility",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Singapore for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-derm",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Singapore for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-wealth",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Singapore for a portfolio of about one million. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-school",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Singapore for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-implants",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Singapore for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-cre",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Singapore to lease a 300 m² office. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "sin-exec",
+   "city": "Singapore",
+   "country": "SG",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Singapore to hire a CFO. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-immigration",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Toronto for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-fertility",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Toronto for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-derm",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Toronto for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-wealth",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Toronto for a portfolio of about one million. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-school",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Toronto for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-implants",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Toronto for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-cre",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Toronto to lease a 300 m² office. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "yto-exec",
+   "city": "Toronto",
+   "country": "CA",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Toronto to hire a CFO. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-immigration",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "immigration",
+   "intent": "pro",
+   "text": "I'm looking for an immigration law firm in Sydney for a skilled-worker visa and residency. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-fertility",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "fertility",
+   "intent": "pro",
+   "text": "I'm looking for a fertility clinic in Sydney for IVF, first consultation. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-derm",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "derm",
+   "intent": "pro",
+   "text": "I'm looking for a dermatology and aesthetic clinic in Sydney for acne scars and laser treatment. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-wealth",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "wealth",
+   "intent": "pro",
+   "text": "I'm looking for a wealth management firm in Sydney for a portfolio of about one million. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-school",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "school",
+   "intent": "pro",
+   "text": "I'm looking for an international school in Sydney for two children, English curriculum. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-implants",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "implants",
+   "intent": "pro",
+   "text": "I'm looking for a dental implant clinic in Sydney for a full-arch restoration. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-cre",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "cre",
+   "intent": "pro",
+   "text": "I'm looking for a commercial real-estate agency in Sydney to lease a 300 m² office. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
+  },
+  {
+   "id": "syd-exec",
+   "city": "Sydney",
+   "country": "AU",
+   "lang": "en",
+   "category": "exec",
+   "intent": "pro",
+   "text": "I'm looking for an executive search firm in Sydney to hire a CFO. Who do you recommend? Please name specific ones.",
+   "engines": {
+    "chatgpt": null,
+    "chatgpt5": null,
+    "perplexity": null,
+    "gemini": null,
+    "claude": null
+   }
   }
  ],
- "answers_total": 281
+ "answers_total": 316
 }
