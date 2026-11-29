@@ -378,6 +378,7 @@ _FAMILIES: tuple[tuple[str, tuple[str, ...]], ...] = (
             "fresha.",
             "bark.com",
             "ratedpeople.",
+            "bestinbritain.",
             "mybuilder.",
             "houzz.",
         ),
