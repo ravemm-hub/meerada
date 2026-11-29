@@ -53,6 +53,18 @@ def stats(questions: list[dict[str, Any]]) -> dict[str, int]:
     }
 
 
+MAX_CARDS = 24
+LOCAL_MARKET = ("Tel Aviv", "Haifa", "Jerusalem", "Israel", "Eilat")
+
+
+def _card_order(q: dict[str, Any]) -> tuple[int, int, float, int]:
+    """Professional services first, then the rest; the home market last; within a group
+    the widest gap first."""
+    local = 1 if q.get("city") in LOCAL_MARKET or q.get("lang") == "he" else 0
+    pro = 0 if q.get("intent") == "pro" else 1
+    return (local, pro, -float(q["comparison"]["invisible_share"]), -int(q.get("runs", 0)))
+
+
 def _card(q: dict[str, Any]) -> str:
     c = q["comparison"]
     google = sorted(c["both"] + c["google_only"], key=lambda r: r["google_rank"])[:3]
@@ -142,10 +154,10 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 <h2 data-l="en">The offer</h2><h2 data-l="he" class="he">ההצעה</h2>
 <div class="plan">
   <div><div class="price">Free</div><div class="s">the first month, no card</div><ul><li>your question measured on every engine</li><li>your entity page on meerada.app</li><li>the fix kit for your site</li><li>weekly numbers</li></ul></div>
-  <div><div class="price">$__PRICE__<span class="s"> / month</span></div><div class="s">after the free month · cancel any time</div><ul><li>continuous measurement and re-work, as long as you subscribe</li><li>up to 4 questions, any city, any language</li><li>a daily to-do note when your side needs a change</li><li>public before/after case, with your permission</li><li>option: pay only for months in which you were named</li></ul></div>
+  <div><div class="price"><span data-price="__PRICE__">$__PRICE__</span><span class="s"> / month</span></div><div class="s">after the free month · cancel any time · billed in <span data-cur>USD</span> by Paddle, VAT included</div><ul><li>continuous measurement and re-work, as long as you subscribe</li><li>up to 4 questions, any city, any language</li><li>a daily to-do note when your side needs a change</li><li>public before/after case, with your permission</li><li>option: pay only for months in which you were named</li></ul></div>
 </div>
 <div class="claim" id="claim"><h2 id="claimTitle" style="margin-top:0">Start the free month</h2>
-<form class="signup" id="sf"><input name="business" placeholder="Business name" required><input name="website" placeholder="Website"><input name="q" placeholder="What customers ask (e.g. a plumber in Tel Aviv)" required><input name="phone" placeholder="WhatsApp / phone" required><input name="contact" placeholder="Email"><button type="submit">Start free — no card</button></form><div id="smsg"></div></div>
+<form class="signup" id="sf"><input name="business" placeholder="Business name" required><input name="website" placeholder="Website"><input name="q" placeholder="What customers ask (e.g. an immigration law firm in London)" required><input name="phone" placeholder="WhatsApp / phone" required><input name="contact" placeholder="Email"><button type="submit">Start free — no card</button></form><div id="smsg"></div><p class="s" id="paynow" style="display:none"><a class="cta" id="paylink" href="#">Subscribe now — <span data-price="__PRICE__">$__PRICE__</span>/month</a></p></div>
 
 <div class="note"><b>What we do not do.</b> No reviews, no ratings, no paid placement in anyone's answer. A business under the quality bar (4.3★ or 20 reviews on Google) is not promoted, whatever it pays. The businesses on this page did not pay and were not asked; Google positions come from dated reads of Google Maps, AI counts from the engines' APIs with web search. <a href="visibility.html">How the engines choose</a> · <a href="cases.html">Before/after cases</a> · <a href="company.html">Company</a>.</div>
 </div>
@@ -153,6 +165,19 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 (function(){
   var API = 'https://app.meerada.app/api', SB_URL = 'https://vytkiwibuohtcmjmslkh.supabase.co', SB_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ5dGtpd2lidW9odGNtam1zbGtoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzUzODIwNDUsImV4cCI6MjA5MDk1ODA0NX0.jgggUmp5stzW-9QKLjtrVJdQE4MBbKaFLuySZjgi-ds';
   var $ = function(id){ return document.getElementById(id); };
+  // Currency by the visitor's clock: European time zones see euros, everyone else dollars. Same number.
+  var EU = /^(Europe\\/|Atlantic\\/(Canary|Madeira|Azores|Reykjavik))/, tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){}
+  var CUR = EU.test(tz) ? 'EUR' : 'USD', SYM = CUR === 'EUR' ? '€' : '$';
+  document.querySelectorAll('[data-price]').forEach(function(el){ el.textContent = SYM + el.getAttribute('data-price'); });
+  document.querySelectorAll('[data-cur]').forEach(function(el){ el.textContent = CUR; });
+  // Paddle checkout appears once the account exists: fill token + price ids, nothing else changes.
+  var PADDLE = { token: '', priceUSD: '', priceEUR: '' };
+  if (PADDLE.token && (PADDLE.priceUSD || PADDLE.priceEUR)) {
+    var sc = document.createElement('script'); sc.src = 'https://cdn.paddle.com/paddle/v2/paddle.js'; sc.onload = function(){
+      window.Paddle.Initialize({ token: PADDLE.token }); $('paynow').style.display = '';
+      $('paylink').addEventListener('click', function(e){ e.preventDefault(); window.Paddle.Checkout.open({ items: [{ priceId: CUR === 'EUR' && PADDLE.priceEUR ? PADDLE.priceEUR : PADDLE.priceUSD, quantity: 1 }], customData: { business: $('sf').business.value, q: $('sf').q.value, website: $('sf').website.value } }); });
+    }; document.head.appendChild(sc);
+  }
   var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
   function setLang(l){ document.documentElement.setAttribute('data-lang', l); document.querySelectorAll('.lang a').forEach(function(a){ a.classList.toggle('on', a.getAttribute('data-set') === l); }); try { localStorage.setItem('mlang', l); } catch(e){} }
   document.querySelectorAll('.lang a').forEach(function(a){ a.addEventListener('click', function(){ setLang(a.getAttribute('data-set')); }); });
@@ -196,7 +221,8 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 
 def render_home(questions: list[dict[str, Any]]) -> str:
     cards = [q for q in questions if q.get("comparison")]
-    cards.sort(key=lambda q: (-q["comparison"]["invisible_share"], -int(q.get("runs", 0))))
+    cards.sort(key=_card_order)
+    cards = cards[:MAX_CARDS]
     s = stats(questions)
     stat_html = "".join(
         f"<div class='stat'><b>{v}</b><span>{label}</span></div>"

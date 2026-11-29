@@ -15,6 +15,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from handover.visibility.questions_pro import pro_rows
+
 
 @dataclass(frozen=True)
 class Query:
@@ -35,6 +37,7 @@ INTENT_LABELS: dict[str, str] = {
     "b2b": "B2B supplier",
     "education": "Courses & schools",
     "ecommerce": "Online shops",
+    "pro": "Professional services",
 }
 
 CITIES: tuple[tuple[str, str, str], ...] = (
@@ -306,6 +309,12 @@ def _ecommerce() -> list[Query]:
     return out
 
 
+def _pro() -> list[Query]:
+    return [
+        _q(qid, city, country, cat, text, "pro") for qid, city, country, cat, text in pro_rows()
+    ]
+
+
 def _interleave(groups: list[list[Query]]) -> tuple[Query, ...]:
     """Round-robin across intents so the first rounds already cover every kind of search."""
     out: list[Query] = []
@@ -316,7 +325,17 @@ def _interleave(groups: list[list[Query]]) -> tuple[Query, ...]:
 
 
 QUESTIONS: tuple[Query, ...] = _interleave(
-    [_local(), _product(), _software(), _travel(), _b2b(), _education(), _ecommerce(), list(HEBREW)]
+    [
+        _pro(),
+        _local(),
+        _product(),
+        _software(),
+        _travel(),
+        _b2b(),
+        _education(),
+        _ecommerce(),
+        list(HEBREW),
+    ]
 )
 
 BY_ID: dict[str, Query] = {q.id: q for q in QUESTIONS}
