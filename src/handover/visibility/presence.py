@@ -24,7 +24,7 @@ from urllib.parse import urlparse
 
 from handover.visibility.audit import Fetch, http_get
 from handover.visibility.compare import same_business
-from handover.visibility.extract import normalize
+from handover.visibility.extract import normalize, source_family
 from handover.visibility.google import GoogleSnapshot
 from handover.visibility.names import distinctive
 
@@ -34,6 +34,10 @@ _SCRIPT = re.compile(r"<(script|style|noscript)[^>]*>.*?</\1>", re.I | re.S)
 _WS = re.compile(r"\s+")
 _DIGITS = re.compile(r"\D")
 
+OWN_SITE_STANDARD = (
+    "A competitor's own site is what the engines read here — that is the bar for yours: a plain-text page "
+    "that answers this exact question (services, city, prices, how to book), in the language of the question."
+)
 OWNER_ACTION = {
     "google.com": "Google Business Profile: English name and description, exact category, same phone and address as your site.",
     "yelp.com": "Claim the free Yelp listing and complete every field — Yelp feeds all three engines.",
@@ -76,7 +80,19 @@ class PresenceReport:
         return [p for p in self.pages if p.present is False]
 
     def fix_first(self, n: int = 3) -> list[PagePresence]:
-        return self.missing[:n]
+        """The missing pages that weigh most, one entry per kind of fix (all competitor
+        sites collapse into one: the bar for your own site)."""
+        out: list[PagePresence] = []
+        seen: set[str] = set()
+        for p in self.missing:
+            key = p.action if p.action == OWN_SITE_STANDARD else p.url
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append(p)
+            if len(out) >= n:
+                break
+        return out
 
     def as_dict(self) -> dict[str, Any]:
         return {
@@ -184,12 +200,13 @@ def presence(
             report.pages.append(PagePresence(url, host, weight, None, "page could not be read"))
             continue
         why = mentions(text, names, domain, phone)
-        action = (
-            ""
-            if why
-            else OWNER_ACTION.get(
-                host, f"Get a factual mention on {host}: same name, phone and address as on Google."
-            )
-        )
+        if why:
+            action = ""
+        elif host in OWNER_ACTION:
+            action = OWNER_ACTION[host]
+        elif source_family(url) == "Business sites":
+            action = OWN_SITE_STANDARD
+        else:
+            action = f"Get a factual mention on {host}: same name, phone and address as on Google."
         report.pages.append(PagePresence(url, host, weight, bool(why), why, action))
     return report

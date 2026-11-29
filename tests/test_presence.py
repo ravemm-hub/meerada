@@ -14,6 +14,8 @@ PAGES = {
     "https://www.timeout.com/london/yoga": "The best yoga studios in London: Triyoga, Fold Yoga London in Hackney, MoreYoga and more.",
     "https://www.yelp.com/search?find=yoga": "Yelp results: Triyoga, Oca London, Yogahome.",
     "https://bestinbritain.org/yoga": "Best in Britain picks: Triyoga Camden, Yogarise Peckham.",
+    "https://www.triyoga.co.uk/classes": "Triyoga classes in Camden, Soho and Chelsea.",
+    "https://moreyoga.co.uk/studios": "MoreYoga studios across London.",
     "https://www.google.com/maps/search/yoga+london": "",
 }
 
@@ -40,7 +42,13 @@ ANSWERS = [
         ]
     ),
     _answer(["https://www.timeout.com/london/yoga", "https://bestinbritain.org/yoga"]),
-    _answer(["https://www.timeout.com/london/yoga#list"]),
+    _answer(
+        [
+            "https://www.timeout.com/london/yoga#list",
+            "https://www.triyoga.co.uk/classes",
+            "https://moreyoga.co.uk/studios",
+        ]
+    ),
 ]
 
 
@@ -53,7 +61,13 @@ def _fetch(url: str) -> tuple[int, dict[str, str], str]:
 def test_retrieval_set_counts_citations_and_skips_maps_links() -> None:
     rs = retrieval_set(ANSWERS)
     assert rs[0] == ("https://www.timeout.com/london/yoga", "timeout.com", 3)
-    assert [h for _, h, _ in rs] == ["timeout.com", "yelp.com", "bestinbritain.org"]
+    assert [h for _, h, _ in rs] == [
+        "timeout.com",
+        "yelp.com",
+        "bestinbritain.org",
+        "triyoga.co.uk",
+        "moreyoga.co.uk",
+    ]
 
 
 def test_mentions_by_name_words_domain_or_phone() -> None:
@@ -93,16 +107,23 @@ def test_presence_report_orders_missing_pages_by_weight() -> None:
         query_id="ldn-yoga",
     )
     assert fold.google_maps_rank == 1 and fold.present_on == 1
-    assert [p.host for p in fold.missing] == ["yelp.com", "bestinbritain.org"]
+    assert [p.host for p in fold.missing] == [
+        "yelp.com",
+        "bestinbritain.org",
+        "triyoga.co.uk",
+        "moreyoga.co.uk",
+    ]
     assert fold.fix_first()[0].action.startswith("Claim the free Yelp listing")
+    assert [p.host for p in fold.fix_first()] == ["yelp.com", "bestinbritain.org", "triyoga.co.uk"]
+    assert fold.fix_first()[2].action.startswith("A competitor's own site")
     d = fold.as_dict()
     assert (
-        d["checked"] == 3
+        d["checked"] == 5
         and d["fix_first"][0]["host"] == "yelp.com"
         and d["pages"][0]["evidence"] == "name: Fold Yoga London"
     )
     nobody = presence("Nobody Yoga", [], "", "", ANSWERS, None, _fetch)
-    assert nobody.google_maps_rank is None and nobody.present_on == 0 and len(nobody.missing) == 3
+    assert nobody.google_maps_rank is None and nobody.present_on == 0 and len(nobody.missing) == 5
     broken = presence(
         "Fold Yoga London", [], "", "", [_answer(["https://gone.example/x"])], None, _fetch
     )
