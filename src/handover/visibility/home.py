@@ -160,7 +160,7 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 .theatre .k{font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:.4rem}
 .theatre .k i{width:.5rem;height:.5rem;border-radius:50%;display:inline-block}.theatre .k i.g{background:#4285F4}.theatre .k i.a{background:var(--teal)}
 .theatre ol{margin:.4rem 0 0;padding:0;list-style:none;font-size:.86rem}.theatre li{display:flex;justify-content:space-between;gap:.5rem;padding:.3rem 0;border-top:1px solid var(--line)}.theatre li:first-child{border-top:0}
-.theatre li span{font-family:"IBM Plex Mono",monospace;font-size:.64rem;white-space:nowrap}.theatre .off{color:var(--bad)}.theatre .on{color:var(--good)}.theatre .n{color:var(--muted)}
+.theatre li span{font-family:"IBM Plex Mono",monospace;font-size:.64rem;white-space:nowrap}.theatre li .nm{font-family:inherit;font-size:inherit;white-space:normal}.theatre .off{color:var(--bad)}.theatre .on{color:var(--good)}.theatre .n{color:var(--muted)}
 .theatre .verdict{margin-top:.9rem;font-family:Archivo,system-ui;font-weight:800;font-size:1.02rem}.theatre .verdict b{color:var(--bad)}
 .theatre .dots{display:flex;gap:.3rem;margin-top:.7rem}.theatre .dots i{height:3px;flex:1;background:var(--line2);border-radius:2px;overflow:hidden;position:relative}.theatre .dots i.on::after{content:"";position:absolute;inset:0;background:var(--teal);animation:fill 6s linear forwards}
 @keyframes fill{from{transform:translateX(-100%)}to{transform:translateX(0)}}
@@ -267,8 +267,8 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
   var T = []; try { T = JSON.parse($('theatre-data').textContent) || []; } catch(e){}
   var ti = 0, timer = null, box = $('theatre');
   function scene(x){
-    var g = x.google.map(function(r){ return '<li><span style="font-family:inherit;font-size:inherit;white-space:normal">' + esc(r.name) + '</span><span class="' + (r.ai ? 'on' : 'off') + '">' + (r.ai ? 'AI #' + r.ai + ' · ' + r.named + '/' + x.runs : '0/' + x.runs + ' · not in AI') + '</span></li>'; }).join('');
-    var a = x.ai.map(function(r){ return '<li><span style="font-family:inherit;font-size:inherit;white-space:normal">' + esc(r.name) + '</span><span class="n">' + r.named + '/' + r.runs + '</span></li>'; }).join('') || '<li class="s">no option named</li>';
+    var g = x.google.map(function(r){ return '<li><span class="nm">' + esc(r.name) + '</span><span class="' + (r.ai ? 'on' : 'off') + '">' + (r.ai ? 'AI #' + r.ai + ' · ' + r.named + '/' + x.runs : '0/' + x.runs + ' · not in AI') + '</span></li>'; }).join('');
+    var a = x.ai.map(function(r){ return '<li><span class="nm">' + esc(r.name) + '</span><span class="n">' + r.named + '/' + r.runs + '</span></li>'; }).join('') || '<li class="s">no option named</li>';
     var dots = T.map(function(_, i){ return '<i class="' + (i === ti ? 'on' : '') + '"></i>'; }).join('');
     return '<div class="scene"' + (x.rtl ? ' dir="rtl"' : '') + '><div class="top"><span>Asked the engines <b>' + x.runs + ' times</b> · ' + esc(x.city) + '</span><span>Google Maps · ' + x.n + ' listed</span></div>'
       + '<div class="ask">“' + esc(x.q) + '”</div><div class="two"><div class="pane"><div class="k"><i class="g"></i>Google shows</div><ol>' + g + '</ol></div><div class="pane"><div class="k"><i class="a"></i>The AI names</div><ol>' + a + '</ol></div></div>'
