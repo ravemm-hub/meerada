@@ -1,9 +1,21 @@
 {
- "generated_at": "2026-11-30T06:12Z",
+ "generated_at": "2026-11-30T17:39Z",
  "source": "openrouter public catalog",
- "count": 359,
+ "count": 354,
  "new_days": 21,
  "models": [
+  {
+   "id": "stepfun/step-5",
+   "name": "StepFun: Step 5",
+   "vendor": "stepfun",
+   "price_in": 1.0,
+   "price_out": 2.7,
+   "context": 1000000,
+   "created": "2026-11-30",
+   "age_days": 0,
+   "free": false,
+   "modalities": "text+image+video"
+  },
   {
    "id": "inclusionai/lingsante-3.1-air-vl",
    "name": "inclusionAI: LingSante 3.1 Air VL",
@@ -12,7 +24,7 @@
    "price_out": 0.18,
    "context": 131072,
    "created": "2026-11-26",
-   "age_days": 3,
+   "age_days": 4,
    "free": false,
    "modalities": "text+image"
   },
@@ -96,7 +108,7 @@
    "price_out": 15.0,
    "context": 1048576,
    "created": "2026-11-18",
-   "age_days": 11,
+   "age_days": 12,
    "free": false,
    "modalities": "audio+file+image+text+video"
   },
@@ -152,11 +164,11 @@
    "id": "tencent/hy4-flash",
    "name": "Tencent: Hy4 flash",
    "vendor": "tencent",
-   "price_in": 0.035,
-   "price_out": 0.1405,
+   "price_in": 0.07,
+   "price_out": 0.281,
    "context": 1048576,
    "created": "2026-11-16",
-   "age_days": 13,
+   "age_days": 14,
    "free": false,
    "modalities": "text+image"
   },
@@ -216,7 +228,7 @@
    "price_out": 3.94,
    "context": 1024000,
    "created": "2026-11-10",
-   "age_days": 19,
+   "age_days": 20,
    "free": false,
    "modalities": "text"
   },
@@ -228,21 +240,9 @@
    "price_out": 10.0,
    "context": 1048576,
    "created": "2026-11-10",
-   "age_days": 19,
-   "free": false,
-   "modalities": "audio+file+image+text+video"
-  },
-  {
-   "id": "nex-agi/nex-n2.6",
-   "name": "Nex AGI: Nex-N2.6",
-   "vendor": "nex-agi",
-   "price_in": 0.12,
-   "price_out": 0.4,
-   "context": 262144,
-   "created": "2026-11-10",
    "age_days": 20,
    "free": false,
-   "modalities": "text+image"
+   "modalities": "audio+file+image+text+video"
   },
   {
    "id": "thinkingmachines/inkling-2-small",
@@ -312,7 +312,7 @@
    "price_out": 9.0,
    "context": 131072,
    "created": "2026-11-05",
-   "age_days": 24,
+   "age_days": 25,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -324,7 +324,7 @@
    "price_out": 0.8,
    "context": 261795,
    "created": "2026-11-05",
-   "age_days": 24,
+   "age_days": 25,
    "free": false,
    "modalities": "text"
   },
@@ -336,7 +336,7 @@
    "price_out": -1000000.0,
    "context": 2000000,
    "created": "2026-11-05",
-   "age_days": 24,
+   "age_days": 25,
    "free": false,
    "modalities": "text+image+audio+file+video"
   },
@@ -348,7 +348,7 @@
    "price_out": -1000000.0,
    "context": 2000000,
    "created": "2026-11-05",
-   "age_days": 24,
+   "age_days": 25,
    "free": false,
    "modalities": "text+image+audio+file+video"
   },
@@ -408,7 +408,7 @@
    "price_out": 1.25,
    "context": 1048576,
    "created": "2026-11-02",
-   "age_days": 27,
+   "age_days": 28,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -420,7 +420,7 @@
    "price_out": 0.5,
    "context": 1048576,
    "created": "2026-10-28",
-   "age_days": 32,
+   "age_days": 33,
    "free": false,
    "modalities": "text+image"
   },
@@ -432,7 +432,7 @@
    "price_out": 0.0,
    "context": 1048576,
    "created": "2026-10-28",
-   "age_days": 32,
+   "age_days": 33,
    "free": true,
    "modalities": "text+image"
   },
@@ -488,8 +488,8 @@
    "id": "minimax/minimax-m3.1-flash",
    "name": "MiniMax: MiniMax M3.1 Flash",
    "vendor": "minimax",
-   "price_in": 0.15,
-   "price_out": 0.6,
+   "price_in": 0.075,
+   "price_out": 0.3,
    "context": 1048576,
    "created": "2026-10-19",
    "age_days": 42,
@@ -500,11 +500,11 @@
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "vendor": "deepseek",
-   "price_in": 0.3,
-   "price_out": 1.2,
+   "price_in": 0.15,
+   "price_out": 0.6,
    "context": 1048576,
    "created": "2026-10-17",
-   "age_days": 43,
+   "age_days": 44,
    "free": false,
    "modalities": "text+image"
   },
@@ -528,7 +528,7 @@
    "price_out": 1.0,
    "context": 1048576,
    "created": "2026-10-16",
-   "age_days": 44,
+   "age_days": 45,
    "free": false,
    "modalities": "text"
   },
@@ -540,30 +540,6 @@
    "price_out": 0.13,
    "context": 262144,
    "created": "2026-10-16",
-   "age_days": 45,
-   "free": false,
-   "modalities": "text+image"
-  },
-  {
-   "id": "moondream/moondream3-preview",
-   "name": "Moondream: Moondream 3 Preview",
-   "vendor": "moondream",
-   "price_in": 0.3,
-   "price_out": 2.5,
-   "context": 32000,
-   "created": "2026-10-15",
-   "age_days": 45,
-   "free": false,
-   "modalities": "text+image"
-  },
-  {
-   "id": "moondream/moondream3.1-9b-a2b",
-   "name": "Moondream: Moondream 3.1",
-   "vendor": "moondream",
-   "price_in": 0.3,
-   "price_out": 2.5,
-   "context": 32000,
-   "created": "2026-10-15",
    "age_days": 45,
    "free": false,
    "modalities": "text+image"
@@ -588,7 +564,7 @@
    "price_out": 0.45,
    "context": 1048576,
    "created": "2026-10-15",
-   "age_days": 45,
+   "age_days": 46,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -600,7 +576,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-10-15",
-   "age_days": 45,
+   "age_days": 46,
    "free": true,
    "modalities": "text+image+video"
   },
@@ -612,7 +588,7 @@
    "price_out": 0.7,
    "context": 128000,
    "created": "2026-10-13",
-   "age_days": 47,
+   "age_days": 48,
    "free": false,
    "modalities": "text"
   },
@@ -624,7 +600,7 @@
    "price_out": 10.0,
    "context": 1048576,
    "created": "2026-10-13",
-   "age_days": 47,
+   "age_days": 48,
    "free": false,
    "modalities": "audio+file+image+text+video"
   },
@@ -636,7 +612,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-10-13",
-   "age_days": 47,
+   "age_days": 48,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -648,7 +624,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-10-13",
-   "age_days": 47,
+   "age_days": 48,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -660,7 +636,7 @@
    "price_out": 20.0,
    "context": 1048576,
    "created": "2026-10-12",
-   "age_days": 48,
+   "age_days": 49,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -670,9 +646,9 @@
    "vendor": "stepfun",
    "price_in": 1.0,
    "price_out": 2.7,
-   "context": 1000000,
+   "context": 262144,
    "created": "2026-10-08",
-   "age_days": 52,
+   "age_days": 53,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -696,7 +672,7 @@
    "price_out": 7.5,
    "context": 65536,
    "created": "2026-10-06",
-   "age_days": 54,
+   "age_days": 55,
    "free": false,
    "modalities": "image+text"
   },
@@ -708,7 +684,7 @@
    "price_out": 2.1,
    "context": 1048576,
    "created": "2026-10-06",
-   "age_days": 54,
+   "age_days": 55,
    "free": false,
    "modalities": "text+image"
   },
@@ -720,7 +696,7 @@
    "price_out": 0.225,
    "context": 1048576,
    "created": "2026-10-02",
-   "age_days": 58,
+   "age_days": 59,
    "free": false,
    "modalities": "text"
   },
@@ -732,7 +708,7 @@
    "price_out": 10.0,
    "context": 1050000,
    "created": "2026-09-29",
-   "age_days": 61,
+   "age_days": 62,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -744,7 +720,7 @@
    "price_out": 10.0,
    "context": 1050000,
    "created": "2026-09-29",
-   "age_days": 61,
+   "age_days": 62,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -768,7 +744,7 @@
    "price_out": 1.5,
    "context": 36864,
    "created": "2026-09-25",
-   "age_days": 65,
+   "age_days": 66,
    "free": false,
    "modalities": "text+image+video+audio"
   },
@@ -828,7 +804,7 @@
    "price_out": 1.4,
    "context": 262144,
    "created": "2026-09-23",
-   "age_days": 67,
+   "age_days": 68,
    "free": false,
    "modalities": "text"
   },
@@ -840,7 +816,7 @@
    "price_out": 6.0,
    "context": 262144,
    "created": "2026-09-23",
-   "age_days": 67,
+   "age_days": 68,
    "free": false,
    "modalities": "text"
   },
@@ -852,7 +828,7 @@
    "price_out": 0.2,
    "context": 524288,
    "created": "2026-09-23",
-   "age_days": 67,
+   "age_days": 68,
    "free": false,
    "modalities": "text"
   },
@@ -924,7 +900,7 @@
    "price_out": 20.0,
    "context": 1000000,
    "created": "2026-09-22",
-   "age_days": 68,
+   "age_days": 69,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -972,7 +948,7 @@
    "price_out": 6.0,
    "context": 500000,
    "created": "2026-09-21",
-   "age_days": 69,
+   "age_days": 70,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1020,7 +996,7 @@
    "price_out": 1.25,
    "context": 1048576,
    "created": "2026-09-18",
-   "age_days": 72,
+   "age_days": 73,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1080,7 +1056,7 @@
    "price_out": 0.18,
    "context": 131072,
    "created": "2026-09-10",
-   "age_days": 80,
+   "age_days": 81,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1092,31 +1068,7 @@
    "price_out": 0.567,
    "context": 1048576,
    "created": "2026-09-10",
-   "age_days": 80,
-   "free": false,
-   "modalities": "text+image"
-  },
-  {
-   "id": "nex-agi/nex-n2.5-mini",
-   "name": "Nex AGI: Nex-N2.5-Mini",
-   "vendor": "nex-agi",
-   "price_in": 0.025,
-   "price_out": 0.1,
-   "context": 262144,
-   "created": "2026-09-08",
-   "age_days": 82,
-   "free": false,
-   "modalities": "text+image"
-  },
-  {
-   "id": "nex-agi/nex-n2.5-pro",
-   "name": "Nex AGI: Nex-N2.5-Pro",
-   "vendor": "nex-agi",
-   "price_in": 0.075,
-   "price_out": 0.25,
-   "context": 262144,
-   "created": "2026-09-08",
-   "age_days": 82,
+   "age_days": 81,
    "free": false,
    "modalities": "text+image"
   },
@@ -1188,7 +1140,7 @@
    "price_out": 4.125,
    "context": 1048576,
    "created": "2026-09-02",
-   "age_days": 88,
+   "age_days": 89,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -1220,8 +1172,8 @@
    "id": "tencent/hy4-preview",
    "name": "Tencent: Hy4 preview",
    "vendor": "tencent",
-   "price_in": 0.834,
-   "price_out": 2.501,
+   "price_in": 0.7506,
+   "price_out": 2.2509,
    "context": 1048576,
    "created": "2026-08-28",
    "age_days": 94,
@@ -1244,11 +1196,11 @@
    "id": "z-ai/glm-5.3-flash",
    "name": "Z.ai: GLM 5.3 Flash",
    "vendor": "z-ai",
-   "price_in": 0.105,
-   "price_out": 0.34,
+   "price_in": 0.0356,
+   "price_out": 0.0815,
    "context": 1048576,
    "created": "2026-08-26",
-   "age_days": 95,
+   "age_days": 96,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1272,7 +1224,7 @@
    "price_out": 0.6468,
    "context": 1048576,
    "created": "2026-08-21",
-   "age_days": 100,
+   "age_days": 101,
    "free": false,
    "modalities": "text+image"
   },
@@ -1284,7 +1236,7 @@
    "price_out": 0.177,
    "context": 8192,
    "created": "2026-08-20",
-   "age_days": 101,
+   "age_days": 102,
    "free": false,
    "modalities": "text"
   },
@@ -1296,7 +1248,7 @@
    "price_out": 0.295,
    "context": 8192,
    "created": "2026-08-20",
-   "age_days": 101,
+   "age_days": 102,
    "free": false,
    "modalities": "text"
   },
@@ -1308,7 +1260,7 @@
    "price_out": 0.295,
    "context": 8192,
    "created": "2026-08-19",
-   "age_days": 102,
+   "age_days": 103,
    "free": false,
    "modalities": "text"
   },
@@ -1332,7 +1284,7 @@
    "price_out": 1.96,
    "context": 1024000,
    "created": "2026-08-14",
-   "age_days": 107,
+   "age_days": 108,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1344,7 +1296,7 @@
    "price_out": 3.75,
    "context": 1048576,
    "created": "2026-08-13",
-   "age_days": 108,
+   "age_days": 109,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -1356,7 +1308,7 @@
    "price_out": 2.5,
    "context": 262144,
    "created": "2026-08-12",
-   "age_days": 109,
+   "age_days": 110,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1368,7 +1320,7 @@
    "price_out": 6.0,
    "context": 1000000,
    "created": "2026-08-12",
-   "age_days": 109,
+   "age_days": 110,
    "free": false,
    "modalities": "text"
   },
@@ -1380,7 +1332,7 @@
    "price_out": 5.0,
    "context": 1048576,
    "created": "2026-08-12",
-   "age_days": 109,
+   "age_days": 110,
    "free": false,
    "modalities": "text"
   },
@@ -1392,7 +1344,7 @@
    "price_out": 6.0,
    "context": 500000,
    "created": "2026-08-12",
-   "age_days": 109,
+   "age_days": 110,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1404,7 +1356,7 @@
    "price_out": 0.2,
    "context": 1048576,
    "created": "2026-08-11",
-   "age_days": 110,
+   "age_days": 111,
    "free": false,
    "modalities": "text"
   },
@@ -1416,7 +1368,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-08-11",
-   "age_days": 110,
+   "age_days": 111,
    "free": true,
    "modalities": "text"
   },
@@ -1440,7 +1392,7 @@
    "price_out": 0.6,
    "context": 524288,
    "created": "2026-08-10",
-   "age_days": 111,
+   "age_days": 112,
    "free": false,
    "modalities": "text"
   },
@@ -1455,18 +1407,6 @@
    "age_days": 112,
    "free": false,
    "modalities": "text+image"
-  },
-  {
-   "id": "inclusionai/ling-3.0-tiny",
-   "name": "inclusionAI: Ling 3.0 Tiny",
-   "vendor": "inclusionai",
-   "price_in": 0.015,
-   "price_out": 0.045,
-   "context": 262144,
-   "created": "2026-08-06",
-   "age_days": 115,
-   "free": false,
-   "modalities": "text"
   },
   {
    "id": "meta/muse-spark-1.2",
@@ -1488,7 +1428,7 @@
    "price_out": 0.27,
    "context": 1048576,
    "created": "2026-07-31",
-   "age_days": 121,
+   "age_days": 122,
    "free": false,
    "modalities": "text"
   },
@@ -1524,7 +1464,7 @@
    "price_out": 25.0,
    "context": 1000000,
    "created": "2026-07-24",
-   "age_days": 128,
+   "age_days": 129,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1536,7 +1476,7 @@
    "price_out": 0.063,
    "context": 262144,
    "created": "2026-07-23",
-   "age_days": 129,
+   "age_days": 130,
    "free": false,
    "modalities": "text"
   },
@@ -1548,7 +1488,7 @@
    "price_out": 3.75,
    "context": 1048576,
    "created": "2026-07-21",
-   "age_days": 131,
+   "age_days": 132,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -1560,7 +1500,7 @@
    "price_out": 2.5,
    "context": 1048576,
    "created": "2026-07-21",
-   "age_days": 131,
+   "age_days": 132,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -1596,7 +1536,7 @@
    "price_out": 16.0,
    "context": 1048576,
    "created": "2026-07-16",
-   "age_days": 136,
+   "age_days": 137,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1608,7 +1548,7 @@
    "price_out": 4.25,
    "context": 1048576,
    "created": "2026-07-16",
-   "age_days": 136,
+   "age_days": 137,
    "free": false,
    "modalities": "text+image+video+file"
   },
@@ -1620,7 +1560,7 @@
    "price_out": 1.2,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 143,
+   "age_days": 144,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1632,7 +1572,7 @@
    "price_out": 1.2,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 143,
+   "age_days": 144,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1644,7 +1584,7 @@
    "price_out": 12.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 143,
+   "age_days": 144,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1656,7 +1596,7 @@
    "price_out": 12.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 143,
+   "age_days": 144,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1668,7 +1608,7 @@
    "price_out": 20.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 143,
+   "age_days": 144,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1680,7 +1620,7 @@
    "price_out": 20.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 143,
+   "age_days": 144,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1692,7 +1632,7 @@
    "price_out": 6.0,
    "context": 500000,
    "created": "2026-07-08",
-   "age_days": 144,
+   "age_days": 145,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1704,7 +1644,7 @@
    "price_out": 1.4,
    "context": 131072,
    "created": "2026-07-07",
-   "age_days": 145,
+   "age_days": 146,
    "free": false,
    "modalities": "text"
   },
@@ -1716,7 +1656,7 @@
    "price_out": 6.0,
    "context": 131072,
    "created": "2026-07-07",
-   "age_days": 145,
+   "age_days": 146,
    "free": false,
    "modalities": "text"
   },
@@ -1724,11 +1664,11 @@
    "id": "tencent/hy3",
    "name": "Tencent: Hy3",
    "vendor": "tencent",
-   "price_in": 0.132,
-   "price_out": 0.528,
+   "price_in": 0.0825,
+   "price_out": 0.33,
    "context": 262144,
    "created": "2026-07-06",
-   "age_days": 146,
+   "age_days": 147,
    "free": false,
    "modalities": "text"
   },
@@ -1752,7 +1692,7 @@
    "price_out": 1.5,
    "context": 65536,
    "created": "2026-06-30",
-   "age_days": 152,
+   "age_days": 153,
    "free": false,
    "modalities": "image+text"
   },
@@ -1812,7 +1752,7 @@
    "price_out": -1000000.0,
    "context": 1000000,
    "created": "2026-06-13",
-   "age_days": 169,
+   "age_days": 170,
    "free": false,
    "modalities": "text"
   },
@@ -1820,11 +1760,11 @@
    "id": "moonshotai/kimi-k2.7-code",
    "name": "MoonshotAI: Kimi K2.7 Code",
    "vendor": "moonshotai",
-   "price_in": 0.6,
-   "price_out": 3.0,
+   "price_in": 0.63,
+   "price_out": 3.5,
    "context": 262144,
    "created": "2026-06-12",
-   "age_days": 170,
+   "age_days": 171,
    "free": false,
    "modalities": "text+image"
   },
@@ -1836,7 +1776,7 @@
    "price_out": 50.0,
    "context": 1000000,
    "created": "2026-06-09",
-   "age_days": 173,
+   "age_days": 174,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1872,7 +1812,7 @@
    "price_out": 1.28,
    "context": 1000000,
    "created": "2026-06-03",
-   "age_days": 179,
+   "age_days": 180,
    "free": false,
    "modalities": "text+image"
   },
@@ -1884,7 +1824,7 @@
    "price_out": 1.2,
    "context": 1048576,
    "created": "2026-05-31",
-   "age_days": 182,
+   "age_days": 183,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1896,7 +1836,7 @@
    "price_out": 1.15,
    "context": 256000,
    "created": "2026-05-28",
-   "age_days": 185,
+   "age_days": 186,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1920,7 +1860,7 @@
    "price_out": 4.425,
    "context": 1000000,
    "created": "2026-05-21",
-   "age_days": 192,
+   "age_days": 193,
    "free": false,
    "modalities": "text"
   },
@@ -1932,7 +1872,7 @@
    "price_out": 9.0,
    "context": 1048576,
    "created": "2026-05-19",
-   "age_days": 194,
+   "age_days": 195,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -1944,7 +1884,7 @@
    "price_out": 1.5,
    "context": 32768,
    "created": "2026-05-12",
-   "age_days": 201,
+   "age_days": 202,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1956,7 +1896,7 @@
    "price_out": 1.5,
    "context": 1048576,
    "created": "2026-05-07",
-   "age_days": 206,
+   "age_days": 207,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -1968,7 +1908,7 @@
    "price_out": 30.0,
    "context": 400000,
    "created": "2026-05-05",
-   "age_days": 208,
+   "age_days": 209,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1992,7 +1932,7 @@
    "price_out": 7.5,
    "context": 262144,
    "created": "2026-04-30",
-   "age_days": 213,
+   "age_days": 214,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -2004,7 +1944,7 @@
    "price_out": 0.0,
    "context": 256000,
    "created": "2026-04-28",
-   "age_days": 215,
+   "age_days": 216,
    "free": true,
    "modalities": "text+audio+image+video"
   },
@@ -2064,7 +2004,7 @@
    "price_out": 180.0,
    "context": 1050000,
    "created": "2026-04-24",
-   "age_days": 219,
+   "age_days": 220,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -2076,7 +2016,7 @@
    "price_out": 30.0,
    "context": 1050000,
    "created": "2026-04-24",
-   "age_days": 219,
+   "age_days": 220,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -2084,8 +2024,8 @@
    "id": "deepseek/deepseek-v4-pro",
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "vendor": "deepseek",
-   "price_in": 0.8882,
-   "price_out": 1.5069,
+   "price_in": 0.7691,
+   "price_out": 1.5851,
    "context": 1048576,
    "created": "2026-04-24",
    "age_days": 220,
@@ -2136,7 +2076,7 @@
    "price_out": 3.41,
    "context": 262144,
    "created": "2026-04-20",
-   "age_days": 223,
+   "age_days": 224,
    "free": false,
    "modalities": "text+image"
   },
@@ -2148,7 +2088,7 @@
    "price_out": 25.0,
    "context": 1000000,
    "created": "2026-04-16",
-   "age_days": 227,
+   "age_days": 228,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -2160,7 +2100,7 @@
    "price_out": 4.4,
    "context": 204800,
    "created": "2026-04-07",
-   "age_days": 236,
+   "age_days": 237,
    "free": false,
    "modalities": "text"
   },
@@ -2172,7 +2112,7 @@
    "price_out": 0.3,
    "context": 262144,
    "created": "2026-04-03",
-   "age_days": 240,
+   "age_days": 241,
    "free": false,
    "modalities": "image+text+video"
   },
@@ -2184,7 +2124,7 @@
    "price_out": 0.0,
    "context": 262144,
    "created": "2026-04-03",
-   "age_days": 240,
+   "age_days": 241,
    "free": true,
    "modalities": "image+text+video"
   },
@@ -2196,7 +2136,7 @@
    "price_out": 0.4,
    "context": 262144,
    "created": "2026-04-02",
-   "age_days": 241,
+   "age_days": 242,
    "free": false,
    "modalities": "image+text+video"
   },
@@ -2208,7 +2148,7 @@
    "price_out": 0.0,
    "context": 262144,
    "created": "2026-04-02",
-   "age_days": 241,
+   "age_days": 242,
    "free": true,
    "modalities": "image+text+video"
   },
@@ -2220,7 +2160,7 @@
    "price_out": 1.95,
    "context": 1000000,
    "created": "2026-04-02",
-   "age_days": 241,
+   "age_days": 242,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2232,7 +2172,7 @@
    "price_out": 4.0,
    "context": 202752,
    "created": "2026-04-01",
-   "age_days": 242,
+   "age_days": 243,
    "free": false,
    "modalities": "image+text+video"
   },
@@ -2292,7 +2232,7 @@
    "price_out": 0.1,
    "context": 16384,
    "created": "2026-03-20",
-   "age_days": 254,
+   "age_days": 255,
    "free": false,
    "modalities": "image+text+video"
   },
@@ -2304,7 +2244,7 @@
    "price_out": 1.8,
    "context": 196608,
    "created": "2026-03-18",
-   "age_days": 256,
+   "age_days": 257,
    "free": false,
    "modalities": "text"
   },
@@ -2316,7 +2256,7 @@
    "price_out": 1.25,
    "context": 400000,
    "created": "2026-03-17",
-   "age_days": 257,
+   "age_days": 258,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -2328,7 +2268,7 @@
    "price_out": 4.5,
    "context": 400000,
    "created": "2026-03-17",
-   "age_days": 257,
+   "age_days": 258,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -2352,7 +2292,7 @@
    "price_out": 4.0,
    "context": 202752,
    "created": "2026-03-15",
-   "age_days": 259,
+   "age_days": 260,
    "free": false,
    "modalities": "text"
   },
@@ -2364,7 +2304,7 @@
    "price_out": 0.4,
    "context": 262144,
    "created": "2026-03-11",
-   "age_days": 263,
+   "age_days": 264,
    "free": false,
    "modalities": "text"
   },
@@ -2376,7 +2316,7 @@
    "price_out": 2.0,
    "context": 262144,
    "created": "2026-03-10",
-   "age_days": 264,
+   "age_days": 265,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2384,11 +2324,11 @@
    "id": "qwen/qwen3.5-9b",
    "name": "Qwen: Qwen3.5-9B",
    "vendor": "qwen",
-   "price_in": 0.076,
-   "price_out": 0.112,
+   "price_in": 0.085,
+   "price_out": 0.125,
    "context": 262144,
    "created": "2026-03-10",
-   "age_days": 264,
+   "age_days": 265,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2448,7 +2388,7 @@
    "price_out": 3.0,
    "context": 65536,
    "created": "2026-02-26",
-   "age_days": 276,
+   "age_days": 277,
    "free": false,
    "modalities": "image+text"
   },
@@ -2544,7 +2484,7 @@
    "price_out": 12.0,
    "context": 1048576,
    "created": "2026-02-19",
-   "age_days": 283,
+   "age_days": 284,
    "free": false,
    "modalities": "audio+file+image+text+video"
   },
@@ -2556,7 +2496,7 @@
    "price_out": 15.0,
    "context": 1000000,
    "created": "2026-02-17",
-   "age_days": 285,
+   "age_days": 286,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -2568,7 +2508,7 @@
    "price_out": 1.56,
    "context": 1000000,
    "created": "2026-02-16",
-   "age_days": 286,
+   "age_days": 287,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2580,7 +2520,7 @@
    "price_out": 3.6,
    "context": 262144,
    "created": "2026-02-16",
-   "age_days": 286,
+   "age_days": 287,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2592,7 +2532,7 @@
    "price_out": 1.2,
    "context": 65536,
    "created": "2026-02-12",
-   "age_days": 290,
+   "age_days": 291,
    "free": false,
    "modalities": "text"
   },
@@ -2604,7 +2544,7 @@
    "price_out": 3.2,
    "context": 204800,
    "created": "2026-02-11",
-   "age_days": 291,
+   "age_days": 292,
    "free": false,
    "modalities": "text"
   },
@@ -2616,7 +2556,7 @@
    "price_out": 25.0,
    "context": 1000000,
    "created": "2026-02-04",
-   "age_days": 298,
+   "age_days": 299,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -2664,7 +2604,7 @@
    "price_out": 6.0,
    "context": 1040000,
    "created": "2026-01-21",
-   "age_days": 312,
+   "age_days": 313,
    "free": false,
    "modalities": "text"
   },
@@ -2700,7 +2640,7 @@
    "price_out": 0.4,
    "context": 131072,
    "created": "2026-01-19",
-   "age_days": 314,
+   "age_days": 315,
    "free": false,
    "modalities": "text"
   },
@@ -2712,7 +2652,7 @@
    "price_out": 14.0,
    "context": 400000,
    "created": "2026-01-14",
-   "age_days": 319,
+   "age_days": 320,
    "free": false,
    "modalities": "text+image"
   },
@@ -2736,7 +2676,7 @@
    "price_out": 3.0,
    "context": 1048576,
    "created": "2025-12-17",
-   "age_days": 347,
+   "age_days": 348,
    "free": false,
    "modalities": "text+image+file+audio+video"
   },
@@ -2748,7 +2688,7 @@
    "price_out": 0.24,
    "context": 262144,
    "created": "2025-12-14",
-   "age_days": 350,
+   "age_days": 351,
    "free": false,
    "modalities": "text"
   },
@@ -2796,7 +2736,7 @@
    "price_out": 2.0,
    "context": 262144,
    "created": "2025-12-09",
-   "age_days": 355,
+   "age_days": 356,
    "free": false,
    "modalities": "text+file"
   },
@@ -2808,7 +2748,7 @@
    "price_out": 3.0,
    "context": 256000,
    "created": "2025-12-08",
-   "age_days": 356,
+   "age_days": 357,
    "free": false,
    "modalities": "text"
   },
@@ -2820,7 +2760,7 @@
    "price_out": 0.9,
    "context": 131072,
    "created": "2025-12-08",
-   "age_days": 356,
+   "age_days": 357,
    "free": false,
    "modalities": "image+text+video"
   },
@@ -2856,7 +2796,7 @@
    "price_out": 2.5,
    "context": 1000000,
    "created": "2025-12-02",
-   "age_days": 362,
+   "age_days": 363,
    "free": false,
    "modalities": "text+image+video+file"
   },
@@ -2868,7 +2808,7 @@
    "price_out": 0.2,
    "context": 262144,
    "created": "2025-12-02",
-   "age_days": 362,
+   "age_days": 363,
    "free": false,
    "modalities": "text+image"
   },
@@ -2880,7 +2820,7 @@
    "price_out": 0.15,
    "context": 262144,
    "created": "2025-12-02",
-   "age_days": 362,
+   "age_days": 363,
    "free": false,
    "modalities": "text+image"
   },
@@ -2892,7 +2832,7 @@
    "price_out": 0.1,
    "context": 131072,
    "created": "2025-12-02",
-   "age_days": 362,
+   "age_days": 363,
    "free": false,
    "modalities": "text+image"
   },
@@ -2916,7 +2856,7 @@
    "price_out": 0.38,
    "context": 163840,
    "created": "2025-12-01",
-   "age_days": 363,
+   "age_days": 364,
    "free": false,
    "modalities": "text"
   },
@@ -2940,7 +2880,7 @@
    "price_out": 12.0,
    "context": 65536,
    "created": "2025-11-20",
-   "age_days": 374,
+   "age_days": 375,
    "free": false,
    "modalities": "image+text"
   },
@@ -3012,7 +2952,7 @@
    "price_out": 0.3,
    "context": 32768,
    "created": "2025-10-30",
-   "age_days": 395,
+   "age_days": 396,
    "free": false,
    "modalities": "text+audio+file"
   },
@@ -3024,7 +2964,7 @@
    "price_out": 0.3,
    "context": 131072,
    "created": "2025-10-29",
-   "age_days": 396,
+   "age_days": 397,
    "free": false,
    "modalities": "text"
   },
@@ -3036,7 +2976,7 @@
    "price_out": 2.0,
    "context": 400000,
    "created": "2025-10-16",
-   "age_days": 409,
+   "age_days": 410,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -3048,7 +2988,7 @@
    "price_out": 5.0,
    "context": 200000,
    "created": "2025-10-15",
-   "age_days": 410,
+   "age_days": 411,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -3060,7 +3000,7 @@
    "price_out": 0.75,
    "context": 262144,
    "created": "2025-10-14",
-   "age_days": 411,
+   "age_days": 412,
    "free": false,
    "modalities": "image+text"
   },
@@ -3072,7 +3012,7 @@
    "price_out": 10.0,
    "context": 400000,
    "created": "2025-10-14",
-   "age_days": 411,
+   "age_days": 412,
    "free": false,
    "modalities": "image+text+file"
   },
@@ -3120,7 +3060,7 @@
    "price_out": 2.0,
    "context": 202752,
    "created": "2025-09-30",
-   "age_days": 425,
+   "age_days": 426,
    "free": false,
    "modalities": "text"
   },
@@ -3132,7 +3072,7 @@
    "price_out": 15.0,
    "context": 1000000,
    "created": "2025-09-29",
-   "age_days": 426,
+   "age_days": 427,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -3144,7 +3084,7 @@
    "price_out": 0.41,
    "context": 163840,
    "created": "2025-09-29",
-   "age_days": 426,
+   "age_days": 427,
    "free": false,
    "modalities": "text"
   },
@@ -3168,7 +3108,7 @@
    "price_out": 1.25,
    "context": 256000,
    "created": "2025-09-26",
-   "age_days": 429,
+   "age_days": 430,
    "free": false,
    "modalities": "text"
   },
@@ -3192,7 +3132,7 @@
    "price_out": 1.0,
    "context": 163840,
    "created": "2025-09-22",
-   "age_days": 433,
+   "age_days": 434,
    "free": false,
    "modalities": "text"
   },
@@ -3204,7 +3144,7 @@
    "price_out": 0.975,
    "context": 1000000,
    "created": "2025-09-17",
-   "age_days": 438,
+   "age_days": 439,
    "free": false,
    "modalities": "text"
   },
@@ -3216,7 +3156,7 @@
    "price_out": 1.1,
    "context": 262144,
    "created": "2025-09-11",
-   "age_days": 444,
+   "age_days": 445,
    "free": false,
    "modalities": "text"
   },
@@ -3252,7 +3192,7 @@
    "price_out": 0.95,
    "context": 163840,
    "created": "2025-08-21",
-   "age_days": 465,
+   "age_days": 466,
    "free": false,
    "modalities": "text"
   },
@@ -3264,7 +3204,7 @@
    "price_out": 1.8,
    "context": 65536,
    "created": "2025-08-11",
-   "age_days": 475,
+   "age_days": 476,
    "free": false,
    "modalities": "text+image"
   },
@@ -3276,7 +3216,7 @@
    "price_out": 10.0,
    "context": 400000,
    "created": "2025-08-07",
-   "age_days": 479,
+   "age_days": 480,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -3288,7 +3228,7 @@
    "price_out": 2.0,
    "context": 400000,
    "created": "2025-08-07",
-   "age_days": 479,
+   "age_days": 480,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -3300,7 +3240,7 @@
    "price_out": 0.4,
    "context": 400000,
    "created": "2025-08-07",
-   "age_days": 479,
+   "age_days": 480,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -3312,7 +3252,7 @@
    "price_out": 0.25,
    "context": 131072,
    "created": "2025-08-05",
-   "age_days": 481,
+   "age_days": 482,
    "free": false,
    "modalities": "text"
   },
@@ -3324,7 +3264,7 @@
    "price_out": 0.3,
    "context": 131072,
    "created": "2025-08-05",
-   "age_days": 481,
+   "age_days": 482,
    "free": false,
    "modalities": "text"
   },
@@ -3336,7 +3276,7 @@
    "price_out": 75.0,
    "context": 200000,
    "created": "2025-08-05",
-   "age_days": 481,
+   "age_days": 482,
    "free": false,
    "modalities": "image+text+file"
   },
@@ -3360,7 +3300,7 @@
    "price_out": 0.28,
    "context": 262144,
    "created": "2025-07-31",
-   "age_days": 486,
+   "age_days": 487,
    "free": false,
    "modalities": "text"
   },
@@ -3372,7 +3312,7 @@
    "price_out": 0.3,
    "context": 262144,
    "created": "2025-07-29",
-   "age_days": 488,
+   "age_days": 489,
    "free": false,
    "modalities": "text"
   },
@@ -3420,7 +3360,7 @@
    "price_out": 0.2,
    "context": 128000,
    "created": "2025-07-22",
-   "age_days": 495,
+   "age_days": 496,
    "free": false,
    "modalities": "image+text"
   },
@@ -3432,7 +3372,7 @@
    "price_out": 0.4,
    "context": 1048576,
    "created": "2025-07-22",
-   "age_days": 495,
+   "age_days": 496,
    "free": false,
    "modalities": "text+image+file+audio+video"
   },
@@ -3444,7 +3384,7 @@
    "price_out": 0.8,
    "context": 262144,
    "created": "2025-07-21",
-   "age_days": 496,
+   "age_days": 497,
    "free": false,
    "modalities": "text"
   },
@@ -3468,7 +3408,7 @@
    "price_out": 2.625,
    "context": 131072,
    "created": "2025-07-08",
-   "age_days": 509,
+   "age_days": 510,
    "free": false,
    "modalities": "text"
   },
@@ -3516,7 +3456,7 @@
    "price_out": 2.5,
    "context": 1048576,
    "created": "2025-06-17",
-   "age_days": 530,
+   "age_days": 531,
    "free": false,
    "modalities": "file+image+text+audio+video"
   },
@@ -3528,7 +3468,7 @@
    "price_out": 10.0,
    "context": 1048576,
    "created": "2025-06-17",
-   "age_days": 530,
+   "age_days": 531,
    "free": false,
    "modalities": "text+image+file+audio+video"
   },
@@ -3552,7 +3492,7 @@
    "price_out": 10.0,
    "context": 1048576,
    "created": "2025-06-05",
-   "age_days": 542,
+   "age_days": 543,
    "free": false,
    "modalities": "file+image+text+audio"
   },
@@ -3624,7 +3564,7 @@
    "price_out": 8.0,
    "context": 200000,
    "created": "2025-04-16",
-   "age_days": 592,
+   "age_days": 593,
    "free": false,
    "modalities": "image+text+file"
   },
@@ -3636,7 +3576,7 @@
    "price_out": 8.0,
    "context": 1047576,
    "created": "2025-04-14",
-   "age_days": 594,
+   "age_days": 595,
    "free": false,
    "modalities": "image+text+file"
   },
@@ -3648,7 +3588,7 @@
    "price_out": 1.6,
    "context": 1047576,
    "created": "2025-04-14",
-   "age_days": 594,
+   "age_days": 595,
    "free": false,
    "modalities": "image+text+file"
   },
@@ -3660,7 +3600,7 @@
    "price_out": 0.4,
    "context": 1047576,
    "created": "2025-04-14",
-   "age_days": 594,
+   "age_days": 595,
    "free": false,
    "modalities": "image+text+file"
   },
@@ -3696,7 +3636,7 @@
    "price_out": 1.0,
    "context": 163840,
    "created": "2025-03-24",
-   "age_days": 615,
+   "age_days": 616,
    "free": false,
    "modalities": "text"
   },
@@ -3828,7 +3768,7 @@
    "price_out": 0.6,
    "context": 32768,
    "created": "2025-02-17",
-   "age_days": 650,
+   "age_days": 651,
    "free": false,
    "modalities": "text+file"
   },
@@ -3852,7 +3792,7 @@
    "price_out": 1.0,
    "context": 128000,
    "created": "2025-02-01",
-   "age_days": 666,
+   "age_days": 667,
    "free": false,
    "modalities": "text+image"
   },
@@ -3864,7 +3804,7 @@
    "price_out": 0.78,
    "context": 1000000,
    "created": "2025-02-01",
-   "age_days": 666,
+   "age_days": 667,
    "free": false,
    "modalities": "text"
   },
@@ -3876,7 +3816,7 @@
    "price_out": 0.08,
    "context": 32768,
    "created": "2025-01-30",
-   "age_days": 668,
+   "age_days": 669,
    "free": false,
    "modalities": "text"
   },
@@ -3900,7 +3840,7 @@
    "price_out": 0.14,
    "context": 16384,
    "created": "2025-01-10",
-   "age_days": 688,
+   "age_days": 689,
    "free": false,
    "modalities": "text"
   },
@@ -3924,7 +3864,7 @@
    "price_out": 0.15,
    "context": 128000,
    "created": "2024-12-14",
-   "age_days": 715,
+   "age_days": 716,
    "free": false,
    "modalities": "text"
   },
@@ -3936,7 +3876,7 @@
    "price_out": 0.79,
    "context": 131072,
    "created": "2024-12-06",
-   "age_days": 723,
+   "age_days": 724,
    "free": false,
    "modalities": "text"
   },
