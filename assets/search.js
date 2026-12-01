@@ -7,7 +7,7 @@
   var esc = function(s){ return String(s==null?'':s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
   var heb = function(s){ return /[֐-׿]/.test(s); };
   var index = null, current = null;
-  fetch('s/index.json', { cache: 'no-cache' }).then(function(r){ return r.json(); }).then(function(d){ index = d.queries || []; var ex = index.slice(0, 6).map(function(q){ return '<a href="#" data-q="'+esc(q.text)+'">'+esc(q.city)+' · '+esc(q.category)+'</a>'; }).join(''); $('hint').innerHTML = 'Try: '+ex; }).catch(function(){ index = []; });
+  fetch('s/index.json', { cache: 'no-cache' }).then(function(r){ return r.json(); }).then(function(d){ index = d.queries || []; var IL = /Tel Aviv|Haifa|Jerusalem|Israel|Eilat/; var ex = index.filter(function(q){ return q.intent === 'pro'; }).concat(index.filter(function(q){ return q.intent !== 'pro' && !IL.test(q.city || ''); })).slice(0, 6).map(function(q){ return '<a href="#" data-q="'+esc(q.text)+'">'+esc(q.city)+' · '+esc(q.category)+'</a>'; }).join(''); $('hint').innerHTML = 'Try: '+ex; }).catch(function(){ index = []; });
   $('hint').addEventListener('click', function(e){ var a = e.target.closest('a[data-q]'); if (!a) return; e.preventDefault(); $('q').value = a.getAttribute('data-q'); go(); });
 
   function tokens(s){ return s.toLowerCase().replace(/[^\w֐-׿ ]+/g,' ').split(/\s+/).filter(function(t){ return t.length > 2; }); }
