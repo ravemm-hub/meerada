@@ -97,8 +97,8 @@ def test_home_builds_cards_and_headline_numbers(tmp_path: Path) -> None:
     assert (
         "<b>79%</b>" in html
         and "$29" in html
-        and "'/search?q='" in html
-        and "search_claims" in html
+        and "assets/search.js" in html
+        and 'id="cf"' in html
     )
     assert "the only engine that measures" in html and "4.3★ or 20 reviews" in html
 
