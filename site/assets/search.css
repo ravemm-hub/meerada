@@ -65,3 +65,6 @@ h2{font-family:Archivo,system-ui;font-weight:800;font-size:1.2rem;letter-spacing
 .fixes{padding-left:1.2rem;font-size:.9rem}.fixes li{margin:.3rem 0}
 [dir=rtl] .results li,[dir=rtl] .search{direction:rtl}[dir=rtl] .rank{text-align:center}
 @media(max-width:760px){.cols{grid-template-columns:1fr}.claim form{grid-template-columns:1fr}}
+/* search ai: agreement + continue-in */
+.agree{font-family:"IBM Plex Mono",monospace;font-size:.78rem;border-radius:10px;padding:.5rem .8rem;margin:.4rem 0;background:var(--panel);border:1px solid var(--line);color:var(--muted)}.agree.on{color:var(--good);border-color:rgba(52,211,153,.4)}.agree.off{color:var(--amber);border-color:rgba(245,182,75,.4)}
+.openin{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:.5rem 0 .2rem;font-size:.78rem;color:var(--muted)}.openin a{text-decoration:none;border:1px solid var(--line2);border-radius:999px;padding:.2rem .7rem;color:var(--text);font-size:.78rem}.openin a:hover{border-color:var(--teal);color:var(--teal)}.openin a.old{opacity:.6}

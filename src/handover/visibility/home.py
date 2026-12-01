@@ -12,7 +12,7 @@ English with a Hebrew switch; the price in the visitor's currency.
     meerada visibility home --pages site/s --out site/index.html
 """
 
-# ruff: noqa: E501
+# ruff: noqa: E501, RUF001
 
 from __future__ import annotations
 
@@ -145,9 +145,13 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 .wrap{max-width:1120px}
 .lang{font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--muted);margin:1.1rem 0 0;text-align:right}.lang a{cursor:pointer;margin:0 .3rem}.lang a.on{color:var(--text);font-weight:600}
 [data-l]{display:none}html[data-lang=en] [data-l=en],html[data-lang=he] [data-l=he]{display:block}html[data-lang=he] .he{direction:rtl;text-align:right}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start;padding:1.2rem 0 .6rem}
-.hero.compact{grid-template-columns:1fr}.hero.compact .theatre{display:none}
-.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:.3rem 0 .6rem}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#7DD3FC);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{max-width:860px;margin:0 auto;text-align:center;padding:1.6rem 0 .6rem}.hero .lede{margin-left:auto;margin-right:auto}
+.hero.compact .theatre{display:none}
+.search.big input{font-size:1.2rem;padding:1.15rem 1.4rem;border-radius:18px;box-shadow:0 0 0 1px rgba(45,212,191,.25),0 24px 70px rgba(45,212,191,.12)}.search.big button{border-radius:18px;padding:1.15rem 1.6rem}
+.engines-row{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:center;align-items:center;margin:.8rem 0 .3rem;font-family:"IBM Plex Mono",monospace;font-size:.68rem;color:var(--muted)}.engines-row i{font-style:normal;border:1px solid var(--line2);border-radius:999px;padding:.15rem .6rem;color:var(--text)}.engines-row i.soon{opacity:.45}
+.hero .theatre{margin:1.4rem auto 0;text-align:left;max-width:760px}html[data-lang=he] .hero .theatre{text-align:right}
+.hero .hint{margin-top:.4rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:.3rem 0 .7rem;letter-spacing:-.04em}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#7DD3FC);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lede{font-size:1.06rem;margin-bottom:1rem}
 .kicker{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
 .search{margin:.6rem 0 .3rem}.search input{font-size:1.12rem;padding:1rem 1.2rem}.search button{padding:1rem 1.5rem;font-size:1.02rem}
@@ -197,21 +201,20 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 .app{display:grid;grid-template-columns:1.2fr 1fr;gap:1.4rem;align-items:center;background:linear-gradient(135deg,rgba(99,102,241,.14),var(--panel));border:1px solid var(--line2);border-radius:20px;padding:1.4rem 1.5rem;margin:2rem 0}
 .app h2{margin-top:0}.app p{color:var(--muted);font-size:.95rem}.stores{display:flex;gap:.6rem;flex-wrap:wrap}.stores a{display:inline-flex;align-items:center;gap:.5rem;background:#fff;color:#0B1020;text-decoration:none;font-weight:700;border-radius:12px;padding:.7rem 1rem;font-family:Archivo,system-ui}.stores a:hover{background:#E6F6EC}.stores a small{display:block;font-weight:500;font-size:.66rem;color:#5B6577;font-family:"IBM Plex Sans",system-ui}
 .app .shot{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:1rem;font-size:.86rem;color:var(--muted)}.app .shot b{color:var(--text)}
-@media(max-width:900px){.hero,.app{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.steps4,.why{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.app{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.steps4,.why{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.plan,.steps4,.why,.stats{grid-template-columns:1fr}.theatre .two{grid-template-columns:1fr}.search{flex-direction:column}}
 </style></head><body><div class="wrap">
 <div class="lang"><a data-set="en" class="on">English</a>·<a data-set="he">עברית</a></div>
 <section class="hero" id="herocopy">
-  <div>
-    <div class="kicker">Search AI · the engines next to Google</div>
-    <div data-l="en"><h1>Search what the AI<br><em>actually recommends.</em></h1>
-    <p class="lede">Ask the question your customers ask ChatGPT, Claude and the other engines. See who they name — measured, repeated, in public — next to what the old Google shows for the same question. Then see whether your business is in the answer.</p></div>
-    <div data-l="he" class="he"><h1>חפשו מה ה-AI<br><em>באמת ממליץ.</em></h1>
-    <p class="lede">שאלו את השאלה שהלקוחות שלכם שואלים את ChatGPT, Claude ושאר המנועים. ראו במי הם נוקבים, נמדד, חוזר, בפומבי, לצד מה שגוגל הישן מראה לאותה שאלה. ואז בדקו אם העסק שלכם בתשובה.</p></div>
-    <form class="search" id="f"><input id="q" type="search" placeholder="an immigration law firm in London · a fertility clinic in New York · a wealth manager in Singapore" autocomplete="off"><button type="submit">Search AI</button></form>
-    <div class="hint" id="hint"></div>
-    <div class="trust">Known questions answer instantly · new ones run live on the engines · no card, first month free, then <span data-price="__PRICE__">$__PRICE__</span>/month</div>
-  </div>
+  <div class="kicker">Search AI · by Meerada</div>
+  <div data-l="en"><h1>Search the AIs,<br><em>not the web.</em></h1>
+  <p class="lede">The only search engine that ranks by what ChatGPT, Claude, Gemini and Perplexity actually answer — not by links. One question, every engine at once: what they agree on, where they differ, which pages they read. The old Google stays on the right, for contrast.</p></div>
+  <div data-l="he" class="he"><h1>לחפש את ה-AI,<br><em>לא את הרשת.</em></h1>
+  <p class="lede">מנוע החיפוש היחיד שמדרג לפי מה ש-ChatGPT, Claude, Gemini ו-Perplexity באמת עונים, לא לפי לינקים. שאלה אחת, כל המנועים בבת אחת: על מה הם מסכימים, איפה הם חולקים, אילו עמודים הם קראו. גוגל הישן נשאר בצד, להשוואה.</p></div>
+  <form class="search big" id="f"><input id="q" type="search" placeholder="Ask anything you would ask an AI — a wealth manager in Singapore, the best CRM for a 5-person agency, an immigration law firm in London" autocomplete="off"><button type="submit">Search AI</button></form>
+  <div class="engines-row"><span>asks at once</span><i>ChatGPT</i><i>ChatGPT fan-out</i><i>Claude</i><i class="soon">Gemini</i><i class="soon">Perplexity</i><i class="soon">Grok</i></div>
+  <div class="hint" id="hint"></div>
+  <div class="trust">Known questions answer instantly · new ones run live on the engines · businesses: first month free, then <span data-price="__PRICE__">$__PRICE__</span>/month to get into the answer</div>
   <div class="theatre" id="theatre" aria-live="polite"></div>
 </section>
 <div class="status" id="status"></div>

@@ -52,12 +52,17 @@
     }).join('');
     var engines = Object.keys(d.engines || {}).map(function(e){ return (labels[e]||e)+' ×'+d.engines[e]; }).join(', ');
     var errs = d.errors && Object.keys(d.errors).length ? '<div class="s">Not answering right now: '+Object.keys(d.errors).join(', ')+'</div>' : '';
+    var qq = encodeURIComponent(d.query || d.text || '');
+    var openin = '<div class="openin"><span>Continue in</span><a href="https://chatgpt.com/?q='+qq+'" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai/new?q='+qq+'" target="_blank" rel="noopener">Claude</a><a href="https://www.perplexity.ai/search?q='+qq+'" target="_blank" rel="noopener">Perplexity</a><a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a><a href="https://www.google.com/search?q='+qq+'" target="_blank" rel="noopener" class="old">old Google</a></div>';
+    var nEng = Object.keys(d.engines || {}).length, top = (d.results || [])[0];
+    var agreeN = top && top.engines ? Object.keys(top.engines).filter(function(e){ return top.engines[e].named > 0; }).length : 0;
+    var agree = !top ? '' : agreeN >= 2 && agreeN === nEng ? '<div class="agree on">All '+nEng+' engines agree on #1: '+esc(top.name)+'</div>' : agreeN >= 2 ? '<div class="agree">'+agreeN+' of '+nEng+' engines name '+esc(top.name)+' — the rest differ</div>' : '<div class="agree off">The engines do not agree — no option is named by more than one engine. An open field.</div>';
     var byEngine = Object.keys(d.engines || {}).map(function(e){
       var mine = (d.results || []).filter(function(r){ return r.engines && r.engines[e] && r.engines[e].named > 0; }).sort(function(a, b){ return (b.engines[e].named - a.engines[e].named) || ((a.engines[e].best_position || 99) - (b.engines[e].best_position || 99)); }).slice(0, 6);
       return '<div class="eng-col"><h3>'+esc(labels[e]||e)+' <span class="s">'+d.engines[e]+' answers</span></h3><ol>'+(mine.map(function(r){ return '<li>'+esc(r.name)+' <span class="s">'+r.engines[e].named+'/'+r.engines[e].runs+'</span></li>'; }).join('') || '<li class="s">named no specific option</li>')+'</ol></div>';
     }).join('');
     var engineBlock = byEngine ? '<div class="byengine"><h2>Each engine on its own</h2><div class="eng-grid">'+byEngine+'</div></div>' : '';
-    $('out').innerHTML = '<h2'+rtl+'>'+esc(d.query || d.text)+'</h2><div class="meta">'+esc(note)+' · '+(d.runs||0)+' answers · '+esc(engines)+(d.last_asked ? ' · last asked '+esc(String(d.last_asked).slice(0,10)) : '')+(d.matched ? ' · <a href="s/'+esc(d.matched)+'.html">permanent page</a>' : '')+'</div>'+errs
+    $('out').innerHTML = '<h2'+rtl+'>'+esc(d.query || d.text)+'</h2><div class="meta">'+esc(note)+' · '+(d.runs||0)+' answers · '+esc(engines)+(d.last_asked ? ' · last asked '+esc(String(d.last_asked).slice(0,10)) : '')+(d.matched ? ' · <a href="s/'+esc(d.matched)+'.html">permanent page</a>' : '')+'</div>'+agree+openin+errs
       + '<div class="cols"><div class="col ai"><h2>What the AI engines show</h2><ol class="results"'+rtl+'>'+(rows || '<li class="none">The engines named no specific option for this question.</li>')+'</ol></div>'+googleCol(d)+'</div>'+engineBlock+gapBlock(d);
     $('claim').style.display = '';
     $('claimTitle').textContent = rows ? 'Is your business here?' : 'Your business is not here — nobody is.';
