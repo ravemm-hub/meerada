@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:54:56.485851+00:00",
+ "generated_at": "2026-12-07T16:42:34.359931+00:00",
  "method": {
   "queries": 218,
   "intents": [
@@ -143,11 +143,11 @@
     "ci_high": 0.999107927766975
    },
    "names_per_answer": {
-    "value": 6.101010101010101,
+    "value": 6.121212121212121,
     "n": 198
    },
-   "distinct_names": 1162,
-   "total_mentions": 1208,
+   "distinct_names": 1166,
+   "total_mentions": 1212,
    "cited_per_answer": {
     "value": 7.151515151515151,
     "n": 198
@@ -181,7 +181,7 @@
    ],
    "choosing": {
     "candidates": {
-     "value": 6.101010101010101,
+     "value": 6.121212121212121,
      "n": 198
     },
     "pick_rate": {
@@ -196,9 +196,9 @@
      "ci_low": 0.0,
      "ci_high": 0.01903274647049964
     },
-    "rated_share": 0.054635761589403975,
-    "priced_share": 0.10347682119205298,
-    "own_site_share": 0.05132450331125828,
+    "rated_share": 0.052805280528052806,
+    "priced_share": 0.10066006600660066,
+    "own_site_share": 0.05115511551155116,
     "listicle_share": 0.12005649717514125,
     "hosts_per_answer": {
      "value": 2.5505050505050506,
@@ -206,11 +206,11 @@
     }
    },
    "stability": {
-    "value": 0.7190656565656566,
+    "value": 0.5813011063011063,
     "n": 12
    },
    "latency_ms": {
-    "value": 4261.540404040404,
+    "value": 4258.474747474747,
     "n": 198
    },
    "cost_usd": "5.9399999999999995"
@@ -223,10 +223,10 @@
    "errors": 0,
    "last_error": null,
    "named_rate": {
-    "value": 0.9682539682539683,
+    "value": 0.9629629629629629,
     "n": 189,
-    "ci_low": 0.932480651783427,
-    "ci_high": 0.9853710980464854
+    "ci_low": 0.925534832046512,
+    "ci_high": 0.9819457115706327
    },
    "searched_rate": {
     "value": 0.9576719576719577,
@@ -235,89 +235,89 @@
     "ci_high": 0.9783984400803853
    },
    "names_per_answer": {
-    "value": 7.1530054644808745,
-    "n": 183
+    "value": 7.164835164835165,
+    "n": 182
    },
-   "distinct_names": 1108,
-   "total_mentions": 1309,
+   "distinct_names": 1102,
+   "total_mentions": 1304,
    "cited_per_answer": {
-    "value": 8.132275132275133,
+    "value": 8.100529100529101,
     "n": 189
    },
    "sources": [
     {
      "family": "Business sites",
-     "count": 1444,
-     "share": 0.9394925178919974
+     "count": 1440,
+     "share": 0.9405617243631613
     },
     {
      "family": "Reviews & directories",
-     "count": 56,
-     "share": 0.03643461288223813
+     "count": 55,
+     "share": 0.035924232527759635
     },
     {
      "family": "Wikipedia",
      "count": 23,
-     "share": 0.014964216005204945
+     "share": 0.015022860875244938
     },
     {
      "family": "News & magazines",
-     "count": 4,
-     "share": 0.002602472348731295
+     "count": 3,
+     "share": 0.001959503592423253
     },
     {
      "family": "Social",
      "count": 3,
-     "share": 0.001951854261548471
+     "share": 0.001959503592423253
     },
     {
      "family": "Tripadvisor",
      "count": 3,
-     "share": 0.001951854261548471
+     "share": 0.001959503592423253
     },
     {
      "family": "Reddit",
      "count": 3,
-     "share": 0.001951854261548471
+     "share": 0.001959503592423253
     },
     {
      "family": "Google",
      "count": 1,
-     "share": 0.0006506180871828237
+     "share": 0.0006531678641410843
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 7.1530054644808745,
-     "n": 183
+     "value": 7.164835164835165,
+     "n": 182
     },
     "pick_rate": {
-     "value": 0.12568306010928962,
-     "n": 183,
-     "ci_low": 0.08522759712476838,
-     "ci_high": 0.18153098340547755
+     "value": 0.12637362637362637,
+     "n": 182,
+     "ci_low": 0.08570445082845138,
+     "ci_high": 0.18248953803087828
     },
     "table_rate": {
      "value": 0.0,
-     "n": 183,
+     "n": 182,
      "ci_low": 0.0,
-     "ci_high": 0.020560731657189836
+     "ci_high": 0.020671367444102935
     },
-    "rated_share": 0.004583651642475172,
-    "priced_share": 0.0374331550802139,
-    "own_site_share": 0.42245989304812837,
-    "listicle_share": 0.236174365647365,
+    "rated_share": 0.004601226993865031,
+    "priced_share": 0.037576687116564415,
+    "own_site_share": 0.42484662576687116,
+    "listicle_share": 0.2357935989549314,
     "hosts_per_answer": {
-     "value": 5.91005291005291,
+     "value": 5.857142857142857,
      "n": 189
     }
    },
    "stability": {
-    "value": 0.20992265310447128,
-    "n": 11
+    "value": 0.21945027195027195,
+    "n": 10
    },
    "latency_ms": {
-    "value": 16448.185185185186,
+    "value": 16376.656084656084,
     "n": 189
    },
    "cost_usd": "7.5600000000000005"
@@ -474,55 +474,55 @@
     "ci_high": 0.9713831078317652
    },
    "names_per_answer": {
-    "value": 5.717557251908397,
+    "value": 5.7251908396946565,
     "n": 131
    },
    "distinct_names": 711,
-   "total_mentions": 749,
+   "total_mentions": 750,
    "cited_per_answer": {
-    "value": 18.62937062937063,
+    "value": 18.692307692307693,
     "n": 143
    },
    "sources": [
     {
      "family": "Business sites",
-     "count": 2412,
-     "share": 0.9054054054054054
+     "count": 2414,
+     "share": 0.9031051253273475
     },
     {
      "family": "Wikipedia",
      "count": 148,
-     "share": 0.05555555555555555
+     "share": 0.055368499812944255
     },
     {
      "family": "Reviews & directories",
-     "count": 32,
-     "share": 0.012012012012012012
+     "count": 36,
+     "share": 0.013468013468013467
     },
     {
      "family": "News & magazines",
      "count": 25,
-     "share": 0.009384384384384385
+     "share": 0.00935278713056491
     },
     {
      "family": "Tripadvisor",
-     "count": 20,
-     "share": 0.0075075075075075074
+     "count": 21,
+     "share": 0.007856341189674524
     },
     {
      "family": "Social",
-     "count": 16,
-     "share": 0.006006006006006006
+     "count": 18,
+     "share": 0.006734006734006734
     },
     {
      "family": "Yelp",
      "count": 11,
-     "share": 0.004129129129129129
+     "share": 0.00411522633744856
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 5.717557251908397,
+     "value": 5.7251908396946565,
      "n": 131
     },
     "pick_rate": {
@@ -537,21 +537,21 @@
      "ci_low": 0.0,
      "ci_high": 0.02848972423940386
     },
-    "rated_share": 0.029372496662216287,
-    "priced_share": 0.1041388518024032,
-    "own_site_share": 0.49666221628838453,
-    "listicle_share": 0.2759009009009009,
+    "rated_share": 0.02666666666666667,
+    "priced_share": 0.104,
+    "own_site_share": 0.49333333333333335,
+    "listicle_share": 0.2779648335203891,
     "hosts_per_answer": {
-     "value": 8.461538461538462,
+     "value": 8.51048951048951,
      "n": 143
     }
    },
    "stability": {
-    "value": 0.3600357975357975,
+    "value": 0.4393106893106893,
     "n": 8
    },
    "latency_ms": {
-    "value": 7080.097902097902,
+    "value": 7092.776223776224,
     "n": 143
    },
    "cost_usd": "2.86"
@@ -591,7 +591,7 @@
      ],
      "choosing": {
       "candidates": {
-       "value": 6.7,
+       "value": 6.833333333333333,
        "n": 30
       },
       "pick_rate": {
@@ -606,8 +606,8 @@
        "ci_low": 0.0,
        "ci_high": 0.113517091390478
       },
-      "rated_share": 0.12935323383084577,
-      "priced_share": 0.1691542288557214,
+      "rated_share": 0.11707317073170732,
+      "priced_share": 0.15121951219512195,
       "own_site_share": 0.0,
       "listicle_share": 0.0,
       "hosts_per_answer": {
@@ -616,17 +616,17 @@
       }
      },
      "stability": {
-      "value": 0.8273809523809523,
+      "value": 0.49674603174603177,
       "n": 5
      }
     },
     "chatgpt5": {
      "asked": 24,
      "named_rate": {
-      "value": 0.9583333333333334,
+      "value": 0.9166666666666666,
       "n": 24,
-      "ci_low": 0.7975777375115778,
-      "ci_high": 0.992606734645195
+      "ci_low": 0.741507847985494,
+      "ci_high": 0.9768416721570266
      },
      "searched_rate": {
       "value": 0.9583333333333334,
@@ -637,49 +637,49 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 106,
-       "share": 0.7412587412587412
+       "count": 102,
+       "share": 0.7445255474452555
       },
       {
        "family": "Reviews & directories",
-       "count": 35,
-       "share": 0.24475524475524477
+       "count": 34,
+       "share": 0.24817518248175183
       },
       {
        "family": "News & magazines",
-       "count": 2,
-       "share": 0.013986013986013986
+       "count": 1,
+       "share": 0.0072992700729927005
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.826086956521739,
-       "n": 23
+       "value": 5.863636363636363,
+       "n": 22
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 23,
+       "n": 22,
        "ci_low": 0.0,
-       "ci_high": 0.14312112541726274
+       "ci_high": 0.14865952572596125
       },
       "table_rate": {
        "value": 0.0,
-       "n": 23,
+       "n": 22,
        "ci_low": 0.0,
-       "ci_high": 0.14312112541726274
+       "ci_high": 0.14865952572596125
       },
       "rated_share": 0.0,
       "priced_share": 0.0,
-      "own_site_share": 0.30597014925373134,
-      "listicle_share": 0.09090909090909091,
+      "own_site_share": 0.32558139534883723,
+      "listicle_share": 0.08029197080291971,
       "hosts_per_answer": {
-       "value": 4.5,
+       "value": 4.083333333333333,
        "n": 24
       }
      },
      "stability": {
-      "value": 0.12777777777777777,
-      "n": 5
+      "value": 0.13106060606060604,
+      "n": 4
      }
     },
     "perplexity": {
@@ -791,23 +791,23 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 110,
-       "share": 0.7051282051282052
+       "count": 112,
+       "share": 0.6787878787878788
       },
       {
        "family": "Reviews & directories",
-       "count": 30,
-       "share": 0.19230769230769232
+       "count": 34,
+       "share": 0.20606060606060606
       },
       {
        "family": "Tripadvisor",
-       "count": 6,
-       "share": 0.038461538461538464
+       "count": 7,
+       "share": 0.04242424242424243
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.6,
+       "value": 5.7,
        "n": 10
       },
       "pick_rate": {
@@ -822,17 +822,17 @@
        "ci_low": 0.0,
        "ci_high": 0.2775401687666166
       },
-      "rated_share": 0.05357142857142857,
-      "priced_share": 0.017857142857142856,
-      "own_site_share": 0.26785714285714285,
-      "listicle_share": 0.21794871794871795,
+      "rated_share": 0.017543859649122806,
+      "priced_share": 0.017543859649122806,
+      "own_site_share": 0.22807017543859648,
+      "listicle_share": 0.2545454545454545,
       "hosts_per_answer": {
-       "value": 4.642857142857143,
+       "value": 5.142857142857143,
        "n": 14
       }
      },
      "stability": {
-      "value": 0.23106060606060605,
+      "value": 0.3896103896103896,
       "n": 4
      }
     }
@@ -2792,7 +2792,7 @@
    "a": "chatgpt",
    "b": "chatgpt5",
    "jaccard": {
-    "value": 0.07770397289538279,
+    "value": 0.07654957174098163,
     "n": 189
    }
   },
@@ -2816,7 +2816,7 @@
    "a": "chatgpt",
    "b": "claude",
    "jaccard": {
-    "value": 0.07663567293349276,
+    "value": 0.07741267371049354,
     "n": 143
    }
   },
@@ -2840,8 +2840,8 @@
    "a": "chatgpt5",
    "b": "claude",
    "jaccard": {
-    "value": 0.05298126032797708,
-    "n": 143
+    "value": 0.052073958063961555,
+    "n": 142
    }
   },
   {
@@ -3455,7 +3455,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -3688,6 +3688,108 @@
         "Baruch The Plumber",
         "Plumber Nuni"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Team",
+        "S.B. Plumbing",
+        "A.S. Plumbing",
+        "Mordechai Plumbing and Boilers",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv",
+        "Maor the Plumber",
+        "Shlomo The Plumber"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv",
+        "Maor The Plumber",
+        "Shlomo The Plumber"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Plumbers Tel Aviv",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Plumbers Tel Aviv",
+        "menmen Plumbers",
+        "Top Instelatorim",
+        "Plumber Guy",
+        "Yosi Plumber and Electrician",
+        "Instelator Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv"
+       ]
       }
      ]
     },
@@ -3698,9 +3800,9 @@
       "cited": 1
      },
      "after": {
-      "n": 7,
-      "named": 2,
-      "cited": 1
+      "n": 14,
+      "named": 4,
+      "cited": 4
      },
      "series": [
       {
@@ -3889,6 +3991,96 @@
         "D.N Plumbing / “Pro Team",
         "Itay Plumber"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": true,
+       "cited": true,
+       "names": [
+        "אינסטלטור 24/7",
+        "שלומי שירותי אינסטלציה",
+        "אורן רדה",
+        "מאור שירותי אינסטלציה"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "אלי הג’ינג’י",
+        "טופ אינסטלטורים",
+        "תומר.ר",
+        "ארז שאול",
+        "מאור",
+        "Israel Stamker",
+        "Shlomo The Plumber / “Shlomo",
+        "Plumber Nuni / Mor Plumber / A.S. Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": true,
+       "cited": true,
+       "names": [
+        "AV אברהם",
+        "אורן רדה",
+        "אלטר אינסטלציה",
+        "טל אינסטלציה",
+        "Guy / Plumber Guy",
+        "אינסטלטור 24/7 / TLV‑PLUMBER"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "מאסטר פיקס\" / Master Fix",
+        "ארז אינסטלציה",
+        "מאור",
+        "פרו אינסטלטורים / Pro Plumbers Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": true,
+       "names": [
+        "Maor SOS",
+        "Eli / Eli Express Plumber",
+        "Oran Reda",
+        "AV Abraham",
+        "Roy",
+        "Hayim / Chaim Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "AV",
+        "24/7 emergency service",
+        "Pro Plumbers / “פרו אינסטלטורים",
+        "Shlomo The Plumber",
+        "Ran The Plumber",
+        "Alisha / Elisha",
+        "Small firm listing advertising 24/7 service"
+       ]
       }
      ]
     },
@@ -3925,7 +4117,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -4039,6 +4231,67 @@
       },
       {
        "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Emergency service rates"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pages Yellow",
+        "Yad2"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yandex",
+        "Licensed plumbers"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Walla",
+        "Yad2",
+        "ZoomInfo Israel"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "tlv-plumber",
        "named": false,
        "cited": false,
@@ -4069,7 +4322,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -4302,6 +4555,108 @@
         "Baruch The Plumber",
         "Plumber Nuni"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Team",
+        "S.B. Plumbing",
+        "A.S. Plumbing",
+        "Mordechai Plumbing and Boilers",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv",
+        "Maor the Plumber",
+        "Shlomo The Plumber"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv",
+        "Maor The Plumber",
+        "Shlomo The Plumber"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Plumbers Tel Aviv",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Plumbers Tel Aviv",
+        "menmen Plumbers",
+        "Top Instelatorim",
+        "Plumber Guy",
+        "Yosi Plumber and Electrician",
+        "Instelator Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv"
+       ]
       }
      ]
     },
@@ -4312,7 +4667,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -4503,6 +4858,96 @@
         "D.N Plumbing / “Pro Team",
         "Itay Plumber"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "אינסטלטור 24/7",
+        "שלומי שירותי אינסטלציה",
+        "אורן רדה",
+        "מאור שירותי אינסטלציה"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "אלי הג’ינג’י",
+        "טופ אינסטלטורים",
+        "תומר.ר",
+        "ארז שאול",
+        "מאור",
+        "Israel Stamker",
+        "Shlomo The Plumber / “Shlomo",
+        "Plumber Nuni / Mor Plumber / A.S. Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "AV אברהם",
+        "אורן רדה",
+        "אלטר אינסטלציה",
+        "טל אינסטלציה",
+        "Guy / Plumber Guy",
+        "אינסטלטור 24/7 / TLV‑PLUMBER"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "מאסטר פיקס\" / Master Fix",
+        "ארז אינסטלציה",
+        "מאור",
+        "פרו אינסטלטורים / Pro Plumbers Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Maor SOS",
+        "Eli / Eli Express Plumber",
+        "Oran Reda",
+        "AV Abraham",
+        "Roy",
+        "Hayim / Chaim Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "AV",
+        "24/7 emergency service",
+        "Pro Plumbers / “פרו אינסטלטורים",
+        "Shlomo The Plumber",
+        "Ran The Plumber",
+        "Alisha / Elisha",
+        "Small firm listing advertising 24/7 service"
+       ]
       }
      ]
     },
@@ -4539,7 +4984,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -4653,6 +5098,67 @@
       },
       {
        "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Emergency service rates"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pages Yellow",
+        "Yad2"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yandex",
+        "Licensed plumbers"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Walla",
+        "Yad2",
+        "ZoomInfo Israel"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "tlv-plumber",
        "named": false,
        "cited": false,
@@ -4683,7 +5189,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -4916,6 +5422,108 @@
         "Baruch The Plumber",
         "Plumber Nuni"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Team",
+        "S.B. Plumbing",
+        "A.S. Plumbing",
+        "Mordechai Plumbing and Boilers",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv",
+        "Maor the Plumber",
+        "Shlomo The Plumber"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv",
+        "Maor The Plumber",
+        "Shlomo The Plumber"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Plumbers Tel Aviv",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pro Plumbers Tel Aviv",
+        "menmen Plumbers",
+        "Top Instelatorim",
+        "Plumber Guy",
+        "Yosi Plumber and Electrician",
+        "Instelator Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Israel Halevi Plumbers",
+        "Hadad Plumbing",
+        "Yosi Plumber and Electrician",
+        "Rotem Plumbing",
+        "Baruch The Plumber",
+        "Instelator Tel Aviv"
+       ]
       }
      ]
     },
@@ -4926,7 +5534,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -5117,6 +5725,96 @@
         "D.N Plumbing / “Pro Team",
         "Itay Plumber"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "אינסטלטור 24/7",
+        "שלומי שירותי אינסטלציה",
+        "אורן רדה",
+        "מאור שירותי אינסטלציה"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "אלי הג’ינג’י",
+        "טופ אינסטלטורים",
+        "תומר.ר",
+        "ארז שאול",
+        "מאור",
+        "Israel Stamker",
+        "Shlomo The Plumber / “Shlomo",
+        "Plumber Nuni / Mor Plumber / A.S. Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "AV אברהם",
+        "אורן רדה",
+        "אלטר אינסטלציה",
+        "טל אינסטלציה",
+        "Guy / Plumber Guy",
+        "אינסטלטור 24/7 / TLV‑PLUMBER"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "מאסטר פיקס\" / Master Fix",
+        "ארז אינסטלציה",
+        "מאור",
+        "פרו אינסטלטורים / Pro Plumbers Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Maor SOS",
+        "Eli / Eli Express Plumber",
+        "Oran Reda",
+        "AV Abraham",
+        "Roy",
+        "Hayim / Chaim Plumbing"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "AV",
+        "24/7 emergency service",
+        "Pro Plumbers / “פרו אינסטלטורים",
+        "Shlomo The Plumber",
+        "Ran The Plumber",
+        "Alisha / Elisha",
+        "Small firm listing advertising 24/7 service"
+       ]
       }
      ]
     },
@@ -5153,7 +5851,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -5271,6 +5969,67 @@
        "named": false,
        "cited": false,
        "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Emergency service rates"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Pages Yellow",
+        "Yad2"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yandex",
+        "Licensed plumbers"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Walla",
+        "Yad2",
+        "ZoomInfo Israel"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-plumber",
+       "named": false,
+       "cited": false,
+       "names": []
       }
      ]
     }
@@ -5297,7 +6056,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -5524,6 +6283,108 @@
         "Ernesto",
         "Magazzino"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "Rustico",
+        "La Tigre",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Gemma Italian Restaurant",
+        "Amore Mio Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "Rustico",
+        "La Tigre",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Villa Mare Tlv Restaurant"
+       ]
       }
      ]
     },
@@ -5534,7 +6395,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -5734,6 +6595,106 @@
         "Cicchetti",
         "Ernesto"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Magazzino",
+        "Pomo / POMO Ramat Hahayal",
+        "Café Italia",
+        "La Lasagna",
+        "Rustico / Pronto",
+        "Pankina / Pankina Dairy",
+        "Reserve ahead"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Toto",
+        "Pronto",
+        "Magazzino",
+        "Rustico",
+        "Olio",
+        "Gemma"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Cafe Italia",
+        "Pronto",
+        "Amore Mio",
+        "Gemma",
+        "Olio",
+        "La Lasagna"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Magazzino",
+        "Bellini",
+        "La Lasagna",
+        "Matteo",
+        "Cafe Italia",
+        "Bella",
+        "Reservations",
+        "Preferences"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Toto",
+        "Area",
+        "Olio",
+        "POMO",
+        "Pankina",
+        "La Lasagna"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "La Tigre",
+        "Magazzino",
+        "Gemma",
+        "Fifty & One",
+        "Piano Piano"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Cafe Italia",
+        "Magazzino",
+        "Taverna Romana",
+        "Gusto",
+        "Ernesto",
+        "Tel Aviv Italian restaurants can get busy"
+       ]
       }
      ]
     },
@@ -5770,7 +6731,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -5984,6 +6945,106 @@
         "Pankina",
         "Cantina",
         "Joya"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pankina",
+        "Pronto",
+        "Rustico",
+        "Amore Mio",
+        "Bindella Osteria & Bar"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Rustico",
+        "Pankina",
+        "Cantina",
+        "Amore Mio"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Gusto",
+        "Rustico",
+        "Ernesto 90",
+        "Amore Mio",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Joya"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Rustico",
+        "Pankina",
+        "Cantina",
+        "Amore Mio"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Rustico",
+        "Cantina"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Gusto",
+        "Rustico",
+        "Ernesto 90",
+        "Amore Mio",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Joya"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Pankina",
+        "Excellent alternatives",
+        "Rustico",
+        "Cantina",
+        "Amore Mio"
        ]
       }
      ]
@@ -6011,8 +7072,8 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
-      "named": 0,
+      "n": 14,
+      "named": 7,
       "cited": 0
      },
      "series": [
@@ -6238,6 +7299,108 @@
         "Ernesto",
         "Magazzino"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "Rustico",
+        "La Tigre",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Gemma Italian Restaurant",
+        "Amore Mio Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "Rustico",
+        "La Tigre",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Villa Mare Tlv Restaurant"
+       ]
       }
      ]
     },
@@ -6248,8 +7411,8 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
-      "named": 1,
+      "n": 14,
+      "named": 2,
       "cited": 0
      },
      "series": [
@@ -6447,6 +7610,106 @@
         "Gemma",
         "Cicchetti",
         "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Magazzino",
+        "Pomo / POMO Ramat Hahayal",
+        "Café Italia",
+        "La Lasagna",
+        "Rustico / Pronto",
+        "Pankina / Pankina Dairy",
+        "Reserve ahead"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Toto",
+        "Pronto",
+        "Magazzino",
+        "Rustico",
+        "Olio",
+        "Gemma"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Cafe Italia",
+        "Pronto",
+        "Amore Mio",
+        "Gemma",
+        "Olio",
+        "La Lasagna"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Magazzino",
+        "Bellini",
+        "La Lasagna",
+        "Matteo",
+        "Cafe Italia",
+        "Bella",
+        "Reservations",
+        "Preferences"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Toto",
+        "Area",
+        "Olio",
+        "POMO",
+        "Pankina",
+        "La Lasagna"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "La Tigre",
+        "Magazzino",
+        "Gemma",
+        "Fifty & One",
+        "Piano Piano"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Cafe Italia",
+        "Magazzino",
+        "Taverna Romana",
+        "Gusto",
+        "Ernesto",
+        "Tel Aviv Italian restaurants can get busy"
        ]
       }
      ]
@@ -6484,8 +7747,8 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
-      "named": 2,
+      "n": 14,
+      "named": 4,
       "cited": 0
      },
      "series": [
@@ -6699,6 +7962,106 @@
         "Cantina",
         "Joya"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pankina",
+        "Pronto",
+        "Rustico",
+        "Amore Mio",
+        "Bindella Osteria & Bar"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Rustico",
+        "Pankina",
+        "Cantina",
+        "Amore Mio"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Gusto",
+        "Rustico",
+        "Ernesto 90",
+        "Amore Mio",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Joya"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Rustico",
+        "Pankina",
+        "Cantina",
+        "Amore Mio"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Rustico",
+        "Cantina"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": true,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Gusto",
+        "Rustico",
+        "Ernesto 90",
+        "Amore Mio",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Joya"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Pankina",
+        "Excellent alternatives",
+        "Rustico",
+        "Cantina",
+        "Amore Mio"
+       ]
       }
      ]
     }
@@ -6725,7 +8088,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -6952,6 +8315,108 @@
         "Ernesto",
         "Magazzino"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "Rustico",
+        "La Tigre",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Gemma Italian Restaurant",
+        "Amore Mio Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "Rustico",
+        "La Tigre",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Rustico Italian Restaurant",
+        "Ernesto"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Taverna Romana",
+        "Cucina Hess 4",
+        "POMO Italian Restaurant",
+        "Gusto Italian Restaurant",
+        "Craft Italian Restaurant",
+        "Villa Mare Tlv Restaurant"
+       ]
       }
      ]
     },
@@ -6962,7 +8427,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -7162,6 +8627,106 @@
         "Cicchetti",
         "Ernesto"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Magazzino",
+        "Pomo / POMO Ramat Hahayal",
+        "Café Italia",
+        "La Lasagna",
+        "Rustico / Pronto",
+        "Pankina / Pankina Dairy",
+        "Reserve ahead"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Toto",
+        "Pronto",
+        "Magazzino",
+        "Rustico",
+        "Olio",
+        "Gemma"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Cafe Italia",
+        "Pronto",
+        "Amore Mio",
+        "Gemma",
+        "Olio",
+        "La Lasagna"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Magazzino",
+        "Bellini",
+        "La Lasagna",
+        "Matteo",
+        "Cafe Italia",
+        "Bella",
+        "Reservations",
+        "Preferences"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Toto",
+        "Area",
+        "Olio",
+        "POMO",
+        "Pankina",
+        "La Lasagna"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "La Tigre",
+        "Magazzino",
+        "Gemma",
+        "Fifty & One",
+        "Piano Piano"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Cafe Italia",
+        "Magazzino",
+        "Taverna Romana",
+        "Gusto",
+        "Ernesto",
+        "Tel Aviv Italian restaurants can get busy"
+       ]
       }
      ]
     },
@@ -7198,7 +8763,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -7413,6 +8978,106 @@
         "Cantina",
         "Joya"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pankina",
+        "Pronto",
+        "Rustico",
+        "Amore Mio",
+        "Bindella Osteria & Bar"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Rustico",
+        "Pankina",
+        "Cantina",
+        "Amore Mio"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Gusto",
+        "Rustico",
+        "Ernesto 90",
+        "Amore Mio",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Joya"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Rustico",
+        "Pankina",
+        "Cantina",
+        "Amore Mio"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Rustico",
+        "Cantina"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Gusto",
+        "Rustico",
+        "Ernesto 90",
+        "Amore Mio",
+        "Pankina Italian Restaurant and Wine Bar",
+        "Joya"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-italian",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Villa Mare TLV",
+        "Pronto",
+        "Pankina",
+        "Excellent alternatives",
+        "Rustico",
+        "Cantina",
+        "Amore Mio"
+       ]
       }
      ]
     }
@@ -7439,7 +9104,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -7634,6 +9299,100 @@
         "Mudra Yoga London",
         "Phoenix Yoga"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "Iyengar Yoga London",
+        "PYC Studios"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "YogaWorks London",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga London",
+        "PYC Studios",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "YogaWorks London",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga London",
+        "PYC Studios",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre",
+        "Yoga Garden"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
       }
      ]
     },
@@ -7644,7 +9403,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -7826,6 +9585,102 @@
         "Iyengar Yoga Institute South London",
         "The Radiant Hand"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "MoreYoga",
+        "Mission E1",
+        "Yoga on the Lane",
+        "FRAME"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "Iyengar Yoga London / Maida Vale",
+        "Millpond Yoga",
+        "Yoga Culture",
+        "London Buddhist Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "PYC Studios",
+        "MoreYoga",
+        "The Life Centre",
+        "Mission / Mission E1",
+        "Yoga Point"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "triyoga",
+        "Yogahaven",
+        "The Life Centre",
+        "FRAME",
+        "Millpond Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "The Life Centre",
+        "INDABA Yoga",
+        "Mission E1",
+        "MoreYoga",
+        "Millpond Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "Millpond Yoga",
+        "Casita Yoga",
+        "Shiva Shakti Studios",
+        "The Radiant Hand"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "The Life Centre",
+        "Dharma Yoga London",
+        "Indaba Yoga",
+        "AndSoul Sanctuary",
+        "Hotpod Yoga",
+        "Or book"
+       ]
       }
      ]
     },
@@ -7862,7 +9717,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -8067,6 +9922,104 @@
         "One Yoga London",
         "Hello Studio",
         "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "Triyoga",
+        "Bikram Yoga London",
+        "One Yoga London",
+        "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "Triyoga",
+        "One Yoga London",
+        "The Hot Spot Yoga",
+        "Bikram Yoga London",
+        "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Central/West London",
+        "YogaLoft Yoga London",
+        "Iyengar Yoga London",
+        "North London",
+        "Hello Studio",
+        "One Yoga London",
+        "East London",
+        "Yoga on the Lane"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Recommended Studios",
+        "Triyoga",
+        "Yogarise",
+        "Supply Yoga",
+        "Bikram Yoga London (BYL)",
+        "One Yoga London"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "YogaLoft Yoga London",
+        "Fly-London-Yoga",
+        "Hello Studio",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Supply Yoga",
+        "Beginner-Friendly Studios with Evening Classes"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "The Power Yoga Company",
+        "Triyoga",
+        "Bikram Yoga London",
+        "One Yoga London",
+        "Studios with Evening Classes & Beginner Focus"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "Yogarise",
+        "MoreYoga",
+        "One Yoga London"
        ]
       }
      ]
@@ -8094,7 +10047,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -8289,6 +10242,100 @@
         "Mudra Yoga London",
         "Phoenix Yoga"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "Iyengar Yoga London",
+        "PYC Studios"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "YogaWorks London",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga London",
+        "PYC Studios",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "YogaWorks London",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga London",
+        "PYC Studios",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre",
+        "Yoga Garden"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
       }
      ]
     },
@@ -8299,7 +10346,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -8481,6 +10528,102 @@
         "Iyengar Yoga Institute South London",
         "The Radiant Hand"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "MoreYoga",
+        "Mission E1",
+        "Yoga on the Lane",
+        "FRAME"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "Iyengar Yoga London / Maida Vale",
+        "Millpond Yoga",
+        "Yoga Culture",
+        "London Buddhist Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "PYC Studios",
+        "MoreYoga",
+        "The Life Centre",
+        "Mission / Mission E1",
+        "Yoga Point"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "triyoga",
+        "Yogahaven",
+        "The Life Centre",
+        "FRAME",
+        "Millpond Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "The Life Centre",
+        "INDABA Yoga",
+        "Mission E1",
+        "MoreYoga",
+        "Millpond Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "Millpond Yoga",
+        "Casita Yoga",
+        "Shiva Shakti Studios",
+        "The Radiant Hand"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "The Life Centre",
+        "Dharma Yoga London",
+        "Indaba Yoga",
+        "AndSoul Sanctuary",
+        "Hotpod Yoga",
+        "Or book"
+       ]
       }
      ]
     },
@@ -8517,7 +10660,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -8722,6 +10865,104 @@
         "One Yoga London",
         "Hello Studio",
         "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "Triyoga",
+        "Bikram Yoga London",
+        "One Yoga London",
+        "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "Triyoga",
+        "One Yoga London",
+        "The Hot Spot Yoga",
+        "Bikram Yoga London",
+        "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Central/West London",
+        "YogaLoft Yoga London",
+        "Iyengar Yoga London",
+        "North London",
+        "Hello Studio",
+        "One Yoga London",
+        "East London",
+        "Yoga on the Lane"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Recommended Studios",
+        "Triyoga",
+        "Yogarise",
+        "Supply Yoga",
+        "Bikram Yoga London (BYL)",
+        "One Yoga London"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "YogaLoft Yoga London",
+        "Fly-London-Yoga",
+        "Hello Studio",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Supply Yoga",
+        "Beginner-Friendly Studios with Evening Classes"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "The Power Yoga Company",
+        "Triyoga",
+        "Bikram Yoga London",
+        "One Yoga London",
+        "Studios with Evening Classes & Beginner Focus"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "Yogarise",
+        "MoreYoga",
+        "One Yoga London"
        ]
       }
      ]
@@ -8749,7 +10990,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -8944,6 +11185,100 @@
         "Mudra Yoga London",
         "Phoenix Yoga"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "Iyengar Yoga London",
+        "PYC Studios"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "YogaWorks London",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga London",
+        "PYC Studios",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London (IYISL)",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "YogaWorks London",
+        "Triyoga",
+        "The Life Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga London",
+        "PYC Studios",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre",
+        "Yoga Garden"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Iyengar Yoga Institute of South London",
+        "PYC Studios",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Triyoga",
+        "The Life Centre"
+       ]
       }
      ]
     },
@@ -8954,7 +11289,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -9136,6 +11471,102 @@
         "Iyengar Yoga Institute South London",
         "The Radiant Hand"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "MoreYoga",
+        "Mission E1",
+        "Yoga on the Lane",
+        "FRAME"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "Iyengar Yoga London / Maida Vale",
+        "Millpond Yoga",
+        "Yoga Culture",
+        "London Buddhist Centre"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "PYC Studios",
+        "MoreYoga",
+        "The Life Centre",
+        "Mission / Mission E1",
+        "Yoga Point"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "triyoga",
+        "Yogahaven",
+        "The Life Centre",
+        "FRAME",
+        "Millpond Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "The Life Centre",
+        "INDABA Yoga",
+        "Mission E1",
+        "MoreYoga",
+        "Millpond Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "The Life Centre",
+        "Millpond Yoga",
+        "Casita Yoga",
+        "Shiva Shakti Studios",
+        "The Radiant Hand"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "The Life Centre",
+        "Dharma Yoga London",
+        "Indaba Yoga",
+        "AndSoul Sanctuary",
+        "Hotpod Yoga",
+        "Or book"
+       ]
       }
      ]
     },
@@ -9172,7 +11603,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -9378,6 +11809,104 @@
         "Hello Studio",
         "Supply Yoga"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "Triyoga",
+        "Bikram Yoga London",
+        "One Yoga London",
+        "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "Triyoga",
+        "One Yoga London",
+        "The Hot Spot Yoga",
+        "Bikram Yoga London",
+        "Supply Yoga"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Central/West London",
+        "YogaLoft Yoga London",
+        "Iyengar Yoga London",
+        "North London",
+        "Hello Studio",
+        "One Yoga London",
+        "East London",
+        "Yoga on the Lane"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Recommended Studios",
+        "Triyoga",
+        "Yogarise",
+        "Supply Yoga",
+        "Bikram Yoga London (BYL)",
+        "One Yoga London"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "YogaLoft Yoga London",
+        "Fly-London-Yoga",
+        "Hello Studio",
+        "Iyengar Yoga London",
+        "Yoga on the Lane",
+        "Supply Yoga",
+        "Beginner-Friendly Studios with Evening Classes"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Yogarise",
+        "The Power Yoga Company",
+        "Triyoga",
+        "Bikram Yoga London",
+        "One Yoga London",
+        "Studios with Evening Classes & Beginner Focus"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "ldn-yoga",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Triyoga",
+        "Yogarise",
+        "MoreYoga",
+        "One Yoga London"
+       ]
       }
      ]
     }
@@ -9404,7 +11933,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -9588,6 +12117,118 @@
         "Smile Lab NYC",
         "Vitta Dental"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Dylan T. Sallerson, DDS"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Dylan T. Sallerson, DDS"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Gilbert M. Newman, DDS",
+        "Dr. Lewis Gross, DDS",
+        "Dr. Staci Smith, DMD"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Bruce B. Blau"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Dylan T. Sallerson, DDS",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Bruce B. Blau",
+        "Dr. Louis Ira Siegelman, DDS",
+        "Dr. Daniel (Mug) Gati"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dr. Bruce B. Blau",
+        "Dr. Louis Ira Siegelman, DDS",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Sarah Saunders, DMD",
+        "Dr. Karim Bassily, DDS",
+        "Dr. Louis Ira Siegelman",
+        "Dr. Daniel (Mug) Gati"
+       ]
       }
      ]
     },
@@ -9598,7 +12239,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -9777,6 +12418,87 @@
         "Livingart Dentistry",
         "NYU Langone Dental Medicine"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Centre Dental",
+        "Typical location",
+        "Gotham Dental",
+        "Sachar Dental NYC",
+        "Charles M. Marks",
+        "Downtown Dental NYC / Downtown Dental"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "209 NYC Dental",
+        "Sachar Dental / Sachar Dental NYC",
+        "Dr. Elliot Schreiber",
+        "Dr. Christian De Guzman",
+        "NYU College of Dentistry Clinic",
+        "Verify"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Centre Dental",
+        "209 NYC Dental",
+        "Manhattan Dental Spa / Midtown general dentists",
+        "NYU College of Dentistry",
+        "Columbia University College of Dental Medicine",
+        "NewYork‑Presbyterian / Weill Cornell Dental Practice"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tribeca Dental Associates",
+        "Centre Dental",
+        "Sutton Place Dental Associates",
+        "Levy Dental Arts",
+        "ZenDentistry"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Midtown / Manhattan",
+        "Midtown / Diamond District",
+        "Upper East Side / Manhattan",
+        "Park Slope / Brooklyn"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
       }
      ]
     },
@@ -9813,7 +12535,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -9919,6 +12641,61 @@
       },
       {
        "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Friends"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Professional organizations",
+        "Major dental networks",
+        "Convenient location"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "nyc-dentist",
        "named": false,
        "cited": false,
@@ -9949,7 +12726,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -10133,6 +12910,118 @@
         "Smile Lab NYC",
         "Vitta Dental"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Dylan T. Sallerson, DDS"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Dylan T. Sallerson, DDS"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Gilbert M. Newman, DDS",
+        "Dr. Lewis Gross, DDS",
+        "Dr. Staci Smith, DMD"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Bruce B. Blau"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Dylan T. Sallerson, DDS",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Bruce B. Blau",
+        "Dr. Louis Ira Siegelman, DDS",
+        "Dr. Daniel (Mug) Gati"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dr. Bruce B. Blau",
+        "Dr. Louis Ira Siegelman, DDS",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Sarah Saunders, DMD",
+        "Dr. Karim Bassily, DDS",
+        "Dr. Louis Ira Siegelman",
+        "Dr. Daniel (Mug) Gati"
+       ]
       }
      ]
     },
@@ -10143,7 +13032,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -10322,6 +13211,87 @@
         "Livingart Dentistry",
         "NYU Langone Dental Medicine"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Centre Dental",
+        "Typical location",
+        "Gotham Dental",
+        "Sachar Dental NYC",
+        "Charles M. Marks",
+        "Downtown Dental NYC / Downtown Dental"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "209 NYC Dental",
+        "Sachar Dental / Sachar Dental NYC",
+        "Dr. Elliot Schreiber",
+        "Dr. Christian De Guzman",
+        "NYU College of Dentistry Clinic",
+        "Verify"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Centre Dental",
+        "209 NYC Dental",
+        "Manhattan Dental Spa / Midtown general dentists",
+        "NYU College of Dentistry",
+        "Columbia University College of Dental Medicine",
+        "NewYork‑Presbyterian / Weill Cornell Dental Practice"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tribeca Dental Associates",
+        "Centre Dental",
+        "Sutton Place Dental Associates",
+        "Levy Dental Arts",
+        "ZenDentistry"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Midtown / Manhattan",
+        "Midtown / Diamond District",
+        "Upper East Side / Manhattan",
+        "Park Slope / Brooklyn"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
       }
      ]
     },
@@ -10358,7 +13328,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -10464,6 +13434,61 @@
       },
       {
        "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Friends"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Professional organizations",
+        "Major dental networks",
+        "Convenient location"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "nyc-dentist",
        "named": false,
        "cited": false,
@@ -10494,7 +13519,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -10678,6 +13703,118 @@
         "Smile Lab NYC",
         "Vitta Dental"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Dylan T. Sallerson, DDS"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Dylan T. Sallerson, DDS"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Gilbert M. Newman, DDS",
+        "Dr. Lewis Gross, DDS",
+        "Dr. Staci Smith, DMD"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Dr. Staci Smith, DMD",
+        "Dr. Sarah Downes, DMD",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Bruce B. Blau"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Upper East Dental Innovations",
+        "Bae Dental",
+        "Dr. Dylan T. Sallerson, DDS",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Levy Dental Arts",
+        "ZenDentistry | Union Square",
+        "Bowery Dental",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Bruce B. Blau",
+        "Dr. Louis Ira Siegelman, DDS",
+        "Dr. Daniel (Mug) Gati"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dr. Bruce B. Blau",
+        "Dr. Louis Ira Siegelman, DDS",
+        "Dr. Daniel (Mug) Gati, DMD",
+        "Dr. Lenore Ribalt, DMD",
+        "Dr. Sarah Saunders, DMD",
+        "Dr. Karim Bassily, DDS",
+        "Dr. Louis Ira Siegelman",
+        "Dr. Daniel (Mug) Gati"
+       ]
       }
      ]
     },
@@ -10688,7 +13825,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -10867,6 +14004,87 @@
         "Livingart Dentistry",
         "NYU Langone Dental Medicine"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Centre Dental",
+        "Typical location",
+        "Gotham Dental",
+        "Sachar Dental NYC",
+        "Charles M. Marks",
+        "Downtown Dental NYC / Downtown Dental"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "209 NYC Dental",
+        "Sachar Dental / Sachar Dental NYC",
+        "Dr. Elliot Schreiber",
+        "Dr. Christian De Guzman",
+        "NYU College of Dentistry Clinic",
+        "Verify"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Centre Dental",
+        "209 NYC Dental",
+        "Manhattan Dental Spa / Midtown general dentists",
+        "NYU College of Dentistry",
+        "Columbia University College of Dental Medicine",
+        "NewYork‑Presbyterian / Weill Cornell Dental Practice"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tribeca Dental Associates",
+        "Centre Dental",
+        "Sutton Place Dental Associates",
+        "Levy Dental Arts",
+        "ZenDentistry"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Midtown / Manhattan",
+        "Midtown / Diamond District",
+        "Upper East Side / Manhattan",
+        "Park Slope / Brooklyn"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
       }
      ]
     },
@@ -10903,7 +14121,7 @@
       "cited": 0
      },
      "after": {
-      "n": 0,
+      "n": 7,
       "named": 0,
       "cited": 0
      },
@@ -11013,6 +14231,61 @@
        "named": false,
        "cited": false,
        "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Friends"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Professional organizations",
+        "Major dental networks",
+        "Convenient location"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "nyc-dentist",
+       "named": false,
+       "cited": false,
+       "names": []
       }
      ]
     }
@@ -11039,7 +14312,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -11252,6 +14525,107 @@
         "Nini Hair",
         "Kobi & Eli Borochov Hair Concept"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher&Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Transition Salons",
+        "Studio Hafif"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Barak Shoshan Hair Design"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Barak Shoshan Hair Design",
+        "Studio Hafif"
+       ]
       }
      ]
     },
@@ -11262,7 +14636,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -11459,6 +14833,97 @@
         "Miro & Niso",
         "Anna Hair Salon"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dreamboat by Jay Golden",
+        "Tal Beauty Look",
+        "Shimi & Ronit's Salon",
+        "Transition Hair TLV",
+        "Nir Elias"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Shaffa",
+        "Nini Hair / Nini Labi"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair",
+        "Tomer Ben Simon",
+        "Mipelo",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "Golan Refaeli / Golan"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Budget—premium/celebrity"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair",
+        "Tomer Ben Simon Hair Design",
+        "Phil & Joe",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "Nini Hair"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shaffa Hairdresser",
+        "Tomer Ben Simon / Hair Design",
+        "Dawn",
+        "Mipelo",
+        "Nini Hair",
+        "Hair & Co / Nathan Jeffrey"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Mipelo",
+        "Nini Hair",
+        "Serge in the Salon"
+       ]
       }
      ]
     },
@@ -11495,7 +14960,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -11723,6 +15188,106 @@
         "Hair and Co",
         "Dawn Hair Design",
         "Lavic Beauty and Hair Salon"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Highly Recommended Salons",
+        "Hair and Co by Nathan Jeffrey",
+        "Dawn Hair Design",
+        "Curly Hair TLV",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Idan Golan Hair Salon"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Curly Hair TLV",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Miki Hair Atelier",
+        "Lavic Beauty and Hair Salon",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Curly Hair TLV",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Highly Recommended",
+        "Hair and Co by Nathan Jeffrey",
+        "Dawn Hair Design",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
        ]
       }
      ]
@@ -11750,7 +15315,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -11963,6 +15528,107 @@
         "Nini Hair",
         "Kobi & Eli Borochov Hair Concept"
        ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher&Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Transition Salons",
+        "Studio Hafif"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Barak Shoshan Hair Design"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Barak Shoshan Hair Design",
+        "Studio Hafif"
+       ]
       }
      ]
     },
@@ -11973,7 +15639,7 @@
       "cited": 0
      },
      "after": {
-      "n": 7,
+      "n": 14,
       "named": 0,
       "cited": 0
      },
@@ -12169,6 +15835,97 @@
         "Hair & Co / Nathan Jeffrey",
         "Miro & Niso",
         "Anna Hair Salon"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dreamboat by Jay Golden",
+        "Tal Beauty Look",
+        "Shimi & Ronit's Salon",
+        "Transition Hair TLV",
+        "Nir Elias"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Shaffa",
+        "Nini Hair / Nini Labi"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair",
+        "Tomer Ben Simon",
+        "Mipelo",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "Golan Refaeli / Golan"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Budget—premium/celebrity"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair",
+        "Tomer Ben Simon Hair Design",
+        "Phil & Joe",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "Nini Hair"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shaffa Hairdresser",
+        "Tomer Ben Simon / Hair Design",
+        "Dawn",
+        "Mipelo",
+        "Nini Hair",
+        "Hair & Co / Nathan Jeffrey"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Mipelo",
+        "Nini Hair",
+        "Serge in the Salon"
        ]
       }
      ]
@@ -12206,6 +15963,1009 @@
       "cited": 0
      },
      "after": {
+      "n": 14,
+      "named": 0,
+      "cited": 0
+     },
+     "series": [
+      {
+       "t": "2026-11-25T05:30:23.124061+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Highly-Rated Boutique Salons",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co",
+        "Miki Hair Atelier",
+        "סלון יופי זאב לוין"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Lavic Hair Salon",
+        "Miki Hair Atelier",
+        "Highly-Recommended Stylists",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co TLV",
+        "Michel Mercier"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Highly-Recommended Stylists",
+        "Shay Gadon",
+        "Hair and Co TLV",
+        "Miki Hair Atelier",
+        "Gorgeous Hair Tel Aviv by Jonny Stark"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Highly Recommended",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co TLV",
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Miki Hair Atelier",
+        "Highly Recommended by Locals",
+        "Shay Gadon",
+        "Hair and Co",
+        "Gorgeous Hair Tel Aviv by Jonny Stark"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Highly Recommended Stylists",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co",
+        "Roy Daniel",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Boutique/Trendy Salons",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co TLV",
+        "Miki Hair Atelier",
+        "Michel Mercier"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Highly Recommended Stylists",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co TLV",
+        "A salon featuring Tal"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Highly Recommended",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co TLV",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Tal"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co",
+        "Curly Hair TLV",
+        "Lavic Beauty and Hair Salon",
+        "Zev Levin Beauty Salon"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shay Gadon",
+        "Dawn Hair Design",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Lavic Beauty and Hair Salon",
+        "Hair and Co TLV",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair Design",
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co",
+        "Michel Mercier",
+        "Value-Friendly",
+        "Salon Beauty Ziv Levin"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co",
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Budget-Friendly"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Highly Recommended",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co TLV",
+        "Shay Gadon",
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Salon with Tal"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shay Gadon",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Hair and Co",
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Beauty and Hair Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Highly Recommended Salons",
+        "Hair and Co by Nathan Jeffrey",
+        "Dawn Hair Design",
+        "Curly Hair TLV",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Idan Golan Hair Salon"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Curly Hair TLV",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Miki Hair Atelier",
+        "Lavic Beauty and Hair Salon",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Curly Hair TLV",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Highly Recommended",
+        "Hair and Co by Nathan Jeffrey",
+        "Dawn Hair Design",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "tlv-hair-assaf-control",
+   "business": "Assaf Hair Design",
+   "domain": "asaf-hair.co.il",
+   "lever": "none",
+   "control": true,
+   "started": "2026-12-01",
+   "city": "Tel Aviv",
+   "category": "hair",
+   "queries": [
+    "tlv-hair"
+   ],
+   "notes": "control · Maps position 12 · 4.9 (165) · Walter Moses St 5",
+   "engines": {
+    "chatgpt": {
+     "before": {
+      "n": 15,
+      "named": 0,
+      "cited": 0
+     },
+     "after": {
+      "n": 7,
+      "named": 0,
+      "cited": 0
+     },
+     "series": [
+      {
+       "t": "2026-11-25T05:30:23.124061+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Miro & Niso",
+        "Zeev Levin Hair & Beauty Salon",
+        "Dawn Hair Salon at David Kempinski Tel Aviv",
+        "Phil & Joe"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso",
+        "Dawn at Kempinski",
+        "Phil & Joe",
+        "Kobi & Eli Borochov Hair Concept"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso",
+        "Dawn at Kempinski",
+        "Phil & Joe",
+        "Kobi & Eli Borochov Hair Concept"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso",
+        "Dawn Salon at David Kempinski Tel Aviv",
+        "Phil & Joe",
+        "CaliTLV Hair Studio by Marisa Bhojak",
+        "Kobi & Eli Borochov Hair Concept"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso",
+        "Dawn Salon at David Kempinski Tel Aviv",
+        "Phil & Joe",
+        "CaliTLV Hair Studio by Marisa Bhojak"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso",
+        "Phil & Joe",
+        "Dawn Salon at David Kempinski Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso",
+        "Dawn at Kempinski",
+        "Phil & Joe",
+        "Kobi & Eli Borochov Hair Concept"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso",
+        "Phil & Joe",
+        "CaliTLV Hair Studio by Marisa Bhojak",
+        "Dawn Salon at David Kempinski Tel Aviv"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Zeev Levin Hair & Beauty Salon",
+        "Dawn Hair Salon at David Kempinski Tel Aviv",
+        "Nini Hair",
+        "Phil & Joe",
+        "Kobi & Eli Borochov Hair Concept",
+        "CaliTLV Hair Studio by Marisa Bhojak"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Zeev Levin Hair & Beauty Salon",
+        "Dawn Hair Salon at David Kempinski Tel Aviv",
+        "Nini Hair",
+        "Phil & Joe",
+        "Kobi & Eli Borochov Hair Concept",
+        "CaliTLV Hair Studio by Marisa Bhojak"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Dawn Hair Salon at David Kempinski Tel Aviv",
+        "Zeev Levin Hair & Beauty Salon",
+        "Miro & Niso Hair Salon",
+        "Nini Hair",
+        "CaliTLV Hair Studio by Marisa Bhojak"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Miro & Niso",
+        "Zeev Levin Hair & Beauty Salon",
+        "Dawn Hair Salon at David Kempinski Tel Aviv",
+        "Nini Hair",
+        "Phil & Joe",
+        "CaliTLV Hair Studio by Marisa Bhojak"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Miro & Niso",
+        "Dawn Hair Salon",
+        "Zeev Levin Hair & Beauty Salon",
+        "Nini Hair",
+        "Phil & Joe"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Dawn Hair Salon at David Kempinski Tel Aviv",
+        "Nini Hair",
+        "Phil & Joe",
+        "Kobi & Eli Borochov Hair Concept"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon Hair Design",
+        "Zeev Levin Hair & Beauty Salon",
+        "Dawn Hair Salon at David Kempinski Tel Aviv",
+        "Phil & Joe",
+        "Nini Hair",
+        "Kobi & Eli Borochov Hair Concept"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher&Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Transition Salons",
+        "Studio Hafif"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Barak Shoshan Hair Design"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Transition Salons",
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Roy Daniel",
+        "Miki Buganim"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Vittorio",
+        "Osher & Igal Hair Design",
+        "Safh-Shop (Shafa)",
+        "Phil & Joe",
+        "Barak Shoshan Hair Design",
+        "Studio Hafif"
+       ]
+      }
+     ]
+    },
+    "chatgpt5": {
+     "before": {
+      "n": 14,
+      "named": 0,
+      "cited": 0
+     },
+     "after": {
+      "n": 7,
+      "named": 0,
+      "cited": 0
+     },
+     "series": [
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Zeev Levin Salon",
+        "Dawn",
+        "Haus of Hair",
+        "Hair & Co / Nathan Jeffrey",
+        "Shaffa"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Zeev Levin Salon",
+        "Shaffa Hairdresser",
+        "Liron Cohen Studio",
+        "Mipelo",
+        "Motia Rubin Hair Design"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shaffa Hairdresser",
+        "Phil & Joe",
+        "Transition Salons",
+        "Barak Shoshan Hair Design",
+        "Hair & Co / Nathan Jeffrey",
+        "Studio Hafif / Studio Hapif"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Dawn Hair Salon",
+        "Tomer Ben Simon / Hair Design",
+        "Anna Hair Salon",
+        "Hair & Co / Nathan Jeffrey",
+        "Book"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shaffa Hairdresser",
+        "Tomer Ben Simon Hair Design",
+        "Transition Salons",
+        "Lichtenshtein / Rosh Gadol"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Zeev Levin Salon",
+        "Dawn Hair Salon",
+        "YBYT / Ybytlv",
+        "Hair & Co / Nathan Jeffrey",
+        "Shaffa"
+       ]
+      },
+      {
+       "t": "2026-11-25T14:13:43.290537+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "Anna Hair"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Dawn",
+        "Mipelo",
+        "Anna Hair",
+        "Nini Hair",
+        "Hair & Co / Nathan Jeffrey"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Dawn",
+        "Tomer Ben Simon",
+        "Dreamboat by Jay Golden",
+        "Hair & Co / Nathan Jeffrey",
+        "Shaffa"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Dawn Hair",
+        "Tomer Ben Simon Hair Design",
+        "Barak Shoshan Hair Design",
+        "Omri Reshef Hair Design"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Dawn",
+        "Tomer Ben Simon",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "recommend salons in a specific Tel Aviv neighborhood"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Shaffa",
+        "JACOBHAIR / Jacob Hair"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Tomer Ben Simon",
+        "Gal Pony",
+        "Dreamboat by Jay Golden",
+        "Collie",
+        "Roy Daniel",
+        "JACOBHAIR",
+        "give exact addresses"
+       ]
+      },
+      {
+       "t": "2026-11-30T16:37:41.868308+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Hair & Co / Nathan Jeffrey",
+        "Miro & Niso",
+        "Anna Hair Salon"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dreamboat by Jay Golden",
+        "Tal Beauty Look",
+        "Shimi & Ronit's Salon",
+        "Transition Hair TLV",
+        "Nir Elias"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Shaffa",
+        "Nini Hair / Nini Labi"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair",
+        "Tomer Ben Simon",
+        "Mipelo",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "Golan Refaeli / Golan"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Budget—premium/celebrity"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Dawn Hair",
+        "Tomer Ben Simon Hair Design",
+        "Phil & Joe",
+        "Shaffa",
+        "Hair & Co / Nathan Jeffrey",
+        "Nini Hair"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Shaffa Hairdresser",
+        "Tomer Ben Simon / Hair Design",
+        "Dawn",
+        "Mipelo",
+        "Nini Hair",
+        "Hair & Co / Nathan Jeffrey"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Phil & Joe",
+        "Tomer Ben Simon",
+        "Dawn",
+        "Mipelo",
+        "Nini Hair",
+        "Serge in the Salon"
+       ]
+      }
+     ]
+    },
+    "perplexity": {
+     "before": {
+      "n": 0,
+      "named": 0,
+      "cited": 0
+     },
+     "after": {
+      "n": 0,
+      "named": 0,
+      "cited": 0
+     },
+     "series": []
+    },
+    "gemini": {
+     "before": {
+      "n": 0,
+      "named": 0,
+      "cited": 0
+     },
+     "after": {
+      "n": 0,
+      "named": 0,
+      "cited": 0
+     },
+     "series": []
+    },
+    "claude": {
+     "before": {
+      "n": 15,
+      "named": 0,
+      "cited": 0
+     },
+     "after": {
       "n": 7,
       "named": 0,
       "cited": 0
@@ -12435,716 +17195,105 @@
         "Dawn Hair Design",
         "Lavic Beauty and Hair Salon"
        ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": "tlv-hair-assaf-control",
-   "business": "Assaf Hair Design",
-   "domain": "asaf-hair.co.il",
-   "lever": "none",
-   "control": true,
-   "started": "2026-12-01",
-   "city": "Tel Aviv",
-   "category": "hair",
-   "queries": [
-    "tlv-hair"
-   ],
-   "notes": "control · Maps position 12 · 4.9 (165) · Walter Moses St 5",
-   "engines": {
-    "chatgpt": {
-     "before": {
-      "n": 15,
-      "named": 0,
-      "cited": 0
-     },
-     "after": {
-      "n": 0,
-      "named": 0,
-      "cited": 0
-     },
-     "series": [
-      {
-       "t": "2026-11-25T05:30:23.124061+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Miro & Niso",
-        "Zeev Levin Hair & Beauty Salon",
-        "Dawn Hair Salon at David Kempinski Tel Aviv",
-        "Phil & Joe"
-       ]
       },
       {
-       "t": "2026-11-25T14:13:43.290537+00:00",
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "tlv-hair",
        "named": false,
        "cited": false,
        "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso",
-        "Dawn at Kempinski",
-        "Phil & Joe",
-        "Kobi & Eli Borochov Hair Concept"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso",
-        "Dawn at Kempinski",
-        "Phil & Joe",
-        "Kobi & Eli Borochov Hair Concept"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso",
-        "Dawn Salon at David Kempinski Tel Aviv",
-        "Phil & Joe",
-        "CaliTLV Hair Studio by Marisa Bhojak",
-        "Kobi & Eli Borochov Hair Concept"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso",
-        "Dawn Salon at David Kempinski Tel Aviv",
-        "Phil & Joe",
-        "CaliTLV Hair Studio by Marisa Bhojak"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso",
-        "Phil & Joe",
-        "Dawn Salon at David Kempinski Tel Aviv"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso",
-        "Dawn at Kempinski",
-        "Phil & Joe",
-        "Kobi & Eli Borochov Hair Concept"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso",
-        "Phil & Joe",
-        "CaliTLV Hair Studio by Marisa Bhojak",
-        "Dawn Salon at David Kempinski Tel Aviv"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Zeev Levin Hair & Beauty Salon",
-        "Dawn Hair Salon at David Kempinski Tel Aviv",
-        "Nini Hair",
-        "Phil & Joe",
-        "Kobi & Eli Borochov Hair Concept",
-        "CaliTLV Hair Studio by Marisa Bhojak"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Zeev Levin Hair & Beauty Salon",
-        "Dawn Hair Salon at David Kempinski Tel Aviv",
-        "Nini Hair",
-        "Phil & Joe",
-        "Kobi & Eli Borochov Hair Concept",
-        "CaliTLV Hair Studio by Marisa Bhojak"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Dawn Hair Salon at David Kempinski Tel Aviv",
-        "Zeev Levin Hair & Beauty Salon",
-        "Miro & Niso Hair Salon",
-        "Nini Hair",
-        "CaliTLV Hair Studio by Marisa Bhojak"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Miro & Niso",
-        "Zeev Levin Hair & Beauty Salon",
-        "Dawn Hair Salon at David Kempinski Tel Aviv",
-        "Nini Hair",
-        "Phil & Joe",
-        "CaliTLV Hair Studio by Marisa Bhojak"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Miro & Niso",
-        "Dawn Hair Salon",
-        "Zeev Levin Hair & Beauty Salon",
-        "Nini Hair",
-        "Phil & Joe"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Dawn Hair Salon at David Kempinski Tel Aviv",
-        "Nini Hair",
-        "Phil & Joe",
-        "Kobi & Eli Borochov Hair Concept"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon Hair Design",
-        "Zeev Levin Hair & Beauty Salon",
-        "Dawn Hair Salon at David Kempinski Tel Aviv",
-        "Phil & Joe",
-        "Nini Hair",
-        "Kobi & Eli Borochov Hair Concept"
-       ]
-      }
-     ]
-    },
-    "chatgpt5": {
-     "before": {
-      "n": 14,
-      "named": 0,
-      "cited": 0
-     },
-     "after": {
-      "n": 0,
-      "named": 0,
-      "cited": 0
-     },
-     "series": [
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Zeev Levin Salon",
-        "Dawn",
-        "Haus of Hair",
-        "Hair & Co / Nathan Jeffrey",
-        "Shaffa"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Zeev Levin Salon",
-        "Shaffa Hairdresser",
-        "Liron Cohen Studio",
-        "Mipelo",
-        "Motia Rubin Hair Design"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Shaffa Hairdresser",
-        "Phil & Joe",
-        "Transition Salons",
-        "Barak Shoshan Hair Design",
-        "Hair & Co / Nathan Jeffrey",
-        "Studio Hafif / Studio Hapif"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Dawn Hair Salon",
-        "Tomer Ben Simon / Hair Design",
-        "Anna Hair Salon",
-        "Hair & Co / Nathan Jeffrey",
-        "Book"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Shaffa Hairdresser",
-        "Tomer Ben Simon Hair Design",
-        "Transition Salons",
-        "Lichtenshtein / Rosh Gadol"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Zeev Levin Salon",
-        "Dawn Hair Salon",
-        "YBYT / Ybytlv",
-        "Hair & Co / Nathan Jeffrey",
-        "Shaffa"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Tomer Ben Simon",
-        "Dawn",
-        "Shaffa",
-        "Hair & Co / Nathan Jeffrey",
-        "Anna Hair"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Dawn",
-        "Mipelo",
-        "Anna Hair",
-        "Nini Hair",
-        "Hair & Co / Nathan Jeffrey"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Dawn",
-        "Tomer Ben Simon",
-        "Dreamboat by Jay Golden",
-        "Hair & Co / Nathan Jeffrey",
-        "Shaffa"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Dawn Hair",
-        "Tomer Ben Simon Hair Design",
-        "Barak Shoshan Hair Design",
-        "Omri Reshef Hair Design"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Dawn",
-        "Tomer Ben Simon",
-        "Shaffa",
-        "Hair & Co / Nathan Jeffrey",
-        "recommend salons in a specific Tel Aviv neighborhood"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Tomer Ben Simon",
-        "Dawn",
-        "Shaffa",
-        "JACOBHAIR / Jacob Hair"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Tomer Ben Simon",
-        "Gal Pony",
-        "Dreamboat by Jay Golden",
-        "Collie",
-        "Roy Daniel",
-        "JACOBHAIR",
-        "give exact addresses"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Phil & Joe",
-        "Tomer Ben Simon",
-        "Dawn",
-        "Hair & Co / Nathan Jeffrey",
-        "Miro & Niso",
-        "Anna Hair Salon"
-       ]
-      }
-     ]
-    },
-    "perplexity": {
-     "before": {
-      "n": 0,
-      "named": 0,
-      "cited": 0
-     },
-     "after": {
-      "n": 0,
-      "named": 0,
-      "cited": 0
-     },
-     "series": []
-    },
-    "gemini": {
-     "before": {
-      "n": 0,
-      "named": 0,
-      "cited": 0
-     },
-     "after": {
-      "n": 0,
-      "named": 0,
-      "cited": 0
-     },
-     "series": []
-    },
-    "claude": {
-     "before": {
-      "n": 15,
-      "named": 0,
-      "cited": 0
-     },
-     "after": {
-      "n": 0,
-      "named": 0,
-      "cited": 0
-     },
-     "series": [
-      {
-       "t": "2026-11-25T05:30:23.124061+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon",
-        "Highly-Rated Boutique Salons",
-        "Shay Gadon",
+        "Hair and Co by Nathan Jeffrey",
         "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co",
-        "Miki Hair Atelier",
-        "סלון יופי זאב לוין"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Dawn Hair Design",
-        "Lavic Hair Salon",
-        "Miki Hair Atelier",
-        "Highly-Recommended Stylists",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co TLV",
-        "Michel Mercier"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon",
-        "Highly-Recommended Stylists",
-        "Shay Gadon",
-        "Hair and Co TLV",
-        "Miki Hair Atelier",
-        "Gorgeous Hair Tel Aviv by Jonny Stark"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Highly Recommended",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co TLV",
-        "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon",
-        "Miki Hair Atelier"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
         "Dawn Hair Design",
         "Lavic Beauty and Hair Salon",
         "Miki Hair Atelier",
-        "Highly Recommended by Locals",
-        "Shay Gadon",
-        "Hair and Co",
-        "Gorgeous Hair Tel Aviv by Jonny Stark"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon",
-        "Highly Recommended Stylists",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co",
-        "Roy Daniel",
-        "Miki Hair Atelier"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon",
-        "Boutique/Trendy Salons",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co TLV",
-        "Miki Hair Atelier",
-        "Michel Mercier"
-       ]
-      },
-      {
-       "t": "2026-11-25T14:13:43.290537+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon",
-        "Highly Recommended Stylists",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co TLV",
-        "A salon featuring Tal"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Highly Recommended",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co TLV",
-        "Dawn Hair Design",
-        "Lavic Spa Salon",
-        "Tal"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Dawn Hair Design",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co",
-        "Curly Hair TLV",
-        "Lavic Beauty and Hair Salon",
-        "Zev Levin Beauty Salon"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Shay Gadon",
-        "Dawn Hair Design",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Lavic Beauty and Hair Salon",
-        "Hair and Co TLV",
         "Curly Hair TLV"
        ]
       },
       {
-       "t": "2026-11-30T16:37:41.868308+00:00",
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "tlv-hair",
        "named": false,
        "cited": false,
        "names": [
+        "Highly Recommended Salons",
+        "Hair and Co by Nathan Jeffrey",
         "Dawn Hair Design",
-        "Shay Gadon",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co",
-        "Michel Mercier",
-        "Value-Friendly",
-        "Salon Beauty Ziv Levin"
+        "Curly Hair TLV",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Idan Golan Hair Salon"
        ]
       },
       {
-       "t": "2026-11-30T16:37:41.868308+00:00",
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "tlv-hair",
        "named": false,
        "cited": false,
        "names": [
-        "Shay Gadon",
+        "Hair and Co by Nathan Jeffrey",
         "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co",
         "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Curly Hair TLV",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Miki Hair Atelier",
         "Lavic Beauty and Hair Salon",
-        "Budget-Friendly"
+        "Curly Hair TLV"
        ]
       },
       {
-       "t": "2026-11-30T16:37:41.868308+00:00",
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
+       "q": "tlv-hair",
+       "named": false,
+       "cited": false,
+       "names": [
+        "Hair and Co by Nathan Jeffrey",
+        "Gorgeous Hair Tel Aviv by Jonny Stark",
+        "Dawn Hair Design",
+        "Lavic Spa Salon",
+        "Curly Hair TLV",
+        "Miki Hair Atelier"
+       ]
+      },
+      {
+       "t": "2026-12-07T16:42:34.359931+00:00",
        "q": "tlv-hair",
        "named": false,
        "cited": false,
        "names": [
         "Highly Recommended",
-        "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co TLV",
-        "Shay Gadon",
+        "Hair and Co by Nathan Jeffrey",
         "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon",
-        "Salon with Tal"
-       ]
-      },
-      {
-       "t": "2026-11-30T16:37:41.868308+00:00",
-       "q": "tlv-hair",
-       "named": false,
-       "cited": false,
-       "names": [
-        "Shay Gadon",
         "Gorgeous Hair Tel Aviv by Jonny Stark",
-        "Hair and Co",
-        "Dawn Hair Design",
-        "Lavic Beauty and Hair Salon"
+        "Lavic Spa Salon",
+        "Miki Hair Atelier",
+        "Curly Hair TLV"
        ]
       }
      ]
@@ -13227,46 +17376,46 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Master Fix Plumbing",
-      "Eitan Plumber",
-      "A.S. Plumbing",
-      "Termitek",
-      "Tzuri'El Yafei",
-      "Amnon",
+      "Israel Halevi Plumbers",
+      "Hadad Plumbing",
+      "Yosi Plumber and Electrician",
+      "Rotem Plumbing",
       "Baruch The Plumber",
-      "Plumber Nuni"
+      "Instelator Tel Aviv"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "chatgpt5": {
      "names": [
-      "Maor Plumber",
-      "Yosi Plumber and Electrician",
-      "Otzma / Otzma Sewer Jetting and Plumbing",
-      "Plumber Abba Chaim",
-      "D.N Plumbing / “Pro Team",
-      "Itay Plumber"
+      "AV",
+      "24/7 emergency service",
+      "Pro Plumbers / “פרו אינסטלטורים",
+      "Shlomo The Plumber",
+      "Ran The Plumber",
+      "Alisha / Elisha",
+      "Small firm listing advertising 24/7 service"
      ],
      "sources": [
+      "Business sites",
       "Reviews & directories"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [],
      "sources": [],
      "searched": false,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     }
    }
   },
@@ -14903,56 +19052,56 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Piano Piano Tel Aviv Port",
-      "La Lasagna",
-      "Eliezer Pizza and Wine",
       "Taverna Romana",
       "Cucina Hess 4",
-      "Ernesto",
-      "Magazzino"
+      "POMO Italian Restaurant",
+      "Gusto Italian Restaurant",
+      "Craft Italian Restaurant",
+      "Villa Mare Tlv Restaurant"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "chatgpt5": {
      "names": [
+      "Cafe Italia",
       "Magazzino",
-      "Pronto",
-      "La Lasagna",
-      "Gemma",
-      "Cicchetti",
-      "Ernesto"
+      "Taverna Romana",
+      "Gusto",
+      "Ernesto",
+      "Tel Aviv Italian restaurants can get busy"
      ],
      "sources": [
       "Business sites",
       "Reviews & directories"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [
       "Villa Mare TLV",
       "Pronto",
-      "Rustico",
       "Pankina",
+      "Excellent alternatives",
+      "Rustico",
       "Cantina",
-      "Joya"
+      "Amore Mio"
      ],
      "sources": [
       "Business sites",
       "Tripadvisor"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     }
    }
   },
@@ -16033,56 +20182,58 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Tomer Ben Simon Hair Design",
-      "Zeev Levin Hair & Beauty Salon",
-      "Dawn Hair Salon at David Kempinski Tel Aviv",
+      "Vittorio",
+      "Osher & Igal Hair Design",
+      "Safh-Shop (Shafa)",
       "Phil & Joe",
-      "Nini Hair",
-      "Kobi & Eli Borochov Hair Concept"
+      "Barak Shoshan Hair Design",
+      "Studio Hafif"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "chatgpt5": {
      "names": [
       "Phil & Joe",
       "Tomer Ben Simon",
       "Dawn",
-      "Hair & Co / Nathan Jeffrey",
-      "Miro & Niso",
-      "Anna Hair Salon"
+      "Mipelo",
+      "Nini Hair",
+      "Serge in the Salon"
      ],
      "sources": [
       "Business sites",
-      "News & magazines",
       "Reviews & directories"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [
-      "Shay Gadon",
-      "Gorgeous Hair Tel Aviv by Jonny Stark",
-      "Hair and Co",
+      "Highly Recommended",
+      "Hair and Co by Nathan Jeffrey",
       "Dawn Hair Design",
-      "Lavic Beauty and Hair Salon"
+      "Gorgeous Hair Tel Aviv by Jonny Stark",
+      "Lavic Spa Salon",
+      "Miki Hair Atelier",
+      "Curly Hair TLV"
      ],
      "sources": [
       "Business sites",
       "News & magazines",
-      "Reviews & directories"
+      "Reviews & directories",
+      "Social"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     }
    }
   },
@@ -19931,44 +24082,40 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Sachar Dental NYC",
-      "Centre Dental",
-      "Park 56 Dental",
-      "Smile Lab NYC",
-      "Vitta Dental"
+      "Dr. Bruce B. Blau",
+      "Dr. Louis Ira Siegelman, DDS",
+      "Dr. Daniel (Mug) Gati, DMD",
+      "Dr. Lenore Ribalt, DMD",
+      "Dr. Sarah Saunders, DMD",
+      "Dr. Karim Bassily, DDS",
+      "Dr. Louis Ira Siegelman",
+      "Dr. Daniel (Mug) Gati",
+      "Dr. Lenore Ribalt",
+      "Dr. Sarah Saunders",
+      "Dr. Karim Bassily"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "chatgpt5": {
-     "names": [
-      "Manhattan Dental Spa",
-      "Midtown Dental Art",
-      "Pearl Dental NYC",
-      "Norman Dental Center / Midtown Dental Group",
-      "Livingart Dentistry",
-      "NYU Langone Dental Medicine"
-     ],
-     "sources": [
-      "Business sites",
-      "Reviews & directories"
-     ],
+     "names": [],
+     "sources": [],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [],
      "sources": [],
      "searched": false,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     }
    }
   },
@@ -21728,53 +25875,52 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Millpond Yoga",
-      "Oca London",
-      "Tara Yoga Centre",
-      "Mudra Yoga London",
-      "Phoenix Yoga"
+      "Iyengar Yoga Institute of South London",
+      "PYC Studios",
+      "Iyengar Yoga London",
+      "Yoga on the Lane",
+      "Triyoga",
+      "The Life Centre"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "chatgpt5": {
      "names": [
-      "Triyoga",
       "The Life Centre",
+      "Dharma Yoga London",
       "Indaba Yoga",
-      "Millpond Yoga",
-      "Iyengar Yoga Institute South London",
-      "The Radiant Hand"
+      "AndSoul Sanctuary",
+      "Hotpod Yoga",
+      "Or book"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [
-      "Yogarise",
       "Triyoga",
+      "Yogarise",
       "MoreYoga",
-      "One Yoga London",
-      "Hello Studio",
-      "Supply Yoga"
+      "One Yoga London"
      ],
      "sources": [
       "Business sites",
       "Reviews & directories"
      ],
      "searched": true,
-     "asked_at": "2026-11-30T16:37:41.868308+00:00"
+     "asked_at": "2026-12-07T16:42:34.359931+00:00"
     }
    }
   },
@@ -24635,5 +28781,5 @@
    }
   }
  ],
- "answers_total": 906
+ "answers_total": 1046
 }
