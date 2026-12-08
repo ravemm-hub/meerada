@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:35Z",
+ "generated_at": "2026-12-08T12:57Z",
  "source": "openrouter public catalog",
  "count": 354,
  "new_days": 21,
@@ -12,7 +12,7 @@
    "price_out": 0.0,
    "context": 1048576,
    "created": "2026-12-04",
-   "age_days": 3,
+   "age_days": 4,
    "free": true,
    "modalities": "text+image+video+file+audio"
   },
@@ -24,7 +24,7 @@
    "price_out": 0.36,
    "context": 1048576,
    "created": "2026-12-04",
-   "age_days": 3,
+   "age_days": 4,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -36,7 +36,7 @@
    "price_out": 0.29,
    "context": 1048576,
    "created": "2026-12-04",
-   "age_days": 3,
+   "age_days": 4,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -72,7 +72,7 @@
    "price_out": 4.4,
    "context": 1048576,
    "created": "2026-12-02",
-   "age_days": 5,
+   "age_days": 6,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -82,6 +82,18 @@
    "vendor": "amazon",
    "price_in": 1.0,
    "price_out": 3.0,
+   "context": 1048576,
+   "created": "2026-12-01",
+   "age_days": 6,
+   "free": false,
+   "modalities": "text"
+  },
+  {
+   "id": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
+   "vendor": "amazon",
+   "price_in": 0.765,
+   "price_out": 2.385,
    "context": 1048576,
    "created": "2026-12-01",
    "age_days": 6,
@@ -108,7 +120,7 @@
    "price_out": 2.7,
    "context": 1048576,
    "created": "2026-11-30",
-   "age_days": 7,
+   "age_days": 8,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -132,7 +144,7 @@
    "price_out": 1.0,
    "context": 262144,
    "created": "2026-11-25",
-   "age_days": 12,
+   "age_days": 13,
    "free": false,
    "modalities": "text+image"
   },
@@ -180,7 +192,7 @@
    "price_out": 0.099,
    "context": 1048576,
    "created": "2026-11-21",
-   "age_days": 16,
+   "age_days": 17,
    "free": false,
    "modalities": "text+image"
   },
@@ -192,7 +204,7 @@
    "price_out": 0.1,
    "context": 262144,
    "created": "2026-11-21",
-   "age_days": 16,
+   "age_days": 17,
    "free": false,
    "modalities": "text+image"
   },
@@ -300,7 +312,7 @@
    "price_out": 4.275,
    "context": 1000000,
    "created": "2026-11-16",
-   "age_days": 21,
+   "age_days": 22,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -408,7 +420,7 @@
    "price_out": 40.0,
    "context": 1000000,
    "created": "2026-11-09",
-   "age_days": 28,
+   "age_days": 29,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -516,7 +528,7 @@
    "price_out": 2.501,
    "context": 1048576,
    "created": "2026-11-04",
-   "age_days": 33,
+   "age_days": 34,
    "free": false,
    "modalities": "text+image"
   },
@@ -648,7 +660,7 @@
    "price_out": 0.6,
    "context": 1048576,
    "created": "2026-10-19",
-   "age_days": 49,
+   "age_days": 50,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -660,7 +672,7 @@
    "price_out": 0.2,
    "context": 1048576,
    "created": "2026-10-17",
-   "age_days": 51,
+   "age_days": 52,
    "free": false,
    "modalities": "text+image"
   },
@@ -672,7 +684,7 @@
    "price_out": 1.2,
    "context": 1048576,
    "created": "2026-10-17",
-   "age_days": 51,
+   "age_days": 52,
    "free": false,
    "modalities": "text+image"
   },
@@ -684,7 +696,7 @@
    "price_out": 3.0,
    "context": 262144,
    "created": "2026-10-17",
-   "age_days": 51,
+   "age_days": 52,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -708,7 +720,7 @@
    "price_out": 0.13,
    "context": 262144,
    "created": "2026-10-16",
-   "age_days": 52,
+   "age_days": 53,
    "free": false,
    "modalities": "text+image"
   },
@@ -780,7 +792,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-10-13",
-   "age_days": 55,
+   "age_days": 56,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -792,7 +804,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-10-13",
-   "age_days": 55,
+   "age_days": 56,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -804,7 +816,7 @@
    "price_out": 20.0,
    "context": 1048576,
    "created": "2026-10-12",
-   "age_days": 56,
+   "age_days": 57,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -1104,7 +1116,7 @@
    "price_out": 0.47,
    "context": 1000000,
    "created": "2026-09-21",
-   "age_days": 77,
+   "age_days": 78,
    "free": false,
    "modalities": "text+image+audio+video"
   },
@@ -1152,7 +1164,7 @@
    "price_out": 0.15,
    "context": 128000,
    "created": "2026-09-12",
-   "age_days": 86,
+   "age_days": 87,
    "free": false,
    "modalities": "text"
   },
@@ -1164,7 +1176,7 @@
    "price_out": 0.23,
    "context": 128000,
    "created": "2026-09-12",
-   "age_days": 86,
+   "age_days": 87,
    "free": false,
    "modalities": "text"
   },
@@ -1176,7 +1188,7 @@
    "price_out": 30.0,
    "context": 1000000,
    "created": "2026-09-11",
-   "age_days": 87,
+   "age_days": 88,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1188,7 +1200,7 @@
    "price_out": 6.0,
    "context": 1000000,
    "created": "2026-09-11",
-   "age_days": 87,
+   "age_days": 88,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1212,7 +1224,7 @@
    "price_out": 0.48,
    "context": 1048576,
    "created": "2026-09-10",
-   "age_days": 88,
+   "age_days": 89,
    "free": false,
    "modalities": "text+image"
   },
@@ -1320,7 +1332,7 @@
    "price_out": 2.501,
    "context": 1048576,
    "created": "2026-08-28",
-   "age_days": 101,
+   "age_days": 102,
    "free": false,
    "modalities": "text"
   },
@@ -1328,8 +1340,8 @@
    "id": "qwen/qwen3.8-flash",
    "name": "Qwen: Qwen3.8 Flash",
    "vendor": "qwen",
-   "price_in": 0.15,
-   "price_out": 0.47,
+   "price_in": 0.113,
+   "price_out": 0.382,
    "context": 1000000,
    "created": "2026-08-26",
    "age_days": 103,
@@ -1380,7 +1392,7 @@
    "price_out": 0.6468,
    "context": 1048576,
    "created": "2026-08-21",
-   "age_days": 108,
+   "age_days": 109,
    "free": false,
    "modalities": "text+image"
   },
@@ -1510,9 +1522,9 @@
    "vendor": "nvidia",
    "price_in": 0.06,
    "price_out": 0.16,
-   "context": 262144,
+   "context": 1048576,
    "created": "2026-08-11",
-   "age_days": 118,
+   "age_days": 119,
    "free": false,
    "modalities": "text"
   },
@@ -1524,7 +1536,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-08-11",
-   "age_days": 118,
+   "age_days": 119,
    "free": true,
    "modalities": "text"
   },
@@ -1580,11 +1592,11 @@
    "id": "deepseek/deepseek-v4-flash-0731",
    "name": "DeepSeek: DeepSeek V4 Flash 0731",
    "vendor": "deepseek",
-   "price_in": 0.06,
-   "price_out": 0.18,
+   "price_in": 0.0458,
+   "price_out": 0.27,
    "context": 1048576,
    "created": "2026-07-31",
-   "age_days": 129,
+   "age_days": 130,
    "free": false,
    "modalities": "text"
   },
@@ -1716,7 +1728,7 @@
    "price_out": 1.2,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 151,
+   "age_days": 152,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1728,7 +1740,7 @@
    "price_out": 1.2,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 151,
+   "age_days": 152,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1740,7 +1752,7 @@
    "price_out": 12.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 151,
+   "age_days": 152,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1752,7 +1764,7 @@
    "price_out": 12.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 151,
+   "age_days": 152,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1764,7 +1776,7 @@
    "price_out": 30.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 151,
+   "age_days": 152,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1776,7 +1788,7 @@
    "price_out": 33.0,
    "context": 1050000,
    "created": "2026-07-09",
-   "age_days": 151,
+   "age_days": 152,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -1860,7 +1872,7 @@
    "price_out": 30.0,
    "context": 1000000,
    "created": "2026-06-24",
-   "age_days": 166,
+   "age_days": 167,
    "free": false,
    "modalities": "text+image"
   },
@@ -1872,7 +1884,7 @@
    "price_out": 3.0,
    "context": 131072,
    "created": "2026-06-18",
-   "age_days": 172,
+   "age_days": 173,
    "free": false,
    "modalities": "image+text"
   },
@@ -1884,7 +1896,7 @@
    "price_out": 12.0,
    "context": 131072,
    "created": "2026-06-18",
-   "age_days": 172,
+   "age_days": 173,
    "free": false,
    "modalities": "image+text"
   },
@@ -1894,18 +1906,6 @@
    "vendor": "z-ai",
    "price_in": 0.007,
    "price_out": 5.8,
-   "context": 1048576,
-   "created": "2026-06-16",
-   "age_days": 174,
-   "free": false,
-   "modalities": "text"
-  },
-  {
-   "id": "z-ai/glm-5.2:tee",
-   "name": "Z.ai: GLM 5.2 (TEE)",
-   "vendor": "z-ai",
-   "price_in": 0.55,
-   "price_out": 1.75,
    "context": 1048576,
    "created": "2026-06-16",
    "age_days": 174,
@@ -1932,7 +1932,7 @@
    "price_out": 3.5,
    "context": 262144,
    "created": "2026-06-12",
-   "age_days": 178,
+   "age_days": 179,
    "free": false,
    "modalities": "text+image"
   },
@@ -1944,7 +1944,7 @@
    "price_out": 50.0,
    "context": 1000000,
    "created": "2026-06-09",
-   "age_days": 181,
+   "age_days": 182,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1956,7 +1956,7 @@
    "price_out": 2.0,
    "context": 262144,
    "created": "2026-06-04",
-   "age_days": 186,
+   "age_days": 187,
    "free": false,
    "modalities": "text"
   },
@@ -1968,7 +1968,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-06-04",
-   "age_days": 186,
+   "age_days": 187,
    "free": true,
    "modalities": "text"
   },
@@ -1976,8 +1976,8 @@
    "id": "qwen/qwen3.7-plus",
    "name": "Qwen: Qwen3.7 Plus",
    "vendor": "qwen",
-   "price_in": 0.32,
-   "price_out": 1.28,
+   "price_in": 0.2208,
+   "price_out": 0.8808,
    "context": 1000000,
    "created": "2026-06-03",
    "age_days": 187,
@@ -2040,7 +2040,7 @@
    "price_out": 9.0,
    "context": 1048576,
    "created": "2026-05-19",
-   "age_days": 202,
+   "age_days": 203,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -2124,7 +2124,7 @@
    "price_out": 1.8,
    "context": 1000000,
    "created": "2026-04-27",
-   "age_days": 224,
+   "age_days": 225,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2136,7 +2136,7 @@
    "price_out": 1.125,
    "context": 1000000,
    "created": "2026-04-27",
-   "age_days": 224,
+   "age_days": 225,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2148,7 +2148,7 @@
    "price_out": 0.9,
    "context": 262144,
    "created": "2026-04-27",
-   "age_days": 224,
+   "age_days": 225,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2160,7 +2160,7 @@
    "price_out": 2.43,
    "context": 262144,
    "created": "2026-04-27",
-   "age_days": 224,
+   "age_days": 225,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2196,7 +2196,7 @@
    "price_out": 1.5069,
    "context": 1048576,
    "created": "2026-04-24",
-   "age_days": 227,
+   "age_days": 228,
    "free": false,
    "modalities": "text"
   },
@@ -2208,7 +2208,7 @@
    "price_out": 0.18,
    "context": 1048576,
    "created": "2026-04-24",
-   "age_days": 227,
+   "age_days": 228,
    "free": false,
    "modalities": "text"
   },
@@ -2232,7 +2232,7 @@
    "price_out": -1000000.0,
    "context": 2000000,
    "created": "2026-04-21",
-   "age_days": 230,
+   "age_days": 231,
    "free": false,
    "modalities": "text"
   },
@@ -2345,6 +2345,18 @@
    "modalities": "image+text+video"
   },
   {
+   "id": "google/gemma-4-31b-it:tee",
+   "name": "Google: Gemma 4 31B (TEE)",
+   "vendor": "google",
+   "price_in": 0.096,
+   "price_out": 0.296,
+   "context": 131072,
+   "created": "2026-04-02",
+   "age_days": 249,
+   "free": false,
+   "modalities": "image+text+video"
+  },
+  {
    "id": "qwen/qwen3.6-plus",
    "name": "Qwen: Qwen3.6 Plus",
    "vendor": "qwen",
@@ -2352,7 +2364,7 @@
    "price_out": 1.95,
    "context": 1000000,
    "created": "2026-04-02",
-   "age_days": 249,
+   "age_days": 250,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2436,7 +2448,7 @@
    "price_out": 1.8,
    "context": 196608,
    "created": "2026-03-18",
-   "age_days": 264,
+   "age_days": 265,
    "free": false,
    "modalities": "text"
   },
@@ -2448,7 +2460,7 @@
    "price_out": 1.25,
    "context": 400000,
    "created": "2026-03-17",
-   "age_days": 265,
+   "age_days": 266,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -2460,7 +2472,7 @@
    "price_out": 4.5,
    "context": 400000,
    "created": "2026-03-17",
-   "age_days": 265,
+   "age_days": 266,
    "free": false,
    "modalities": "file+image+text"
   },
@@ -2556,7 +2568,7 @@
    "price_out": 1.5,
    "context": 1048576,
    "created": "2026-03-03",
-   "age_days": 279,
+   "age_days": 280,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -2700,7 +2712,7 @@
    "price_out": 1.56,
    "context": 1000000,
    "created": "2026-02-16",
-   "age_days": 294,
+   "age_days": 295,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2712,7 +2724,7 @@
    "price_out": 3.6,
    "context": 262144,
    "created": "2026-02-16",
-   "age_days": 294,
+   "age_days": 295,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2772,7 +2784,7 @@
    "price_out": 0.0,
    "context": 200000,
    "created": "2026-02-01",
-   "age_days": 309,
+   "age_days": 310,
    "free": true,
    "modalities": "text+image"
   },
@@ -2784,7 +2796,7 @@
    "price_out": 2.5,
    "context": 262144,
    "created": "2026-01-27",
-   "age_days": 314,
+   "age_days": 315,
    "free": false,
    "modalities": "text+image"
   },
@@ -2856,7 +2868,7 @@
    "price_out": 1.75,
    "context": 202752,
    "created": "2025-12-22",
-   "age_days": 350,
+   "age_days": 351,
    "free": false,
    "modalities": "text"
   },
@@ -2952,7 +2964,7 @@
    "price_out": -1000000.0,
    "context": 128000,
    "created": "2025-12-05",
-   "age_days": 367,
+   "age_days": 368,
    "free": false,
    "modalities": "text"
   },
@@ -3101,18 +3113,6 @@
    "modalities": "image+text"
   },
   {
-   "id": "amazon/nova-premier-v1",
-   "name": "Amazon: Nova Premier 1.0",
-   "vendor": "amazon",
-   "price_in": 2.5,
-   "price_out": 12.5,
-   "context": 1000000,
-   "created": "2025-10-31",
-   "age_days": 402,
-   "free": false,
-   "modalities": "text+image"
-  },
-  {
    "id": "perplexity/sonar-pro-search",
    "name": "Perplexity: Sonar Pro Search",
    "vendor": "perplexity",
@@ -3228,7 +3228,7 @@
    "price_out": 2.0,
    "context": 202752,
    "created": "2025-09-30",
-   "age_days": 433,
+   "age_days": 434,
    "free": false,
    "modalities": "text"
   },
@@ -3252,7 +3252,7 @@
    "price_out": 0.41,
    "context": 163840,
    "created": "2025-09-29",
-   "age_days": 434,
+   "age_days": 435,
    "free": false,
    "modalities": "text"
   },
@@ -3348,7 +3348,7 @@
    "price_out": 0.95,
    "context": 163840,
    "created": "2025-08-21",
-   "age_days": 473,
+   "age_days": 474,
    "free": false,
    "modalities": "text"
   },
@@ -3788,8 +3788,8 @@
    "id": "google/gemma-3-4b-it",
    "name": "Google: Gemma 3 4B",
    "vendor": "google",
-   "price_in": 0.04,
-   "price_out": 0.05,
+   "price_in": 0.05,
+   "price_out": 0.1,
    "context": 131072,
    "created": "2025-03-13",
    "age_days": 634,
@@ -3840,7 +3840,7 @@
    "price_out": 0.16,
    "context": 131072,
    "created": "2025-03-12",
-   "age_days": 635,
+   "age_days": 636,
    "free": false,
    "modalities": "text+image"
   },
@@ -3864,7 +3864,7 @@
    "price_out": 8.0,
    "context": 128000,
    "created": "2025-03-07",
-   "age_days": 640,
+   "age_days": 641,
    "free": false,
    "modalities": "text+image"
   },
@@ -3876,7 +3876,7 @@
    "price_out": 15.0,
    "context": 200000,
    "created": "2025-03-07",
-   "age_days": 640,
+   "age_days": 641,
    "free": false,
    "modalities": "text+image"
   },
@@ -3912,7 +3912,7 @@
    "price_out": 1.0,
    "context": 128000,
    "created": "2025-02-01",
-   "age_days": 674,
+   "age_days": 675,
    "free": false,
    "modalities": "text+image"
   },
@@ -3924,7 +3924,7 @@
    "price_out": 0.78,
    "context": 1000000,
    "created": "2025-02-01",
-   "age_days": 674,
+   "age_days": 675,
    "free": false,
    "modalities": "text"
   },
@@ -3960,7 +3960,7 @@
    "price_out": 0.14,
    "context": 16384,
    "created": "2025-01-10",
-   "age_days": 696,
+   "age_days": 697,
    "free": false,
    "modalities": "text"
   },
@@ -3984,7 +3984,7 @@
    "price_out": 0.15,
    "context": 128000,
    "created": "2024-12-14",
-   "age_days": 723,
+   "age_days": 724,
    "free": false,
    "modalities": "text"
   },
