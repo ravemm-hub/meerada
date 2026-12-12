@@ -15,7 +15,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "aion-labs/aion-3.5-mini": {
       "ci_width_points": null,
@@ -32,10 +32,10 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "allam-2-7b": {
-      "ci_width_points": 21.4,
+      "ci_width_points": 21.7,
       "clusters": {
         "agentic": 0.333,
         "classification": 1.0,
@@ -44,20 +44,19 @@
         "reasoning": 0.111,
         "safety": 0.556,
         "sql": 0.333,
-        "structured_extraction": 0.0,
-        "summary": 0.667,
+        "structured_extraction": 0.111,
+        "summary": 0.833,
         "tool_call": 1.0
       },
       "econ": {
-        "cpat_usd": 9.9e-05,
-        "n_successes": 27,
+        "cpat_usd": 0.0001,
+        "n_successes": 29,
         "price_in": 0.1,
         "price_note": "estimated",
         "price_out": 0.3,
-        "ttat_s": 0.82
+        "ttat_s": 0.71
       },
       "history": [
-        35.1,
         37.8,
         35.1,
         41.9,
@@ -86,19 +85,20 @@
         32.4,
         33.8,
         32.4,
-        36.5
+        36.5,
+        39.2
       ],
       "model_id": "allam-2-7b",
       "n": 74,
       "quality": {
-        "ci_high": 0.4786839770033634,
-        "ci_low": 0.2643839969334518,
+        "ci_high": 0.5058068946500016,
+        "ci_low": 0.2886474844994506,
         "n": 74,
-        "value": 0.36486486486486486
+        "value": 0.3918918918918919
       },
-      "score": 36.5,
+      "score": 39.2,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "amazon/ergo-1.0": {
       "ci_width_points": null,
@@ -115,7 +115,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-fable-5.2": {
       "ci_width_points": null,
@@ -132,7 +132,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-fable-5.2:batch": {
       "ci_width_points": null,
@@ -149,7 +149,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-haiku-5.5": {
       "ci_width_points": null,
@@ -166,7 +166,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-haiku-5.5:batch": {
       "ci_width_points": null,
@@ -183,7 +183,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-opus-5.5": {
       "ci_width_points": null,
@@ -200,7 +200,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-opus-5.5:batch": {
       "ci_width_points": null,
@@ -217,7 +217,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-sonnet-5.5": {
       "ci_width_points": null,
@@ -234,7 +234,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "anthropic/claude-sonnet-5.5:batch": {
       "ci_width_points": null,
@@ -251,7 +251,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "apodex/apodex-1.1-mini:free": {
       "ci_width_points": null,
@@ -289,7 +289,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "baidu/ernie-5.5-flash-preview": {
       "ci_width_points": null,
@@ -306,7 +306,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "baidu/ernie-5.5-flash-preview:free": {
       "ci_width_points": null,
@@ -340,7 +340,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "baidu/ernie-light-dt-1.0-intl": {
       "ci_width_points": null,
@@ -357,7 +357,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "canopylabs/orpheus-arabic-saudi": {
       "ci_width_points": null,
@@ -374,7 +374,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "canopylabs/orpheus-v1-english": {
       "ci_width_points": null,
@@ -391,18 +391,29 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "claude-haiku-4-5-20251001": {
-      "ci_width_points": null,
-      "clusters": {},
+      "ci_width_points": 25.0,
+      "clusters": {
+        "agentic": 1.0,
+        "classification": 1.0,
+        "code": 0.75,
+        "long_context": 0.5,
+        "reasoning": 0.667,
+        "safety": 1.0,
+        "sql": 1.0,
+        "structured_extraction": 1.0,
+        "summary": 1.0,
+        "tool_call": 1.0
+      },
       "econ": {
-        "cpat_usd": 0.000177,
+        "cpat_usd": 0.000169,
         "n_successes": 23,
         "price_in": 0.2,
         "price_note": "estimated",
         "price_out": 0.6,
-        "ttat_s": 1.93
+        "ttat_s": 1.86
       },
       "history": [
         88.5,
@@ -424,29 +435,24 @@
         84.6,
         88.5,
         92.3,
+        88.5,
         88.5
       ],
       "model_id": "claude-haiku-4-5-20251001",
-      "n": 0,
+      "n": 26,
       "quality": {
-        "ci_high": null,
-        "ci_low": null,
-        "n": 0,
-        "value": null
+        "ci_high": 0.959968281788505,
+        "ci_low": 0.7102370691310166,
+        "n": 26,
+        "value": 0.8846153846153846
       },
-      "score": null,
+      "score": 88.5,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "claude-sonnet-5": {
-      "ci_width_points": 44.9,
-      "clusters": {
-        "code": 0.25,
-        "long_context": 1.0,
-        "reasoning": 0.333,
-        "sql": 1.0,
-        "structured_extraction": 1.0
-      },
+      "ci_width_points": null,
+      "clusters": {},
       "econ": {
         "cpat_usd": 0.004966,
         "n_successes": 9,
@@ -478,16 +484,16 @@
         64.3
       ],
       "model_id": "claude-sonnet-5",
-      "n": 14,
+      "n": 0,
       "quality": {
-        "ci_high": 0.8365550926279728,
-        "ci_low": 0.3876400468214041,
-        "n": 14,
-        "value": 0.6428571428571429
+        "ci_high": null,
+        "ci_low": null,
+        "n": 0,
+        "value": null
       },
-      "score": 64.3,
+      "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "cohere/command-a-plus": {
       "ci_width_points": null,
@@ -504,7 +510,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "cohere/north-mini-code:free": {
       "ci_width_points": null,
@@ -521,7 +527,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "ci_width_points": null,
@@ -538,7 +544,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "dots-studio/dots-3-note-preview:free": {
       "ci_width_points": null,
@@ -565,7 +571,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "elorian/glimpse": {
       "ci_width_points": null,
@@ -582,7 +588,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "fireworks/ember-1": {
       "ci_width_points": null,
@@ -599,7 +605,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-argon": {
       "ci_width_points": null,
@@ -616,7 +622,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-argon:batch": {
       "ci_width_points": null,
@@ -633,7 +639,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-carbon": {
       "ci_width_points": null,
@@ -650,7 +656,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-carbon:batch": {
       "ci_width_points": null,
@@ -667,7 +673,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-hydrogen": {
       "ci_width_points": null,
@@ -684,7 +690,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-hydrogen:batch": {
       "ci_width_points": null,
@@ -701,7 +707,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-neon": {
       "ci_width_points": null,
@@ -718,7 +724,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-4-neon:batch": {
       "ci_width_points": null,
@@ -735,7 +741,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-nano-banana-2.1": {
       "ci_width_points": null,
@@ -752,7 +758,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-nano-banana-3": {
       "ci_width_points": null,
@@ -769,7 +775,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-omni-1.1-flash": {
       "ci_width_points": null,
@@ -786,7 +792,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemini-omni-1.2-flash": {
       "ci_width_points": null,
@@ -803,7 +809,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemma-4-26b-a4b-it:free": {
       "ci_width_points": null,
@@ -820,7 +826,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "google/gemma-4-31b-it:free": {
       "ci_width_points": null,
@@ -837,18 +843,29 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "gpt-5.4-mini": {
-      "ci_width_points": null,
-      "clusters": {},
+      "ci_width_points": 29.4,
+      "clusters": {
+        "agentic": 1.0,
+        "classification": 1.0,
+        "code": 0.25,
+        "long_context": 0.5,
+        "reasoning": 1.0,
+        "safety": 0.667,
+        "sql": 1.0,
+        "structured_extraction": 1.0,
+        "summary": 1.0,
+        "tool_call": 1.0
+      },
       "econ": {
-        "cpat_usd": 0.000131,
-        "n_successes": 22,
+        "cpat_usd": 0.000137,
+        "n_successes": 21,
         "price_in": 0.2,
         "price_note": "estimated",
         "price_out": 0.6,
-        "ttat_s": 1.68
+        "ttat_s": 1.15
       },
       "history": [
         88.5,
@@ -870,34 +887,24 @@
         92.3,
         92.3,
         92.3,
-        84.6
+        84.6,
+        80.8
       ],
       "model_id": "gpt-5.4-mini",
-      "n": 0,
+      "n": 26,
       "quality": {
-        "ci_high": null,
-        "ci_low": null,
-        "n": 0,
-        "value": null
+        "ci_high": 0.9149306422821174,
+        "ci_low": 0.6212336384535001,
+        "n": 26,
+        "value": 0.8076923076923077
       },
-      "score": null,
+      "score": 80.8,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "gpt-5.4-nano": {
-      "ci_width_points": 25.0,
-      "clusters": {
-        "agentic": 1.0,
-        "classification": 1.0,
-        "code": 1.0,
-        "long_context": 0.5,
-        "reasoning": 0.667,
-        "safety": 0.667,
-        "sql": 1.0,
-        "structured_extraction": 1.0,
-        "summary": 1.0,
-        "tool_call": 1.0
-      },
+      "ci_width_points": null,
+      "clusters": {},
       "econ": {
         "cpat_usd": 7.3e-05,
         "n_successes": 23,
@@ -923,16 +930,16 @@
         88.5
       ],
       "model_id": "gpt-5.4-nano",
-      "n": 26,
+      "n": 0,
       "quality": {
-        "ci_high": 0.959968281788505,
-        "ci_low": 0.7102370691310166,
-        "n": 26,
-        "value": 0.8846153846153846
+        "ci_high": null,
+        "ci_low": null,
+        "n": 0,
+        "value": null
       },
-      "score": 88.5,
+      "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "groq/compound": {
       "ci_width_points": 16.1,
@@ -1081,7 +1088,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inclusionai/ling-3.0-flash-sante:free": {
       "ci_width_points": null,
@@ -1116,7 +1123,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inclusionai/ling-3.0-flash-vl:free": {
       "ci_width_points": null,
@@ -1147,7 +1154,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inclusionai/ling-3.0-tiny": {
       "ci_width_points": null,
@@ -1164,7 +1171,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inclusionai/ling-3.1-flash": {
       "ci_width_points": null,
@@ -1200,7 +1207,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inclusionai/ling-3.2-flash:free": {
       "ci_width_points": null,
@@ -1232,7 +1239,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inclusionai/lingsante-3.1-air-vl": {
       "ci_width_points": null,
@@ -1249,7 +1256,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inference-net/schematron-v2-small": {
       "ci_width_points": null,
@@ -1276,7 +1283,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "inference-net/schematron-v2-turbo": {
       "ci_width_points": null,
@@ -1305,7 +1312,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "liquid/lfm-2.5-2.6b:free": {
       "ci_width_points": null,
@@ -1331,7 +1338,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "liquid/lfm-2.5-24b-a2b": {
       "ci_width_points": null,
@@ -1348,7 +1355,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "liquid/lfm-3-1.7b": {
       "ci_width_points": null,
@@ -1365,7 +1372,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "liquid/lfm-3-1.7b:free": {
       "ci_width_points": null,
@@ -1396,7 +1403,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "meta/muse-ember": {
       "ci_width_points": null,
@@ -1413,35 +1420,47 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "meta/muse-ember-1.1:free": {
-      "ci_width_points": null,
-      "clusters": {},
+      "ci_width_points": 34.4,
+      "clusters": {
+        "agentic": 0.0,
+        "classification": 1.0,
+        "code": 0.0,
+        "long_context": 0.5,
+        "reasoning": 0.333,
+        "safety": 1.0,
+        "sql": 0.333,
+        "structured_extraction": 0.333,
+        "summary": 0.0,
+        "tool_call": 0.0
+      },
       "econ": {
-        "cpat_usd": 0.000411,
-        "n_successes": 8,
+        "cpat_usd": 0.000535,
+        "n_successes": 9,
         "price_in": 0.2,
         "price_note": "estimated",
         "price_out": 0.6,
-        "ttat_s": 3.33
+        "ttat_s": 4.11
       },
       "history": [
         38.5,
         30.8,
-        30.8
+        30.8,
+        34.6
       ],
       "model_id": "meta/muse-ember-1.1:free",
-      "n": 0,
+      "n": 26,
       "quality": {
-        "ci_high": null,
-        "ci_low": null,
-        "n": 0,
-        "value": null
+        "ci_high": 0.5377977099036699,
+        "ci_low": 0.19412014972852126,
+        "n": 26,
+        "value": 0.34615384615384615
       },
-      "score": null,
+      "score": 34.6,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "meta/muse-spark-open": {
       "ci_width_points": null,
@@ -1458,7 +1477,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "meta/muse-wonder": {
       "ci_width_points": null,
@@ -1475,7 +1494,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "minimax/minimax-m2.7:free": {
       "ci_width_points": null,
@@ -1501,7 +1520,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "minimax/minimax-m3.1-flash": {
       "ci_width_points": null,
@@ -1518,7 +1537,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "minimax/minimax-m3.1-flash:free": {
       "ci_width_points": null,
@@ -1551,7 +1570,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "minimax/minimax-m3:free": {
       "ci_width_points": null,
@@ -1577,7 +1596,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "minimax/minimax-m4": {
       "ci_width_points": null,
@@ -1594,7 +1613,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "mistralai/mistral-large-4-0": {
       "ci_width_points": null,
@@ -1611,7 +1630,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "mistralai/pixtral-large-2502": {
       "ci_width_points": null,
@@ -1628,7 +1647,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "moondream/moondream3-preview": {
       "ci_width_points": null,
@@ -1645,7 +1664,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "moondream/moondream3.1-9b-a2b": {
       "ci_width_points": null,
@@ -1662,7 +1681,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "moonshotai/kimi-k3.1-pro": {
       "ci_width_points": null,
@@ -1679,7 +1698,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nex-agi/nex-n2.5-mini:free": {
       "ci_width_points": null,
@@ -1707,7 +1726,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nex-agi/nex-n2.5-pro:free": {
       "ci_width_points": null,
@@ -1733,7 +1752,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nex-agi/nex-n2.6": {
       "ci_width_points": null,
@@ -1750,7 +1769,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
       "ci_width_points": null,
@@ -1767,7 +1786,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nvidia/nemotron-3-super-120b-a12b:free": {
       "ci_width_points": null,
@@ -1784,7 +1803,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nvidia/nemotron-3-ultra-550b-a55b:free": {
       "ci_width_points": null,
@@ -1801,7 +1820,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nvidia/nemotron-3.5-content-safety:free": {
       "ci_width_points": null,
@@ -1818,7 +1837,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nvidia/nemotron-3.5-lightning:free": {
       "ci_width_points": null,
@@ -1835,7 +1854,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nvidia/nemotron-3.5-super-vl": {
       "ci_width_points": null,
@@ -1852,7 +1871,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "nvidia/nemotron-3.5-super-vl:free": {
       "ci_width_points": null,
@@ -1878,7 +1897,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6-luna": {
       "ci_width_points": null,
@@ -1895,7 +1914,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6-luna-pro": {
       "ci_width_points": null,
@@ -1912,7 +1931,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6-luna-pro:batch": {
       "ci_width_points": null,
@@ -1929,7 +1948,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6-luna:batch": {
       "ci_width_points": null,
@@ -1946,7 +1965,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-sol": {
       "ci_width_points": null,
@@ -1963,7 +1982,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-sol-pro": {
       "ci_width_points": null,
@@ -1980,7 +1999,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-sol-pro:batch": {
       "ci_width_points": null,
@@ -1997,7 +2016,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-sol:batch": {
       "ci_width_points": null,
@@ -2014,7 +2033,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-terra": {
       "ci_width_points": null,
@@ -2031,7 +2050,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-terra-pro": {
       "ci_width_points": null,
@@ -2048,7 +2067,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-terra-pro:batch": {
       "ci_width_points": null,
@@ -2065,7 +2084,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.1-terra:batch": {
       "ci_width_points": null,
@@ -2082,7 +2101,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.2-astra": {
       "ci_width_points": null,
@@ -2099,7 +2118,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.2-astra-pro": {
       "ci_width_points": null,
@@ -2116,7 +2135,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.2-astra-pro:batch": {
       "ci_width_points": null,
@@ -2133,7 +2152,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.2-astra:batch": {
       "ci_width_points": null,
@@ -2150,7 +2169,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.2-sol": {
       "ci_width_points": null,
@@ -2167,7 +2186,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.2-sol-pro": {
       "ci_width_points": null,
@@ -2184,7 +2203,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.3-astra": {
       "ci_width_points": null,
@@ -2201,7 +2220,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-6.3-astra:batch": {
       "ci_width_points": null,
@@ -2218,32 +2237,31 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-oss-120b": {
-      "ci_width_points": 20.2,
+      "ci_width_points": 20.0,
       "clusters": {
-        "agentic": 1.0,
+        "agentic": 0.833,
         "classification": 1.0,
-        "code": 0.25,
+        "code": 0.333,
         "long_context": 1.0,
         "reasoning": 0.333,
         "safety": 0.667,
-        "sql": 1.0,
+        "sql": 0.889,
         "structured_extraction": 1.0,
-        "summary": 0.167,
+        "summary": 0.5,
         "tool_call": 1.0
       },
       "econ": {
-        "cpat_usd": 0.000173,
-        "n_successes": 53,
+        "cpat_usd": 0.00017,
+        "n_successes": 54,
         "price_in": 0.09,
         "price_note": "list",
         "price_out": 0.36,
-        "ttat_s": 1.19
+        "ttat_s": 1.11
       },
       "history": [
-        69.7,
         67.1,
         61.8,
         68.4,
@@ -2272,44 +2290,44 @@
         67.1,
         65.8,
         68.8,
-        69.7
+        69.7,
+        71.1
       ],
       "model_id": "openai/gpt-oss-120b",
       "n": 76,
       "quality": {
-        "ci_high": 0.7890881069868022,
-        "ci_low": 0.5866558660798696,
+        "ci_high": 0.8003912443566861,
+        "ci_low": 0.6004023269144307,
         "n": 76,
-        "value": 0.6973684210526315
+        "value": 0.7105263157894737
       },
-      "score": 69.7,
+      "score": 71.1,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "openai/gpt-oss-20b": {
-      "ci_width_points": 22.0,
+      "ci_width_points": 22.5,
       "clusters": {
         "agentic": 0.333,
         "classification": 1.0,
-        "code": 0.167,
-        "long_context": 1.0,
+        "code": 0.083,
+        "long_context": 0.667,
         "reasoning": 0.333,
         "safety": 0.667,
         "sql": 0.889,
-        "structured_extraction": 1.0,
-        "summary": 0.5,
-        "tool_call": 1.0
+        "structured_extraction": 0.778,
+        "summary": 0.167,
+        "tool_call": 0.667
       },
       "econ": {
-        "cpat_usd": 7.7e-05,
-        "n_successes": 44,
+        "cpat_usd": 8.5e-05,
+        "n_successes": 38,
         "price_in": 0.03,
         "price_note": "list",
         "price_out": 0.13,
         "ttat_s": 0.94
       },
       "history": [
-        61.1,
         56.9,
         52.1,
         50.7,
@@ -2338,19 +2356,20 @@
         55.6,
         54.8,
         60.3,
-        62.0
+        62.0,
+        52.8
       ],
       "model_id": "openai/gpt-oss-20b",
-      "n": 71,
+      "n": 72,
       "quality": {
-        "ci_high": 0.7237299774741948,
-        "ci_low": 0.5034164223889828,
-        "n": 71,
-        "value": 0.6197183098591549
+        "ci_high": 0.6387368080092856,
+        "ci_low": 0.41400469533452566,
+        "n": 72,
+        "value": 0.5277777777777778
       },
-      "score": 62.0,
+      "score": 52.8,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "particle-ai/particle-1": {
       "ci_width_points": null,
@@ -2367,7 +2386,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "perceptron/perceptron-mk1.5": {
       "ci_width_points": null,
@@ -2384,7 +2403,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "poolside/laguna-s-2.1:free": {
       "ci_width_points": null,
@@ -2401,7 +2420,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "poolside/laguna-xs-2.1:free": {
       "ci_width_points": null,
@@ -2418,7 +2437,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "prism-ml/ternary-bonsai-2-27b": {
       "ci_width_points": null,
@@ -2435,7 +2454,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "qwen/qwen3.6-27b": {
       "ci_width_points": 28.9,
@@ -2582,7 +2601,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "qwen/qwen4-35b-a3b": {
       "ci_width_points": null,
@@ -2599,7 +2618,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "qwen/qwen4-35b-a3b:tee": {
       "ci_width_points": null,
@@ -2616,7 +2635,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "qwen/qwen4-max": {
       "ci_width_points": null,
@@ -2633,7 +2652,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "radixark/daisyrose-27b": {
       "ci_width_points": null,
@@ -2650,7 +2669,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "recursive/flint-v1.0:free": {
       "ci_width_points": null,
@@ -2684,7 +2703,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "recursive/flint-v1.1:free": {
       "ci_width_points": null,
@@ -2714,7 +2733,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "reflection/beam-1.0-501b-a23b": {
       "ci_width_points": null,
@@ -2731,7 +2750,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "ricursiveai/ripple-65b-preview": {
       "ci_width_points": null,
@@ -2748,7 +2767,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "scaledown/extract": {
       "ci_width_points": null,
@@ -2765,7 +2784,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "scaledown/summarize": {
       "ci_width_points": null,
@@ -2791,7 +2810,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "scaledown/toolcall:free": {
       "ci_width_points": null,
@@ -2808,7 +2827,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "stealth/crouton-alpha": {
       "ci_width_points": null,
@@ -2837,7 +2856,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "stealth/space-bunny-alpha": {
       "ci_width_points": null,
@@ -2868,7 +2887,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "stealth/tinsel-alpha": {
       "ci_width_points": null,
@@ -2898,7 +2917,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "stealth/union-alpha": {
       "ci_width_points": null,
@@ -2927,7 +2946,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "stepfun/step-5": {
       "ci_width_points": null,
@@ -2944,7 +2963,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "stepfun/step-5-preview": {
       "ci_width_points": null,
@@ -2961,7 +2980,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "tencent/hy4": {
       "ci_width_points": null,
@@ -2978,7 +2997,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "tencent/hy4-flash": {
       "ci_width_points": null,
@@ -2995,7 +3014,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "thinkingmachines/inkling-2-mini": {
       "ci_width_points": null,
@@ -3012,7 +3031,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "thinkingmachines/inkling-2-small:free": {
       "ci_width_points": null,
@@ -3029,7 +3048,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "thinkingmachines/inkling-small:free": {
       "ci_width_points": null,
@@ -3046,7 +3065,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "thinkingmachines/inkling:free": {
       "ci_width_points": null,
@@ -3063,7 +3082,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "typesafe/jev-router": {
       "ci_width_points": null,
@@ -3092,7 +3111,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "unbiased/pareto": {
       "ci_width_points": null,
@@ -3109,7 +3128,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "unbiased/pareto-26.10-preview": {
       "ci_width_points": null,
@@ -3126,7 +3145,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "unbiased/pareto-26.9": {
       "ci_width_points": null,
@@ -3143,7 +3162,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "upstage/solar-mini-4-5": {
       "ci_width_points": null,
@@ -3160,7 +3179,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "upstage/solar-mini4": {
       "ci_width_points": null,
@@ -3177,7 +3196,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "upstage/solar-pro-4-contributor": {
       "ci_width_points": null,
@@ -3194,7 +3213,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "x-ai/grok-4.7": {
       "ci_width_points": null,
@@ -3211,7 +3230,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "xiaomi/mimo-v2.6-flash": {
       "ci_width_points": null,
@@ -3228,7 +3247,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "xiaomi/mimo-v2.6-flash-mopd": {
       "ci_width_points": null,
@@ -3245,7 +3264,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "xiaomi/mimo-v2.6-pro": {
       "ci_width_points": null,
@@ -3262,7 +3281,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "xiaomi/mimo-v2.6-pro-ultraspeed": {
       "ci_width_points": null,
@@ -3279,7 +3298,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "xingchen-agi/xing4.0-29b-a4b:free": {
       "ci_width_points": null,
@@ -3323,7 +3342,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "z-ai/glm-5.3-flashx": {
       "ci_width_points": null,
@@ -3340,7 +3359,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "z-ai/glm-5.3-flashx-legal": {
       "ci_width_points": null,
@@ -3357,7 +3376,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "z-ai/glm-5.3-prime": {
       "ci_width_points": null,
@@ -3374,7 +3393,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "z-ai/glm-5.4": {
       "ci_width_points": null,
@@ -3391,7 +3410,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~deepseek/deepseek-flash-latest": {
       "ci_width_points": null,
@@ -3419,7 +3438,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~deepseek/deepseek-pro-latest": {
       "ci_width_points": null,
@@ -3446,7 +3465,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~google/gemini-carbon-latest": {
       "ci_width_points": null,
@@ -3463,7 +3482,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~google/gemini-hydrogen-latest": {
       "ci_width_points": null,
@@ -3480,7 +3499,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~google/gemini-neon-latest": {
       "ci_width_points": null,
@@ -3497,7 +3516,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~moonshotai/kimi-pro-latest": {
       "ci_width_points": null,
@@ -3514,7 +3533,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~openai/gpt-astra-latest": {
       "ci_width_points": null,
@@ -3540,7 +3559,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~openai/gpt-sol-latest": {
       "ci_width_points": null,
@@ -3566,7 +3585,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~openai/gpt-terra-latest": {
       "ci_width_points": null,
@@ -3592,7 +3611,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~recursive/flint-latest:free": {
       "ci_width_points": null,
@@ -3623,7 +3642,7 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     },
     "~unbiased/pareto-latest": {
       "ci_width_points": null,
@@ -3640,19 +3659,19 @@
       },
       "score": null,
       "status": "provisional",
-      "updated_at": "2026-12-11T20:29:10.482566Z"
+      "updated_at": "2026-12-12T10:49:47.985812Z"
     }
   },
   "known_versions": {
     "allam-2-7b": "1737672203",
-    "claude-sonnet-5": "list",
+    "claude-haiku-4-5-20251001": "list",
     "google/gemini-nano-banana-3": "1796749366",
-    "gpt-5.4-nano": "list",
+    "gpt-5.4-mini": "list",
+    "meta/muse-ember-1.1:free": "1796741635",
     "openai/gpt-6.3-astra": "1796996550",
     "openai/gpt-6.3-astra:batch": "1796996550",
     "openai/gpt-oss-120b": "1754408224",
     "openai/gpt-oss-20b": "1754407957",
-    "qwen/qwen3.8-27b": "1786984846",
-    "qwen/qwen4-35b-a3b": "1796350868"
+    "qwen/qwen3.8-27b": "1786984846"
   }
 }
