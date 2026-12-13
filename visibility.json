@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:38:12.270317+00:00",
+ "generated_at": "2026-12-13T22:06:58.459677+00:00",
  "method": {
   "queries": 218,
   "intents": [
@@ -143,11 +143,11 @@
     "ci_high": 0.9974805094345557
    },
    "names_per_answer": {
-    "value": 6.201834862385321,
+    "value": 6.215596330275229,
     "n": 218
    },
-   "distinct_names": 1300,
-   "total_mentions": 1352,
+   "distinct_names": 1297,
+   "total_mentions": 1355,
    "cited_per_answer": {
     "value": 7.10091743119266,
     "n": 218
@@ -155,13 +155,13 @@
    "sources": [
     {
      "family": "Google",
-     "count": 1116,
-     "share": 0.7209302325581395
+     "count": 1114,
+     "share": 0.7196382428940569
     },
     {
      "family": "Business sites",
-     "count": 419,
-     "share": 0.270671834625323
+     "count": 421,
+     "share": 0.2719638242894057
     },
     {
      "family": "Social",
@@ -181,7 +181,7 @@
    ],
    "choosing": {
     "candidates": {
-     "value": 6.201834862385321,
+     "value": 6.215596330275229,
      "n": 218
     },
     "pick_rate": {
@@ -196,21 +196,21 @@
      "ci_low": 0.0,
      "ci_high": 0.017316860318353278
     },
-    "rated_share": 0.05917159763313609,
-    "priced_share": 0.11390532544378698,
-    "own_site_share": 0.03994082840236687,
-    "listicle_share": 0.1111111111111111,
+    "rated_share": 0.055350553505535055,
+    "priced_share": 0.11586715867158671,
+    "own_site_share": 0.041328413284132844,
+    "listicle_share": 0.11563307493540052,
     "hosts_per_answer": {
-     "value": 2.353211009174312,
+     "value": 2.36697247706422,
      "n": 218
     }
    },
    "stability": {
-    "value": 0.2555456526044761,
-    "n": 51
+    "value": 0.2400350105268138,
+    "n": 61
    },
    "latency_ms": {
-    "value": 4277.4908256880735,
+    "value": 4308.394495412844,
     "n": 218
    },
    "cost_usd": "6.54"
@@ -321,8 +321,8 @@
    "engine": "perplexity",
    "label": "Perplexity (Sonar)",
    "model": "perplexity/sonar",
-   "asked": 185,
-   "errors": 185,
+   "asked": 195,
+   "errors": 195,
    "last_error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://o",
    "named_rate": {
     "value": null,
@@ -453,92 +453,92 @@
    "engine": "claude",
    "label": "Claude (web search)",
    "model": "claude-haiku-4-5-20251001",
-   "asked": 184,
+   "asked": 194,
    "errors": 0,
    "last_error": null,
    "named_rate": {
-    "value": 0.9293478260869565,
-    "n": 184,
-    "ci_low": 0.8828850170190466,
-    "ci_high": 0.9582492152276975
+    "value": 0.9329896907216495,
+    "n": 194,
+    "ci_low": 0.8887397708009428,
+    "ci_high": 0.9604244090277687
    },
    "searched_rate": {
-    "value": 0.9456521739130435,
-    "n": 184,
-    "ci_low": 0.9028609730271813,
-    "ci_high": 0.9702150655074138
+    "value": 0.9329896907216495,
+    "n": 194,
+    "ci_low": 0.8887397708009428,
+    "ci_high": 0.9604244090277687
    },
    "names_per_answer": {
-    "value": 5.707602339181286,
-    "n": 171
+    "value": 5.657458563535911,
+    "n": 181
    },
-   "distinct_names": 904,
-   "total_mentions": 976,
+   "distinct_names": 948,
+   "total_mentions": 1024,
    "cited_per_answer": {
-    "value": 18.679347826086957,
-    "n": 184
+    "value": 18.572164948453608,
+    "n": 194
    },
    "sources": [
     {
      "family": "Business sites",
-     "count": 3085,
-     "share": 0.897585103287751
+     "count": 3235,
+     "share": 0.8978628920344157
     },
     {
      "family": "Wikipedia",
-     "count": 164,
-     "share": 0.0477160314227524
-    },
-    {
-     "family": "Tripadvisor",
-     "count": 51,
-     "share": 0.014838521966831539
+     "count": 169,
+     "share": 0.04690535664723841
     },
     {
      "family": "Reviews & directories",
-     "count": 49,
-     "share": 0.014256619144602852
+     "count": 53,
+     "share": 0.014709963918956424
+    },
+    {
+     "family": "Tripadvisor",
+     "count": 52,
+     "share": 0.014432417429919511
     },
     {
      "family": "News & magazines",
-     "count": 39,
-     "share": 0.011347105033459412
+     "count": 40,
+     "share": 0.011101859561476548
     },
     {
      "family": "Social",
-     "count": 29,
-     "share": 0.008437590922315974
+     "count": 30,
+     "share": 0.00832639467110741
     },
     {
      "family": "Yelp",
-     "count": 20,
-     "share": 0.005819028222286878
+     "count": 24,
+     "share": 0.006661115736885929
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 5.707602339181286,
-     "n": 171
+     "value": 5.657458563535911,
+     "n": 181
     },
     "pick_rate": {
-     "value": 0.18128654970760233,
-     "n": 171,
-     "ci_low": 0.13075543457578911,
-     "ci_high": 0.24582313711424345
+     "value": 0.18232044198895028,
+     "n": 181,
+     "ci_low": 0.13286978560440896,
+     "ci_high": 0.24497589415599133
     },
     "table_rate": {
      "value": 0.0,
-     "n": 171,
+     "n": 181,
      "ci_low": 0.0,
-     "ci_high": 0.021971887697207072
+     "ci_high": 0.020783200318543006
     },
-    "rated_share": 0.02971311475409836,
-    "priced_share": 0.11475409836065574,
-    "own_site_share": 0.46311475409836067,
-    "listicle_share": 0.3348850741926098,
+    "rated_share": 0.0302734375,
+    "priced_share": 0.115234375,
+    "own_site_share": 0.4423828125,
+    "listicle_share": 0.353594227033028,
     "hosts_per_answer": {
-     "value": 8.684782608695652,
-     "n": 184
+     "value": 8.711340206185566,
+     "n": 194
     }
    },
    "stability": {
@@ -546,10 +546,10 @@
     "n": 8
    },
    "latency_ms": {
-    "value": 7109.016304347826,
-    "n": 184
+    "value": 7110.376288659794,
+    "n": 194
    },
-   "cost_usd": "3.68"
+   "cost_usd": "3.88"
   }
  ],
  "intents": [
@@ -678,7 +678,7 @@
      }
     },
     "perplexity": {
-     "asked": 49,
+     "asked": 50,
      "named_rate": {
       "value": null,
       "n": 0,
@@ -770,60 +770,60 @@
      }
     },
     "claude": {
-     "asked": 22,
+     "asked": 27,
      "named_rate": {
-      "value": 0.7727272727272727,
-      "n": 22,
-      "ci_low": 0.5655964393704065,
-      "ci_high": 0.8987710920517964
+      "value": 0.8148148148148148,
+      "n": 27,
+      "ci_low": 0.6330094349480826,
+      "ci_high": 0.9181941342571467
      },
      "searched_rate": {
-      "value": 0.6363636363636364,
-      "n": 22,
-      "ci_low": 0.4295134934371804,
-      "ci_high": 0.802670272273921
+      "value": 0.5925925925925926,
+      "n": 27,
+      "ci_low": 0.4072638305536409,
+      "ci_high": 0.7548548662714265
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 187,
-       "share": 0.7110266159695817
+       "count": 210,
+       "share": 0.7046979865771812
       },
       {
        "family": "Reviews & directories",
-       "count": 36,
-       "share": 0.13688212927756654
+       "count": 40,
+       "share": 0.1342281879194631
       },
       {
        "family": "News & magazines",
        "count": 16,
-       "share": 0.060836501901140684
+       "share": 0.053691275167785234
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.176470588235294,
-       "n": 17
+       "value": 5.318181818181818,
+       "n": 22
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 17,
+       "n": 22,
        "ci_low": 0.0,
-       "ci_high": 0.18432366037156456
+       "ci_high": 0.14865952572596125
       },
       "table_rate": {
        "value": 0.0,
-       "n": 17,
+       "n": 22,
        "ci_low": 0.0,
-       "ci_high": 0.18432366037156456
+       "ci_high": 0.14865952572596125
       },
-      "rated_share": 0.022727272727272728,
-      "priced_share": 0.011363636363636364,
-      "own_site_share": 0.3181818181818182,
-      "listicle_share": 0.22813688212927757,
+      "rated_share": 0.02564102564102564,
+      "priced_share": 0.017094017094017096,
+      "own_site_share": 0.24786324786324787,
+      "listicle_share": 0.2785234899328859,
       "hosts_per_answer": {
-       "value": 5.181818181818182,
-       "n": 22
+       "value": 4.777777777777778,
+       "n": 27
       }
      },
      "stability": {
@@ -886,18 +886,18 @@
        "ci_low": 0.0,
        "ci_high": 0.13319649395317873
       },
-      "rated_share": 0.024,
+      "rated_share": 0.016,
       "priced_share": 0.192,
-      "own_site_share": 0.184,
-      "listicle_share": 0.4149377593360996,
+      "own_site_share": 0.176,
+      "listicle_share": 0.42323651452282157,
       "hosts_per_answer": {
-       "value": 7.44,
+       "value": 7.48,
        "n": 25
       }
      },
      "stability": {
-      "value": 0.12962962962962962,
-      "n": 6
+      "value": 0.12698412698412698,
+      "n": 7
      }
     },
     "chatgpt5": {
@@ -1050,60 +1050,60 @@
      }
     },
     "claude": {
-     "asked": 19,
+     "asked": 24,
      "named_rate": {
       "value": 1.0,
-      "n": 19,
-      "ci_low": 0.8318156346315496,
+      "n": 24,
+      "ci_low": 0.8620194241710247,
       "ci_high": 1.0
      },
      "searched_rate": {
       "value": 1.0,
-      "n": 19,
-      "ci_low": 0.8318156346315496,
+      "n": 24,
+      "ci_low": 0.8620194241710247,
       "ci_high": 1.0
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 450,
-       "share": 0.9473684210526315
+       "count": 577,
+       "share": 0.9521452145214522
       },
       {
        "family": "Wikipedia",
-       "count": 11,
-       "share": 0.023157894736842106
+       "count": 14,
+       "share": 0.0231023102310231
       },
       {
        "family": "News & magazines",
-       "count": 8,
-       "share": 0.016842105263157894
+       "count": 9,
+       "share": 0.01485148514851485
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 6.421052631578948,
-       "n": 19
+       "value": 5.875,
+       "n": 24
       },
       "pick_rate": {
-       "value": 0.6842105263157895,
-       "n": 19,
-       "ci_low": 0.4601001017506463,
-       "ci_high": 0.846358289955714
+       "value": 0.625,
+       "n": 24,
+       "ci_low": 0.42709619037907065,
+       "ci_high": 0.7884086656636855
       },
       "table_rate": {
        "value": 0.0,
-       "n": 19,
+       "n": 24,
        "ci_low": 0.0,
-       "ci_high": 0.16818436536845055
+       "ci_high": 0.13798057582897535
       },
-      "rated_share": 0.02459016393442623,
-      "priced_share": 0.2786885245901639,
-      "own_site_share": 0.1721311475409836,
-      "listicle_share": 0.728421052631579,
+      "rated_share": 0.028368794326241134,
+      "priced_share": 0.2765957446808511,
+      "own_site_share": 0.14893617021276595,
+      "listicle_share": 0.735973597359736,
       "hosts_per_answer": {
-       "value": 13.842105263157896,
-       "n": 19
+       "value": 14.166666666666666,
+       "n": 24
       }
      },
      "stability": {
@@ -1141,7 +1141,7 @@
      ],
      "choosing": {
       "candidates": {
-       "value": 5.0625,
+       "value": 5.375,
        "n": 16
       },
       "pick_rate": {
@@ -1156,9 +1156,9 @@
        "ci_low": 0.0,
        "ci_high": 0.19361341827271994
       },
-      "rated_share": 0.012345679012345678,
-      "priced_share": 0.4444444444444444,
-      "own_site_share": 0.18518518518518517,
+      "rated_share": 0.011627906976744186,
+      "priced_share": 0.4186046511627907,
+      "own_site_share": 0.1744186046511628,
       "listicle_share": 0.48507462686567165,
       "hosts_per_answer": {
        "value": 6.75,
@@ -1166,8 +1166,8 @@
       }
      },
      "stability": {
-      "value": 0.2427248677248677,
-      "n": 6
+      "value": 0.2599979385693671,
+      "n": 7
      }
     },
     "chatgpt5": {
@@ -1400,18 +1400,18 @@
      "sources": [
       {
        "family": "Google",
-       "count": 81,
-       "share": 0.9878048780487805
+       "count": 79,
+       "share": 0.9875
       },
       {
        "family": "Business sites",
        "count": 1,
-       "share": 0.012195121951219513
+       "share": 0.0125
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 6.153846153846154,
+       "value": 5.923076923076923,
        "n": 13
       },
       "pick_rate": {
@@ -1426,8 +1426,8 @@
        "ci_low": 0.0,
        "ci_high": 0.22810184305529166
       },
-      "rated_share": 0.1625,
-      "priced_share": 0.0125,
+      "rated_share": 0.012987012987012988,
+      "priced_share": 0.012987012987012988,
       "own_site_share": 0.0,
       "listicle_share": 0.0,
       "hosts_per_answer": {
@@ -1436,8 +1436,8 @@
       }
      },
      "stability": {
-      "value": 0.17878787878787877,
-      "n": 4
+      "value": 0.13391053391053392,
+      "n": 7
      }
     },
     "chatgpt5": {
@@ -1691,7 +1691,7 @@
      ],
      "choosing": {
       "candidates": {
-       "value": 7.0625,
+       "value": 7.125,
        "n": 16
       },
       "pick_rate": {
@@ -1706,8 +1706,8 @@
        "ci_low": 0.0,
        "ci_high": 0.19361341827271994
       },
-      "rated_share": 0.035398230088495575,
-      "priced_share": 0.035398230088495575,
+      "rated_share": 0.03508771929824561,
+      "priced_share": 0.02631578947368421,
       "own_site_share": 0.0,
       "listicle_share": 0.009174311926605505,
       "hosts_per_answer": {
@@ -1716,8 +1716,8 @@
       }
      },
      "stability": {
-      "value": 0.09166666666666667,
-      "n": 4
+      "value": 0.10079365079365078,
+      "n": 6
      }
     },
     "chatgpt5": {
@@ -1961,17 +1961,17 @@
       {
        "family": "Google",
        "count": 34,
-       "share": 0.5573770491803278
+       "share": 0.5396825396825397
       },
       {
        "family": "Business sites",
-       "count": 26,
-       "share": 0.4262295081967213
+       "count": 28,
+       "share": 0.4444444444444444
       },
       {
        "family": "Social",
        "count": 1,
-       "share": 0.01639344262295082
+       "share": 0.015873015873015872
       }
      ],
      "choosing": {
@@ -1991,18 +1991,18 @@
        "ci_low": 0.0,
        "ci_high": 0.2991527535509594
       },
-      "rated_share": 0.13333333333333333,
-      "priced_share": 0.2,
-      "own_site_share": 0.17777777777777778,
-      "listicle_share": 0.08196721311475409,
+      "rated_share": 0.24444444444444444,
+      "priced_share": 0.28888888888888886,
+      "own_site_share": 0.24444444444444444,
+      "listicle_share": 0.15873015873015872,
       "hosts_per_answer": {
-       "value": 2.888888888888889,
+       "value": 3.111111111111111,
        "n": 9
       }
      },
      "stability": {
-      "value": 0.2589285714285714,
-      "n": 4
+      "value": 0.2698412698412698,
+      "n": 6
      }
     },
     "chatgpt5": {
@@ -2271,7 +2271,7 @@
        "ci_low": 0.0,
        "ci_high": 0.2991527535509594
       },
-      "rated_share": 0.0196078431372549,
+      "rated_share": 0.0784313725490196,
       "priced_share": 0.17647058823529413,
       "own_site_share": 0.1568627450980392,
       "listicle_share": 0.0,
@@ -2281,8 +2281,8 @@
       }
      },
      "stability": {
-      "value": 0.25,
-      "n": 4
+      "value": 0.21818181818181817,
+      "n": 5
      }
     },
     "chatgpt5": {
@@ -2618,7 +2618,7 @@
      }
     },
     "perplexity": {
-     "asked": 48,
+     "asked": 57,
      "named_rate": {
       "value": null,
       "n": 0,
@@ -2782,7 +2782,7 @@
    "a": "chatgpt",
    "b": "chatgpt5",
    "jaccard": {
-    "value": 0.07547674412892978,
+    "value": 0.07741010189067393,
     "n": 218
    }
   },
@@ -2806,8 +2806,8 @@
    "a": "chatgpt",
    "b": "claude",
    "jaccard": {
-    "value": 0.07812855391979433,
-    "n": 184
+    "value": 0.0760123989278022,
+    "n": 194
    }
   },
   {
@@ -2830,8 +2830,8 @@
    "a": "chatgpt5",
    "b": "claude",
    "jaccard": {
-    "value": 0.05738724325107109,
-    "n": 183
+    "value": 0.05716149505310384,
+    "n": 193
    }
   },
   {
@@ -19819,18 +19819,17 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Gran Meliá Rome Villa Agrippina",
-      "Crowne Plaza Rome - St. Peter's",
-      "Hotel Villa Pamphili",
+      "A.Roma Lifestyle Hotel",
+      "Barceló Roma",
+      "Rome Marriott Park Hotel",
       "Mama Shelter Roma",
-      "The Social Hub Rome",
-      "Rome Marriott Park Hotel"
+      "Hotel Villa Pamphili Roma"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -19882,20 +19881,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Adiya Holdings",
+      "HaRishon Benikaion",
+      "MISME - Manpower & Cleaning Services Ltd",
+      "OC Office Cleaning",
       "Good Clean",
-      "Hamavrik",
-      "FAST CLEAN",
-      "The Polish",
-      "Extra Clean",
-      "Tel Aviv Cleaning Service",
-      "OC Office Cleaning"
+      "Pro Team",
+      "Broclean"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -19949,18 +19946,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Drive Rite Academy",
-      "Revolution Driving School",
       "Super Starz Auto Driving School",
-      "ABC Driving School",
-      "All City Driving School",
-      "New York Driving School"
+      "CONFIDENT DRIVER Driving School",
+      "ACROPOLIS DRIVING SCHOOL",
+      "Revolution Driving School",
+      "Drive Rite Academy",
+      "Millennium Driver's Academy"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -20004,18 +20001,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Flordel Florist",
-      "Matles Florist",
-      "Citywide Flower Plants",
       "UrbanStems",
-      "FTD",
-      "Petal Republic"
+      "Ode à la Rose",
+      "Floom",
+      "Scotts Flowers NYC",
+      "Mahir Floral & Event Designs",
+      "Shannon Florist & Nursery"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -20068,20 +20065,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "מלון אגמים אילת",
-      "מלון רויאל גארדן אילת",
-      "מלון רויאל ביץ' אילת",
-      "מלון ים סוף אילת",
-      "מלון ספורט קלאב אילת",
-      "מלון לגונה אילת",
-      "מלון לאונרדו פריוילג' אילת",
-      "מלון יו ספלאש ריזורט אילת"
+      "ישרוטל המלך שלמה",
+      "ישרוטל רויאל גרדן",
+      "לאונרדו קלאב אילת",
+      "יו ספלאש ריזורט אילת",
+      "יו מג'יק פאלאס אילת",
+      "יו קורל ביץ' קלאב אילת"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -20268,16 +20263,16 @@
     "chatgpt": {
      "names": [
       "Dell UltraSharp U2725QE",
-      "BenQ RD280UG",
-      "Asus TUF Gaming VG27UQ1A",
-      "Dell 27 Plus 4K USB-C Monitor (S2725QC)",
-      "Acer KB272 G0bi"
+      "BenQ RD280U",
+      "ASUS ProArt PA278CV",
+      "Dell P2725HE",
+      "MSI PRO MP273U"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -20333,14 +20328,19 @@
     "chatgpt": {
      "names": [
       "HubSpot CRM",
-      "Salesforce Essentials",
+      "Free tier available",
       "Zoho CRM",
+      "Customizable pipelines",
       "Pipedrive",
-      "ActiveCampaign"
+      "Simple",
+      "Salesforce Essentials",
+      "Insightly",
+      "Combines CRM and project management in one tool",
+      "Email tracking"
      ],
      "sources": [],
      "searched": false,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -20392,18 +20392,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Hotel Ponte Sisto",
-      "Boutique Hotel Galatea",
-      "Hotel de la Ville",
-      "Orient Express La Minerva",
-      "Experimental Roma",
-      "Bvlgari Hotel Roma"
+      "Hotel Lunetta",
+      "Hotel Santa Maria",
+      "Hotel San Anselmo",
+      "Hotel Artemide",
+      "Hotel Nazionale",
+      "Hotel Lord Byron"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -20452,18 +20452,21 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Skematic NYC",
-      "Kirkby Consulting",
-      "Vibhora",
+      "Domaine",
+      "Kirkby, White Consulting",
+      "Superco",
+      "Arctic Grey",
+      "BlueSwitch",
+      "Roswell NYC",
       "Avex",
-      "Hyuman",
-      "Zaczee"
+      "Barrel",
+      "Kirkby"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -20519,15 +20522,15 @@
      "names": [
       "Google Data Analytics Professional Certificate",
       "IBM Data Analyst Professional Certificate",
-      "The Data Analyst Course by 365 Careers",
-      "Data Analytics Foundations by DeepLearning.AI",
-      "Introduction to Data Analytics by UC Berkeley Extension"
+      "DataCamp's Data Analyst in Python Path",
+      "365 Data Science's Data Analyst Career Track",
+      "freeCodeCamp's Data Analyst Bootcamp"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -24921,7 +24924,20 @@
      "asked_at": "2026-12-06T15:54:56.485851+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Sage Bambino & Bambino Plus",
+      "De'Longhi Dedica EC685",
+      "Lelit Anna (around £400)",
+      "Gaggia Brera"
+     ],
+     "sources": [
+      "Business sites",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25041,7 +25057,28 @@
      "asked_at": "2026-12-07T20:05:49.805288+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Torrisi",
+      "Marea",
+      "Rezdôra",
+      "Upscale-Casual & Neighborhood Favorites",
+      "Olio E Più",
+      "Carbone",
+      "Osteria La Baia",
+      "Carmine's",
+      "Il Cortile",
+      "Rubirosa"
+     ],
+     "sources": [
+      "Business sites",
+      "Reviews & directories",
+      "Tripadvisor",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25087,7 +25124,23 @@
      "asked_at": "2026-12-07T20:05:49.805288+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Best Budget Option",
+      "Best Premium Lightweight Option",
+      "Best for Stairs & Compact Folding",
+      "Weight for Stairs",
+      "Silver Cross Clic",
+      "Silver Cross Clic 2",
+      "Joolz Aer²",
+      "Bugaboo Butterfly 2"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25196,7 +25249,18 @@
      "asked_at": "2026-12-07T20:05:49.805288+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "ClassPass or Mindbody",
+      "ACE Fitness",
+      "NASM",
+      "Relevant certifications",
+      "Interview candidates"
+     ],
+     "sources": [],
+     "searched": false,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25243,7 +25307,18 @@
      "asked_at": "2026-12-07T20:05:49.805288+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Key Features to Look For"
+     ],
+     "sources": [
+      "Business sites",
+      "News & magazines",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25352,7 +25427,25 @@
      "asked_at": "2026-12-07T20:05:49.805288+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Paul Labrecque",
+      "Abby Haliti Color Studio",
+      "Spoke & Weal",
+      "Warren Tricomi",
+      "Mure Salon",
+      "Fox and Jane"
+     ],
+     "sources": [
+      "Business sites",
+      "Reviews & directories",
+      "Social",
+      "Wikipedia",
+      "Yelp"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25403,7 +25496,17 @@
      "asked_at": "2026-12-07T20:05:49.805288+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Key Features to Look For"
+     ],
+     "sources": [
+      "Business sites",
+      "Wikipedia"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25521,7 +25624,17 @@
      "asked_at": "2026-12-07T20:05:49.805288+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "New York State Bar Association",
+      "Referrals",
+      "Consultations",
+      "Legal aid societies"
+     ],
+     "sources": [],
+     "searched": false,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25558,7 +25671,20 @@
      "asked_at": "2026-12-08T18:57:21.698765+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "General Guidance",
+      "Nectar Memory Foam Mattress",
+      "Tempur Mattress",
+      "BedStory Hybrid Mattresses",
+      "MLILY EGOHOME Mattress"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -25677,7 +25803,17 @@
      "asked_at": "2026-12-08T18:57:21.698765+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Quality varies greatly",
+      "My limitations",
+      "Consultations",
+      "Clear fee structure"
+     ],
+     "sources": [],
+     "searched": false,
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    }
    }
   },
   {
@@ -28376,7 +28512,10 @@
      "searched": true,
      "asked_at": "2026-12-09T21:33:49.916026+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": null
    }
@@ -28421,7 +28560,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -28482,7 +28624,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -28543,7 +28688,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -28604,7 +28752,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -28663,7 +28814,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [],
@@ -28716,7 +28870,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -28781,7 +28938,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -28846,7 +29006,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [],
@@ -28902,7 +29065,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-13T22:06:58.459677+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -30270,5 +30436,5 @@
    }
   }
  ],
- "answers_total": 1267
+ "answers_total": 1307
 }
