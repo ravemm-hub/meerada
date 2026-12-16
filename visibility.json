@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:34:31.315469+00:00",
+ "generated_at": "2026-12-16T17:30:00.836105+00:00",
  "method": {
   "queries": 218,
   "intents": [
@@ -143,11 +143,11 @@
     "ci_high": 0.9974805094345557
    },
    "names_per_answer": {
-    "value": 6.206422018348624,
+    "value": 6.229357798165138,
     "n": 218
    },
-   "distinct_names": 1296,
-   "total_mentions": 1353,
+   "distinct_names": 1299,
+   "total_mentions": 1358,
    "cited_per_answer": {
     "value": 7.059633027522936,
     "n": 218
@@ -181,7 +181,7 @@
    ],
    "choosing": {
     "candidates": {
-     "value": 6.206422018348624,
+     "value": 6.229357798165138,
      "n": 218
     },
     "pick_rate": {
@@ -196,9 +196,9 @@
      "ci_low": 0.0,
      "ci_high": 0.017316860318353278
     },
-    "rated_share": 0.059127864005912786,
-    "priced_share": 0.1278640059127864,
-    "own_site_share": 0.04286770140428677,
+    "rated_share": 0.05817378497790869,
+    "priced_share": 0.12739322533136965,
+    "own_site_share": 0.042709867452135494,
     "listicle_share": 0.11760883690708251,
     "hosts_per_answer": {
      "value": 2.376146788990826,
@@ -206,11 +206,11 @@
     }
    },
    "stability": {
-    "value": 0.2326634956264586,
-    "n": 81
+    "value": 0.22480401161719843,
+    "n": 91
    },
    "latency_ms": {
-    "value": 4250.665137614679,
+    "value": 4278.165137614679,
     "n": 218
    },
    "cost_usd": "6.54"
@@ -321,8 +321,8 @@
    "engine": "perplexity",
    "label": "Perplexity (Sonar)",
    "model": "perplexity/sonar",
-   "asked": 215,
-   "errors": 215,
+   "asked": 218,
+   "errors": 218,
    "last_error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, purchase more at https://openrouter.ai/settings/credits\",\"code\":402,\"metadata\":{\"limit_source\":\"openrouter_credits\",\"remedy_hint\":\"Add credits at https://o",
    "named_rate": {
     "value": null,
@@ -453,103 +453,103 @@
    "engine": "claude",
    "label": "Claude (web search)",
    "model": "claude-haiku-4-5-20251001",
-   "asked": 214,
+   "asked": 218,
    "errors": 0,
    "last_error": null,
    "named_rate": {
-    "value": 0.9299065420560748,
-    "n": 214,
-    "ci_low": 0.8875844389785812,
-    "ci_high": 0.9570659859173065
+    "value": 0.9311926605504587,
+    "n": 218,
+    "ci_low": 0.8895893265135641,
+    "ci_high": 0.9578621884412504
    },
    "searched_rate": {
-    "value": 0.897196261682243,
-    "n": 214,
-    "ci_low": 0.8492575094663404,
-    "ci_high": 0.9311260352744253
+    "value": 0.8944954128440367,
+    "n": 218,
+    "ci_low": 0.846664981395672,
+    "ci_high": 0.9286630003714987
    },
    "names_per_answer": {
-    "value": 5.582914572864322,
-    "n": 199
+    "value": 5.571428571428571,
+    "n": 203
    },
-   "distinct_names": 1029,
-   "total_mentions": 1111,
+   "distinct_names": 1047,
+   "total_mentions": 1131,
    "cited_per_answer": {
-    "value": 17.714953271028037,
-    "n": 214
+    "value": 17.637614678899084,
+    "n": 218
    },
    "sources": [
     {
      "family": "Business sites",
-     "count": 3383,
-     "share": 0.8923766816143498
+     "count": 3432,
+     "share": 0.8925877763328999
     },
     {
      "family": "Wikipedia",
      "count": 178,
-     "share": 0.04695331047217093
+     "share": 0.046293888166449935
     },
     {
      "family": "Reviews & directories",
-     "count": 67,
-     "share": 0.01767343708783962
+     "count": 66,
+     "share": 0.017165149544863458
     },
     {
      "family": "Tripadvisor",
      "count": 57,
-     "share": 0.015035610656818781
+     "share": 0.01482444733420026
     },
     {
      "family": "News & magazines",
-     "count": 44,
-     "share": 0.01160643629649169
+     "count": 47,
+     "share": 0.012223667100130039
     },
     {
      "family": "Yelp",
-     "count": 33,
-     "share": 0.008704827222368768
+     "count": 35,
+     "share": 0.009102730819245773
     },
     {
      "family": "Social",
-     "count": 29,
-     "share": 0.007649696649960433
+     "count": 30,
+     "share": 0.007802340702210663
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 5.582914572864322,
-     "n": 199
+     "value": 5.571428571428571,
+     "n": 203
     },
     "pick_rate": {
-     "value": 0.1708542713567839,
-     "n": 199,
-     "ci_low": 0.12491702424331041,
-     "ci_high": 0.22925884500638982
+     "value": 0.16748768472906403,
+     "n": 203,
+     "ci_low": 0.1224009737548033,
+     "ci_high": 0.22492567620342557
     },
     "table_rate": {
      "value": 0.0,
-     "n": 199,
+     "n": 203,
      "ci_low": 0.0,
-     "ci_high": 0.018938915883132453
+     "ci_high": 0.018572666233484945
     },
-    "rated_share": 0.0351035103510351,
-    "priced_share": 0.1116111611161116,
-    "own_site_share": 0.42754275427542754,
-    "listicle_share": 0.3621735689791612,
+    "rated_share": 0.034482758620689655,
+    "priced_share": 0.11052166224580018,
+    "own_site_share": 0.4261715296198055,
+    "listicle_share": 0.36384915474642393,
     "hosts_per_answer": {
-     "value": 8.289719626168225,
-     "n": 214
+     "value": 8.247706422018348,
+     "n": 218
     }
    },
    "stability": {
-    "value": 0.3419413919413919,
-    "n": 9
+    "value": 0.3553183995491688,
+    "n": 13
    },
    "latency_ms": {
-    "value": 6964.640186915888,
-    "n": 214
+    "value": 6967.307339449541,
+    "n": 218
    },
-   "cost_usd": "4.28"
+   "cost_usd": "4.36"
   }
  ],
  "intents": [
@@ -770,65 +770,65 @@
      }
     },
     "claude": {
-     "asked": 46,
+     "asked": 50,
      "named_rate": {
-      "value": 0.8478260869565217,
-      "n": 46,
-      "ci_low": 0.7177558259368491,
-      "ci_high": 0.9242781376598252
+      "value": 0.86,
+      "n": 50,
+      "ci_low": 0.738135428014719,
+      "ci_high": 0.9304925473797714
      },
      "searched_rate": {
-      "value": 0.5652173913043478,
-      "n": 46,
-      "ci_low": 0.4224718277662822,
-      "ci_high": 0.6979095404080942
+      "value": 0.58,
+      "n": 50,
+      "ci_low": 0.4423319668777783,
+      "ci_high": 0.7062520276543307
      },
      "sources": [
       {
        "family": "Business sites",
-       "count": 331,
-       "share": 0.7211328976034859
+       "count": 380,
+       "share": 0.7407407407407407
       },
       {
        "family": "Reviews & directories",
-       "count": 54,
-       "share": 0.11764705882352941
+       "count": 53,
+       "share": 0.10331384015594541
       },
       {
        "family": "News & magazines",
-       "count": 20,
-       "share": 0.04357298474945534
+       "count": 23,
+       "share": 0.04483430799220273
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 4.9743589743589745,
-       "n": 39
+       "value": 4.976744186046512,
+       "n": 43
       },
       "pick_rate": {
        "value": 0.0,
-       "n": 39,
+       "n": 43,
        "ci_low": 0.0,
-       "ci_high": 0.08966985360023902
+       "ci_high": 0.08201257002322722
       },
       "table_rate": {
        "value": 0.0,
-       "n": 39,
+       "n": 43,
        "ci_low": 0.0,
-       "ci_high": 0.08966985360023902
+       "ci_high": 0.08201257002322722
       },
-      "rated_share": 0.05670103092783505,
-      "priced_share": 0.020618556701030927,
-      "own_site_share": 0.23195876288659795,
-      "listicle_share": 0.3485838779956427,
+      "rated_share": 0.0514018691588785,
+      "priced_share": 0.02336448598130841,
+      "own_site_share": 0.24299065420560748,
+      "listicle_share": 0.36257309941520466,
       "hosts_per_answer": {
-       "value": 4.304347826086956,
-       "n": 46
+       "value": 4.44,
+       "n": 50
       }
      },
      "stability": {
-      "value": 0.22428571428571428,
-      "n": 5
+      "value": 0.2958994708994709,
+      "n": 9
      }
     }
    }
@@ -2531,7 +2531,7 @@
      ],
      "choosing": {
       "candidates": {
-       "value": 6.3,
+       "value": 6.3625,
        "n": 80
       },
       "pick_rate": {
@@ -2546,9 +2546,9 @@
        "ci_low": 0.0,
        "ci_high": 0.0458197362645751
       },
-      "rated_share": 0.007936507936507936,
-      "priced_share": 0.05952380952380952,
-      "own_site_share": 0.003968253968253968,
+      "rated_share": 0.005893909626719057,
+      "priced_share": 0.05893909626719057,
+      "own_site_share": 0.003929273084479371,
       "listicle_share": 0.005836575875486381,
       "hosts_per_answer": {
        "value": 1.025,
@@ -2556,8 +2556,8 @@
       }
      },
      "stability": {
-      "value": 0.24714113047446382,
-      "n": 27
+      "value": 0.2238981738981739,
+      "n": 37
      }
     },
     "chatgpt5": {
@@ -2623,7 +2623,7 @@
      }
     },
     "perplexity": {
-     "asked": 77,
+     "asked": 80,
      "named_rate": {
       "value": null,
       "n": 0,
@@ -2787,7 +2787,7 @@
    "a": "chatgpt",
    "b": "chatgpt5",
    "jaccard": {
-    "value": 0.08054585113273727,
+    "value": 0.08396343253197004,
     "n": 218
    }
   },
@@ -2811,8 +2811,8 @@
    "a": "chatgpt",
    "b": "claude",
    "jaccard": {
-    "value": 0.07351698985151432,
-    "n": 214
+    "value": 0.07301250796933474,
+    "n": 218
    }
   },
   {
@@ -2835,8 +2835,8 @@
    "a": "chatgpt5",
    "b": "claude",
    "jaccard": {
-    "value": 0.05589324018552641,
-    "n": 213
+    "value": 0.055630999199003654,
+    "n": 217
    }
   },
   {
@@ -2865,6 +2865,32 @@
   }
  ],
  "top_names": [
+  {
+   "name": "Russell Reynolds Associates",
+   "mentions": 13,
+   "engines": [
+    "chatgpt",
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "Amsterdam",
+    "Berlin",
+    "Dubai",
+    "London",
+    "Madrid",
+    "New York",
+    "Paris",
+    "Singapore",
+    "Toronto"
+   ],
+   "categories": [
+    "exec"
+   ],
+   "intents": [
+    "pro"
+   ]
+  },
   {
    "name": "Colliers",
    "mentions": 12,
@@ -2917,34 +2943,8 @@
    ]
   },
   {
-   "name": "Russell Reynolds Associates",
-   "mentions": 12,
-   "engines": [
-    "chatgpt",
-    "chatgpt5",
-    "claude"
-   ],
-   "cities": [
-    "Amsterdam",
-    "Berlin",
-    "Dubai",
-    "London",
-    "Madrid",
-    "New York",
-    "Paris",
-    "Singapore",
-    "Toronto"
-   ],
-   "categories": [
-    "exec"
-   ],
-   "intents": [
-    "pro"
-   ]
-  },
-  {
    "name": "Korn Ferry",
-   "mentions": 11,
+   "mentions": 12,
    "engines": [
     "chatgpt",
     "chatgpt5"
@@ -2970,7 +2970,7 @@
   },
   {
    "name": "Spencer Stuart",
-   "mentions": 11,
+   "mentions": 12,
    "engines": [
     "chatgpt",
     "chatgpt5",
@@ -3013,6 +3013,31 @@
    ],
    "categories": [
     "immigration"
+   ],
+   "intents": [
+    "pro"
+   ]
+  },
+  {
+   "name": "Heidrick & Struggles",
+   "mentions": 10,
+   "engines": [
+    "chatgpt",
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "Berlin",
+    "Dubai",
+    "London",
+    "New York",
+    "Paris",
+    "Singapore",
+    "Sydney",
+    "Toronto"
+   ],
+   "categories": [
+    "exec"
    ],
    "intents": [
     "pro"
@@ -3091,30 +3116,6 @@
    ]
   },
   {
-   "name": "Heidrick & Struggles",
-   "mentions": 9,
-   "engines": [
-    "chatgpt5",
-    "claude"
-   ],
-   "cities": [
-    "Berlin",
-    "Dubai",
-    "London",
-    "New York",
-    "Paris",
-    "Singapore",
-    "Sydney",
-    "Toronto"
-   ],
-   "categories": [
-    "exec"
-   ],
-   "intents": [
-    "pro"
-   ]
-  },
-  {
    "name": "Important Note",
    "mentions": 9,
    "engines": [
@@ -3163,31 +3164,6 @@
     "cre"
    ],
    "intents": [
-    "pro"
-   ]
-  },
-  {
-   "name": "Knight Frank",
-   "mentions": 9,
-   "engines": [
-    "chatgpt",
-    "chatgpt5",
-    "claude"
-   ],
-   "cities": [
-    "Berlin",
-    "Dubai",
-    "London",
-    "Madrid",
-    "Paris",
-    "Sydney"
-   ],
-   "categories": [
-    "cre",
-    "realtor"
-   ],
-   "intents": [
-    "local",
     "pro"
    ]
   },
@@ -3249,6 +3225,30 @@
    ],
    "intents": [
     "software"
+   ]
+  },
+  {
+   "name": "Knight Frank",
+   "mentions": 8,
+   "engines": [
+    "chatgpt",
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "Berlin",
+    "Dubai",
+    "London",
+    "Madrid",
+    "Sydney"
+   ],
+   "categories": [
+    "cre",
+    "realtor"
+   ],
+   "intents": [
+    "local",
+    "pro"
    ]
   },
   {
@@ -20729,14 +20729,14 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [],
      "sources": [],
      "searched": false,
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     }
    }
   },
@@ -21278,21 +21278,23 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [
-      "Ashtanga Yoga Tel Aviv",
-      "MyWellness TLV",
       "Studio Naim",
-      "Yoga with Daniela"
+      "Acro Yoga Academy",
+      "Yoga with Daniela",
+      "Yoga Levontin",
+      "Ashtanga Yoga Tel Aviv",
+      "MyWellness TLV"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     }
    }
   },
@@ -22433,15 +22435,16 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [
       "Alon Manhart",
-      "Alon Ring",
-      "Steve Cohen (American Fitness Israel)",
-      "Yosport Personal Training"
+      "Steve Cohen",
+      "Alon Ring (TBF Personal Trainer)",
+      "Leon Kesler",
+      "Training Room Workout Studio"
      ],
      "sources": [
       "Business sites",
@@ -22450,7 +22453,7 @@
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     }
    }
   },
@@ -23572,27 +23575,25 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [
-      "Niv & Biderman, Attorneys at Law",
-      "Yaniv Halevi Law Office",
-      "Miron & Salman Law Office and Notary",
-      "Eliov-Green Law Firm",
+      "Highly Recommended",
+      "Attorney Amir Cohen",
+      "Hagit Halevy & Co",
       "Attorney Avital Horef",
-      "Attorney Shy Kedmi",
       "Ilan Yacobovitch – Family Law",
-      "Attorney Amir Cohen"
+      "Miron & Salman Law Office and Notary",
+      "Niv & Biderman, Attorneys at Law"
      ],
      "sources": [
       "Business sites",
-      "Reviews & directories",
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     }
    }
   },
@@ -24061,16 +24062,19 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [
-      "Chambers of Commerce"
+      "Chambers of Commerce",
+      "Industry-specific networks",
+      "Familiarity with Israeli tax laws and regulations",
+      "Language capabilities"
      ],
      "sources": [],
      "searched": false,
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     }
    }
   },
@@ -24553,14 +24557,14 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "gemini": null,
     "claude": {
      "names": [],
      "sources": [],
      "searched": false,
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     }
    }
   },
@@ -25041,7 +25045,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "gemini": null,
     "claude": {
@@ -29029,18 +29033,18 @@
    "engines": {
     "chatgpt": {
      "names": [
+      "Agora Finance",
+      "Morgen Capital",
       "Zeus Invest",
-      "Rivaria Capital",
-      "Mistral Patrimoine",
-      "ASTERALE",
-      "AUREA Wealth Management",
-      "Private Corner"
+      "Dorval Asset Management",
+      "Rothschild & Co Asset Management",
+      "BNP Paribas Wealth Management"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29163,18 +29167,18 @@
    "engines": {
     "chatgpt": {
      "names": [
+      "The British School of Paris",
       "ICS Paris",
-      "Ermitage International School",
-      "British International School of Paris",
-      "American School of Paris",
-      "International School of Paris",
-      "Marymount International School Paris"
+      "Marymount International School Paris",
+      "Notre-Dame International High School Paris",
+      "Lycée International, British Section",
+      "Lycée International"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29288,18 +29292,19 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Clinique Implantaire Opéra Pyramides",
-      "Elone Clinic",
-      "Institut Dentaire & Implantologie Paris Saint-Joseph",
-      "Dr. Léon Pariente",
-      "Sana Oris Roosevelt Dental Clinic",
-      "Cabinet Malakoff"
+      "Dr. Karim Dada",
+      "Dr. Eric David",
+      "Dr. Adrien Fellous",
+      "Dr. Jonathan Tourot",
+      "Cabinet Dentaire de l'Avenue",
+      "Dr. David Azria",
+      "Dr. Rodolphe Blanco"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29409,18 +29414,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Vaneau Bureaux & Commerces",
       "CORDELL Partners",
-      "BARNES Commercial Realty",
-      "Knight Frank",
-      "SIZE Real Estate",
-      "Les Enfants Rouges Agency"
+      "Avison Young France",
+      "Dahlia Immo",
+      "Leaseo",
+      "Consult'Im",
+      "SIZE Real Estate"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29533,14 +29538,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Audacity Talent Consulting",
-      "Licorne Society"
+      "Russell Reynolds Associates",
+      "Heidrick & Struggles",
+      "BCP Partners",
+      "Eric Salmon & Partners",
+      "Korn Ferry",
+      "Spencer Stuart"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29648,20 +29657,19 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "De Vreede Immigration Law",
-      "Everaert Advocaten Immigration Lawyers",
-      "Matpanozer Advocatuur",
+      "Justena Law",
       "Arslan Advocaten",
+      "Pont & Wilg Advocaten",
+      "Everaert Advocaten",
       "Russell Advocaten",
-      "Holland Workforce Immigration Attorneys",
-      "AZ Legal",
-      "Anlaw Firm"
+      "AHL Advocaten",
+      "Kroes Advocaten"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29763,16 +29771,20 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Amsterdam UMC IVF Centrum",
-      "OLVG Fertility Clinic",
-      "Human First IVF",
-      "Nij Clinics"
+      "Amsterdam UMC, IVF-centrum (locatie VUmc)",
+      "Amsterdam UMC, IVF-centrum (locatie AMC)",
+      "OLVG, Afdeling Fertiliteit",
+      "Medisch Centrum Jan van Goyen, locatie Emmastraat",
+      "Medisch Centrum Wetering",
+      "Amsterdam UMC",
+      "OLVG",
+      "Medisch Centrum Jan van Goyen"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29879,19 +29891,17 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Anyderma Huidtherapie",
-      "Sensitif Laser Clinic",
       "SKIN Clinic",
-      "Clear Skin Clinic",
-      "Fine LaserClinic",
-      "UMA Clinic",
-      "Juuls Clinic"
+      "The Body Clinic",
+      "Be Clinic",
+      "Sensitif Laser Clinic",
+      "All Skin Clinic"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -30005,18 +30015,17 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Amdax",
-      "AQS International Group",
-      "Serendipity Wealth Preservation",
-      "De Vos Consultancy",
-      "Arcagna",
-      "ABN AMRO MeesPierson"
+      "Laaken Asset Management",
+      "InsingerGilissen",
+      "ABN AMRO MeesPierson",
+      "Mpartners",
+      "Beer & Van Stapele Wealth Management"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -30136,17 +30145,17 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "International School of Amsterdam (ISA)",
-      "Amsterdam International Community School (AICS)",
       "The British School of Amsterdam",
       "Amity International School Amsterdam",
-      "Optimist International School"
+      "Amsterdam International Community School (AICS)",
+      "De Nieuwe Internationale School Esprit (DENISE)",
+      "International School of Amsterdam (ISA)"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -31215,7 +31224,22 @@
      "asked_at": "2026-12-12T22:38:12.270317+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Grace and Thorn",
+      "Floritta",
+      "Flower Station",
+      "Beaucoup",
+      "Rushes Florist",
+      "The Flower Stand Chelsea",
+      "Floetica"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
+    }
    }
   },
   {
@@ -31315,7 +31339,17 @@
      "asked_at": "2026-12-12T22:38:12.270317+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Award-Winning Photographers",
+      "Documentary & Natural Style"
+     ],
+     "sources": [
+      "Business sites"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
+    }
    }
   },
   {
@@ -31422,7 +31456,21 @@
      "asked_at": "2026-12-12T22:38:12.270317+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Bow Wow Dog Grooming",
+      "Doggone Fabulous",
+      "Beavertown Hounds",
+      "Dog Grooming Camden",
+      "Purplebone"
+     ],
+     "sources": [
+      "Business sites",
+      "Yelp"
+     ],
+     "searched": true,
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
+    }
    }
   },
   {
@@ -31524,7 +31572,14 @@
      "asked_at": "2026-12-13T22:06:58.459677+00:00"
     },
     "gemini": null,
-    "claude": null
+    "claude": {
+     "names": [
+      "Interview multiple agents"
+     ],
+     "sources": [],
+     "searched": false,
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
+    }
    }
   },
   {
@@ -33363,7 +33418,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -33423,7 +33481,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -33484,7 +33545,10 @@
      "searched": true,
      "asked_at": "2026-11-29T15:23:30.880302+00:00"
     },
-    "perplexity": null,
+    "perplexity": {
+     "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
+     "asked_at": "2026-12-16T17:30:00.836105+00:00"
+    },
     "gemini": null,
     "claude": {
      "names": [
@@ -33503,5 +33567,5 @@
    }
   }
  ],
- "answers_total": 1527
+ "answers_total": 1567
 }
