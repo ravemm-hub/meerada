@@ -18,13 +18,14 @@ from __future__ import annotations
 
 import json
 from datetime import UTC, datetime
-from html import escape
 from pathlib import Path
 from typing import Any
 
 PRICE_USD = 29
-MAX_CARDS = 24
-THEATRE_N = 10
+THEATRE_N = 3
+# The three examples on the home page: serious, international, a clear gap (founder 17.12:
+# "delete all the examples, keep two or three from the world, rotating banners").
+FEATURED = ("ldn-immigration", "sin-wealth", "ber-derm")
 LOCAL_MARKET = ("Tel Aviv", "Haifa", "Jerusalem", "Israel", "Eilat")
 APP_STORE = "https://apps.apple.com/app/id6780445573"
 PLAY_STORE = "https://play.google.com/store/apps/details?id=com.tryber.social"
@@ -73,30 +74,6 @@ def _google_rows(q: dict[str, Any], n: int = 3) -> list[dict[str, Any]]:
     return sorted(c["both"] + c["google_only"], key=lambda r: r["google_rank"])[:n]
 
 
-def _card(q: dict[str, Any]) -> str:
-    c = q["comparison"]
-    google = _google_rows(q)
-    ai = (q.get("results") or [])[:3]
-    g_rows = "".join(
-        f'<li>{escape(r["name"])} <span class="{"on" if r.get("ai_rank") else "off"}">{"AI #" + str(r["ai_rank"]) if r.get("ai_rank") else "not in AI"}</span></li>'
-        for r in google
-    )
-    a_rows = (
-        "".join(
-            f'<li>{escape(r["name"])} <span class="n">{r["named_runs"]}/{r["runs"]}</span></li>'
-            for r in ai
-        )
-        or '<li class="s">no option named</li>'
-    )
-    inv, n = len(c["google_only"]), c["google_count"]
-    rtl = ' dir="rtl"' if q.get("lang") == "he" else ""
-    return (
-        f'<a class="card" href="s/{escape(q["id"])}.html"{rtl}><div class="where">{escape(q.get("city") or "")}</div><div class="q">{escape(q["text"][:90])}</div>'
-        f'<div class="two"><div><div class="k">Google shows</div><ol>{g_rows}</ol></div><div><div class="k">The AI names</div><ol>{a_rows}</ol></div></div>'
-        f'<div class="badge {"bad" if inv else "good"}">{inv} of Google\'s {n} never named by any engine · {c["runs"]} answers</div></a>'
-    )
-
-
 def theatre_items(cards: list[dict[str, Any]], n: int = THEATRE_N) -> list[dict[str, Any]]:
     """What the hero cycles through: the question, Google's top three with their AI count,
     the engines' top three, and the gap in one line."""
@@ -135,7 +112,7 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 <link rel="canonical" href="https://meerada.app/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#090D16">
-<meta name="description" content="Search inside ChatGPT, Claude and the other AI engines and see what they actually recommend — next to what Google shows for the same question. Check your business, then let Meerada work the gap: $__PRICE__ a month after a free month.">
+<meta name="description" content="Search inside ChatGPT, Claude and the other AI engines and see what they actually recommend — next to what Google shows for the same question. Check your business, then let Meerada work the gap — free during launch, no card.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://meerada.app/"><meta property="og:title" content="Meerada Search AI — the AI engines next to Google"><meta property="og:description" content="Search the AI engines. See the gap to Google. Get your business into the answer."><meta property="og:image" content="https://meerada.app/assets/og.png">
 <script data-goatcounter="https://meerada.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="assets/family.js" defer></script>
@@ -214,25 +191,23 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
   <form class="search big" id="f"><input id="q" type="search" placeholder="Ask anything you would ask an AI — a wealth manager in Singapore, the best CRM for a 5-person agency, an immigration law firm in London" autocomplete="off"><button type="submit">Search AI</button></form>
   <div class="engines-row"><span>asks at once</span><i>ChatGPT</i><i>ChatGPT fan-out</i><i>Claude</i><i class="soon">Gemini</i><i class="soon">Perplexity</i><i class="soon">Grok</i></div>
   <div class="hint" id="hint"></div>
-  <div class="trust">Known questions answer instantly · new ones run live on the engines · businesses: first month free, then <span data-price="__PRICE__">$__PRICE__</span>/month to get into the answer</div>
+  <div class="trust">Known questions answer instantly · new ones run live on the engines · businesses: get into the answer — free during launch, no card</div>
   <div class="theatre" id="theatre" aria-live="polite"></div>
 </section>
 <div class="status" id="status"></div>
 <div id="out"></div>
 <div class="claim" id="claim" style="display:none">
   <h2 id="claimTitle" style="margin-top:0">Is your business here?</h2>
-  <p id="claimText" class="s">If it is not in the list, the AI engines are not recommending it for this question. Leave your details: the free month starts now — we read the pages the engines cite, publish your entity page, send the fix kit, and measure you again every week.</p>
-  <form id="cf"><input name="business" placeholder="Business name" required><input name="website" placeholder="Website (if any)"><input name="phone" placeholder="WhatsApp / phone" required><input name="contact" placeholder="Email (optional)"><button type="submit">Start the free month — no card</button></form>
+  <p id="claimText" class="s">If it is not in the list, the AI engines are not recommending it for this question. Leave your details and we start now, free: we read the pages the engines cite, publish your entity page, send the fix kit, and measure you again every week.</p>
+  <form id="cf"><input name="business" placeholder="Business name" required><input name="website" placeholder="Website (if any)"><input name="phone" placeholder="WhatsApp / phone" required><input name="contact" placeholder="Email (optional)"><button type="submit">Start free — no card</button></form>
   <div id="cmsg"></div>
 </div>
-
-<div class="stats">__STATS__</div>
 
 <h2 data-l="en">Why the AI answer is not the Google answer</h2><h2 data-l="he" class="he">למה תשובת ה-AI היא לא תשובת גוגל</h2>
 <div class="why">
   <div><b>Google ranks listings.</b> Maps, reviews, proximity. Businesses pay for the top of it.</div>
   <div><b>The AI reads pages.</b> For each question an engine searches, reads a small set of pages, and names what those pages name. No page, no name — however well you rank on Google.</div>
-  <div><b>We measure both.</b> The same question, every engine, several times, next to Google's list. The red line in every card is the gap.</div>
+  <div><b>We measure both.</b> The same question, every engine, several times, next to Google's list. The red line in each example above is the gap.</div>
 </div>
 
 <h2 data-l="en">How we get a subscriber into the AI answer</h2><h2 data-l="he" class="he">איך אנחנו מכניסים מנוי לתשובת ה-AI</h2>
@@ -240,19 +215,14 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
   <div><b><i>01</i>Measure</b>Your customers' question, every engine, repeatedly, every week — every answer recorded.</div>
   <div><b><i>02</i>Map the pages</b>The engines cite a small set of pages for that question. We read them and mark where you are present and where you are missing, by weight.</div>
   <div><b><i>03</i>Work the gap</b>Our agents publish your factual entity page, create the listings that public facts allow, pitch the editorial pages, and hand you a fix-kit file for your own site and Google listing — paste it into Claude or ChatGPT.</div>
-  <div><b><i>04</i>Prove it</b>The same question, measured again, run by run, per engine. You see the move — or you do not pay.</div>
+  <div><b><i>04</i>Prove it</b>The same question, measured again, run by run, per engine. You see the move in numbers, not in promises.</div>
 </div>
 <p class="s">Meerada is the only engine that measures the AI engines against Google in public, question by question, and works the gap. A business under the quality bar (4.3★ or 20 reviews on Google) is not promoted, whatever it pays.</p>
 
-<h2 id="gallery" data-l="en">Google on the left, the AI on the right — the same question</h2><h2 data-l="he" class="he">גוגל משמאל, ה-AI מימין — אותה שאלה</h2>
-<p class="s" data-l="en">Every card is one question we ask the engines repeatedly, next to Google's list for it. Click a card for every run and every business.</p><p class="s he" data-l="he">כל כרטיס הוא שאלה אחת שאנחנו שואלים את המנועים שוב ושוב, לצד רשימת גוגל לאותה שאלה. לחיצה פותחת את כל הריצות וכל העסקים.</p>
-<div class="grid">__CARDS__</div>
-<p class="s"><a href="s/">All measured questions →</a> · <a href="gap/">Every business Google lists that the AI does not name →</a></p>
-
 <h2 data-l="en">The offer</h2><h2 data-l="he" class="he">ההצעה</h2>
 <div class="plan">
-  <div><div class="price">Free</div><div class="s">the first month, no card</div><ul><li>your question measured on every engine</li><li>your entity page on meerada.app</li><li>the fix kit for your site</li><li>weekly numbers</li></ul></div>
-  <div class="hot"><div class="price"><span data-price="__PRICE__">$__PRICE__</span><span class="s"> / month</span></div><div class="s">after the free month · cancel any time · billed in <span data-cur>USD</span> by Paddle, VAT included</div><ul><li>continuous measurement and re-work, as long as you subscribe</li><li>up to 4 questions, any city, any language</li><li>a to-do note when your side needs a change</li><li>public before/after case, with your permission</li><li>option: pay only for months in which you were named</li></ul><p><a class="cta" href="#claim" id="offercta">Start the free month →</a></p></div>
+  <div class="hot"><div class="price">Free</div><div class="s">during launch · no card · no billing</div><ul><li>your customers' question measured on every engine, every week</li><li>where you are missing among the pages the engines read — and what to fix first</li><li>your factual entity page on meerada.app</li><li>the fix-kit file for your own site and Google listing</li></ul><p><a class="cta" href="#claim" id="offercta">Start free →</a></p></div>
+  <div><div class="price"><span data-price="__PRICE__">$__PRICE__</span><span class="s"> / month</span></div><div class="s">later, when paid plans open · only if you choose to continue</div><ul><li>continuous measurement and re-work while you subscribe</li><li>up to 4 questions, any city, any language</li><li>a note when your side needs a change</li><li>public before/after case, with your permission</li></ul></div>
 </div>
 
 <div class="app">
@@ -303,35 +273,26 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 """
 
 
+def featured(
+    questions: list[dict[str, Any]], ids: tuple[str, ...] = FEATURED
+) -> list[dict[str, Any]]:
+    """The home page's examples: the featured questions that have a Google side, in order;
+    if one is missing, the widest international gap fills its place."""
+    by_id = {q["id"]: q for q in questions if q.get("comparison")}
+    out = [by_id[i] for i in ids if i in by_id]
+    rest = sorted((q for q in by_id.values() if q not in out), key=_card_order)
+    return (out + rest)[:THEATRE_N]
+
+
 def render_home(questions: list[dict[str, Any]]) -> str:
-    cards = [q for q in questions if q.get("comparison")]
-    cards.sort(key=_card_order)
-    cards = cards[:MAX_CARDS]
-    s = stats(questions)
-    stat_html = "".join(
-        f"<div class='stat'><b>{v}</b><span>{label}</span></div>"
-        for v, label in (
-            (
-                f"{s['invisible_pct']}%",
-                f"of {s['google_listed']} Google-listed businesses never named by any AI engine",
-            ),
-            (s["questions"], "questions measured"),
-            (s["answers"], "AI answers recorded"),
-            (s["engines"], "engines asked"),
-        )
+    theatre = json.dumps(theatre_items(featured(questions)), ensure_ascii=False).replace(
+        "</", "<\\/"
     )
-    theatre = json.dumps(theatre_items(cards), ensure_ascii=False).replace("</", "<\\/")
     return (
         TEMPLATE.replace("__PRICE__", str(PRICE_USD))
         .replace("__APP_STORE__", APP_STORE)
         .replace("__PLAY_STORE__", PLAY_STORE)
-        .replace("__STATS__", stat_html)
         .replace("__THEATRE__", theatre)
-        .replace(
-            "__CARDS__",
-            "".join(_card(q) for q in cards)
-            or '<p class="s">The first comparisons are being recorded.</p>',
-        )
         .replace("__UPDATED__", datetime.now(tz=UTC).date().isoformat())
     )
 

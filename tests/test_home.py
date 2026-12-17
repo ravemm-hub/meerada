@@ -90,17 +90,24 @@ def test_home_builds_cards_and_headline_numbers(tmp_path: Path) -> None:
     }
     out = build_home(pages, tmp_path / "index.html")
     html = out.read_text(encoding="utf-8")
-    assert html.count('class="card"') == 2 and html.index('href="s/a.html"') < html.index(
-        'href="s/b.html"'
-    )
-    assert "9 of Google's 9 never named" in html and 'dir="rtl"' in html
+    data = json.loads(html.split('id="theatre-data">')[1].split("</script>")[0])
+    assert [t["id"] for t in data] == ["a", "b"]  # no featured ids here: widest gap first
+    assert data[0]["inv"] == 9 and data[0]["n"] == 9 and data[1]["rtl"] is True
+    assert 'class="card"' not in html and 'class="stats"' not in html  # no gallery, no stats strip
     assert (
-        "<b>79%</b>" in html
-        and "$29" in html
+        "$29" in html
+        and "free during launch" in html
         and "assets/search.js" in html
         and 'id="cf"' in html
     )
-    assert "the only engine that measures" in html and "4.3★ or 20 reviews" in html
+    assert "Search the AIs" in html and "4.3★ or 20 reviews" in html and "billed in" not in html
+
+
+def test_featured_questions_come_first(tmp_path: Path) -> None:
+    from handover.visibility.home import featured
+
+    qs = [{**_question(i, 3, 5, 6), "id": i} for i in ("x", "sin-wealth", "y", "ldn-immigration")]
+    assert [q["id"] for q in featured(qs)] == ["ldn-immigration", "sin-wealth", "x"]
 
 
 def test_fixkit_lists_facts_changes_and_pages() -> None:
