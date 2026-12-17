@@ -113,7 +113,7 @@ TEMPLATE = """<!doctype html><html lang="en"><head>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#090D16">
 <meta name="description" content="Search inside ChatGPT, Claude and the other AI engines and see what they actually recommend — next to what Google shows for the same question. Check your business, then let Meerada work the gap — free during launch, no card.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://meerada.app/"><meta property="og:title" content="Meerada Search AI — the AI engines next to Google"><meta property="og:description" content="Search the AI engines. See the gap to Google. Get your business into the answer."><meta property="og:image" content="https://meerada.app/assets/og.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://meerada.app/"><meta property="og:title" content="Meerada Search AI — the AI engines next to Google"><meta property="og:description" content="Search the AI engines. See the gap to Google. Get your business into the answer."><meta property="og:image" content="https://meerada.app/assets/og-search.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://meerada.app/assets/og-search.png">
 <script data-goatcounter="https://meerada.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="assets/family.js" defer></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
