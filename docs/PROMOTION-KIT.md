@@ -117,6 +117,7 @@ app installs (store consoles). One line per post in this file: date · channel �
 | date | channel | what | link | visits | sign-ups |
 |---|---|---|---|---|---|
 | 17.12.2026 | LinkedIn (Rave Maymon, Anyone) | §3 post, link preview = og-search.png | https://www.linkedin.com/feed/update/urn:li:activity:7539339451383119872/ | — (no analytics yet) | 0 |
+| 17.12.2026 | — | the LinkedIn post above was **deleted by the founder**: nothing goes out from his personal accounts (rule). Posting paused until a Meerada brand profile exists (maybe next week, founder's call) | — | — | — |
 
 Not posted 17.12 (founder said "post without the gates"): X, Hacker News and Product Hunt are not signed in
 in his Chrome (sign in once, then Claude posts §4, §2, §1); Reddit is blocked for the browser extension, so
