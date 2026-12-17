@@ -240,7 +240,12 @@ class Analyst:
             h = max(tr.box[3], 1)
             return math.hypot(vx, vy) / h > 0.3 and math.hypot(x1 - x0, y1 - y0) > 0.5 * h
         peds = [tr for tr in live if an.GROUP[tr.cls] in ("p", "r") and walking(tr)]
-        vehs = [tr for tr in live if an.GROUP[tr.cls] == "v"]
+        def travelling(tr):  # really driving: several points and moved more than its own length
+            if len(tr.boxes) < 5:
+                return False
+            (x0, y0), (x1, y1) = tr.foot(0), tr.foot(-1)
+            return math.hypot(x1 - x0, y1 - y0) > 0.8 * max(tr.box[2], tr.box[3], 1)
+        vehs = [tr for tr in live if an.GROUP[tr.cls] == "v" and travelling(tr)]
         for v in vehs:
             vvx, vvy = vel(v)
             if math.hypot(vvx, vvy) / max(v.box[3], 1) < 0.3:
@@ -273,7 +278,7 @@ class Analyst:
                 if math.hypot(bxv, byv) / max(b.box[3], 1) < 0.3:
                     continue
                 cos = (ax * bxv + ay * byv) / (math.hypot(ax, ay) * math.hypot(bxv, byv) + 1e-9)
-                if cos > 0.5 or an.iou(a.box, b.box) > 0.02:
+                if cos > 0.2 or an.iou(a.box, b.box) > 0.02:
                     continue  # same direction (following) or already overlapping on screen
                 key = (min(a.id, b.id), max(a.id, b.id))
                 if key in self.pairs_seen:
