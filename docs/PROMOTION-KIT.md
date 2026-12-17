@@ -112,3 +112,13 @@ real people, and Meera, the AI that sets it up.
 ## 8. What we measure after each post
 Visits (GoatCounter), Search AI searches (API logs), sign-ups (alert thread + search_claims),
 app installs (store consoles). One line per post in this file: date · channel · visits · sign-ups.
+
+## 9. Post log
+| date | channel | what | link | visits | sign-ups |
+|---|---|---|---|---|---|
+| 17.12.2026 | LinkedIn (Rave Maymon, Anyone) | §3 post, link preview = og-search.png | https://www.linkedin.com/feed/update/urn:li:activity:7539339451383119872/ | — (no analytics yet) | 0 |
+
+Not posted 17.12 (founder said "post without the gates"): X, Hacker News and Product Hunt are not signed in
+in his Chrome (sign in once, then Claude posts §4, §2, §1); Reddit is blocked for the browser extension, so
+§5 is posted by hand. Before the posts the site's claim was corrected: ChatGPT and Claude answer today,
+Gemini and Perplexity next (home, company, share image).
