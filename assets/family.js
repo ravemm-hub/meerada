@@ -9,6 +9,7 @@
     { href: "manager.html", id: "manager", ic: "🎛️", name: "Manager", tag: "one app for every model" },
     { href: "visibility.html", id: "visibility", ic: "📍", name: "Search Lab", tag: "how the AI engines choose" },
     { href: "cases.html", id: "cases", ic: "🧪", name: "Cases", tag: "before and after" },
+    { href: "live.html", id: "live", ic: "📹", name: "Live World", tag: "type a place, see it live" },
     { href: "tribes.html", id: "tribes", ic: "📱", name: "Meerada app", tag: "the city app — iPhone and Android" },
     { href: "company.html", id: "company", ic: "🏢", name: "Company", tag: "who we are" }
   ];

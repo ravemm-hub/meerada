@@ -1,0 +1,216 @@
+<!doctype html><html lang="en" data-lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meerada Live World — type a place, see it live</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#090D16">
+<script src="assets/family.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/search.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<style>
+.wrap{max-width:1320px}
+html[data-lang=he] .rtl{direction:rtl;text-align:right}
+.top{display:flex;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin:1.2rem 0 .8rem}
+.top h1{font-size:clamp(1.8rem,4vw,2.8rem);margin:.2rem 0 .2rem;letter-spacing:-.03em}
+.top h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#7DD3FC);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.lang{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--muted)}.lang a{cursor:pointer;margin:0 .3rem}.lang a.on{color:var(--text);font-weight:600}
+.lbar{display:flex;gap:.5rem}.lbar input{flex:1;font:inherit;font-size:1.05rem;padding:.85rem 1.1rem;border:1px solid var(--line2);border-radius:14px;background:var(--panel);color:var(--text);outline:none}
+.lbar input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(45,212,191,.18)}
+.lbar button{font:inherit;font-weight:600;border:0;border-radius:14px;padding:.85rem 1.2rem;background:var(--teal);color:#05201C;cursor:pointer}
+.lbar button.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line2)}
+.stats{display:flex;gap:.4rem;flex-wrap:wrap;margin:.7rem 0 .9rem;font-family:"IBM Plex Mono",monospace;font-size:.68rem;color:var(--muted)}
+.stats span{border:1px solid var(--line2);border-radius:999px;padding:.15rem .6rem}.stats b{color:var(--text)}
+.stats span.off{opacity:.55;border-style:dashed}
+.filters{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
+.filters label{font-size:.78rem;color:var(--muted);border:1px solid var(--line2);border-radius:999px;padding:.2rem .7rem;cursor:pointer;user-select:none}
+.filters input{accent-color:var(--teal);margin-right:.3rem}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:1rem}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+#map{height:72vh;min-height:460px;border-radius:var(--r);border:1px solid var(--line2);background:#0B1020}
+.side{display:flex;flex-direction:column;gap:1rem;min-width:0}
+.card{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:.9rem}
+.player{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;position:relative}
+.player video,.player img,.player iframe{width:100%;height:100%;object-fit:contain;border:0;display:block}
+.player .empty{color:var(--dim);font-size:.85rem;padding:1rem;text-align:center}
+.pinfo{margin-top:.6rem}.pinfo h3{font-size:.95rem;margin:0 0 .2rem}
+.badge{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.62rem;border-radius:999px;padding:.08rem .5rem;margin-right:.3rem;vertical-align:middle}
+.b-live{background:rgba(251,113,133,.16);color:#FDA4AF}.b-still{background:rgba(245,182,75,.14);color:var(--amber)}.b-clip{background:rgba(125,211,252,.14);color:#7DD3FC}
+.list{max-height:46vh;overflow:auto;display:flex;flex-direction:column;gap:.45rem}
+.item{display:flex;gap:.6rem;align-items:center;padding:.4rem;border-radius:10px;cursor:pointer;border:1px solid transparent}
+.item:hover,.item.on{background:var(--panel2);border-color:var(--line2)}
+.item img{width:92px;height:52px;object-fit:cover;border-radius:6px;background:#0B1020;flex:none}
+.item .t{font-size:.8rem;line-height:1.3;min-width:0}.item .t div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item .d{font-family:"IBM Plex Mono",monospace;font-size:.66rem;color:var(--muted)}
+.h4{font-size:.78rem;font-family:"IBM Plex Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 .5rem}
+.leaflet-container{font-family:"IBM Plex Sans",sans-serif}
+.marker-cluster-small,.marker-cluster-medium,.marker-cluster-large{background:rgba(45,212,191,.28)!important}
+.marker-cluster-small div,.marker-cluster-medium div,.marker-cluster-large div{background:rgba(14,138,126,.92)!important;color:#fff;font-weight:600;font-family:'IBM Plex Mono',monospace}
+.dot{width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.35)}
+.dot.hls{background:#FB7185}.dot.img{background:#F5B64B}.dot.mp4{background:#7DD3FC}.dot.yt{background:#ef4444}.dot.frame{background:#a78bfa}.dot.agent{background:#34D399;width:16px;height:16px}
+.b-partner{background:rgba(52,211,153,.16);color:#6EE7B7}
+.pstats{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.5rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted)}.pstats span{border:1px solid var(--line2);border-radius:8px;padding:.15rem .5rem}.pstats b{color:var(--text)}
+.note{margin-top:1.2rem}
+</style>
+</head><body>
+<div class="wrap">
+  <div class="top">
+    <div class="rtl">
+      <div class="kicker">Meerada Live World · preview</div>
+      <h1 data-t="h1">Type a place. <em>See it live.</em></h1>
+    </div>
+    <div class="lang"><a data-set="en" class="on">English</a>·<a data-set="he">עברית</a></div>
+  </div>
+  <form class="lbar" id="f">
+    <input id="q" autocomplete="off" data-ph="ph" placeholder="An address, a city, a road — e.g. Golden Gate Bridge">
+    <button type="submit" data-t="go">Show live</button>
+    <button type="button" class="ghost" id="me" data-t="me">Near me</button>
+  </form>
+  <div class="stats" id="stats"></div>
+  <div class="filters" id="filters">
+    <label><input type="checkbox" value="hls" checked><span data-t="fLive">Live video</span></label>
+    <label><input type="checkbox" value="mp4" checked><span data-t="fClip">Recent clip</span></label>
+    <label><input type="checkbox" value="img" checked><span data-t="fStill">Live still (refreshes)</span></label>
+    <label><input type="checkbox" value="yt" checked><span>YouTube Live</span></label>
+    <label><input type="checkbox" value="frame" checked><span>Windy</span></label>
+    <label><input type="checkbox" value="agent" checked><span data-t="fPartner">Partner cameras</span></label>
+  </div>
+  <div class="grid">
+    <div id="map"></div>
+    <div class="side">
+      <div class="card">
+        <div class="player" id="player"><div class="empty rtl" data-t="pick">Search a place or click a dot on the map.</div></div>
+        <div class="pinfo rtl" id="pinfo"></div>
+      </div>
+      <div class="card rtl">
+        <div class="h4" id="listh" data-t="nearest">Nearest cameras</div>
+        <div class="list" id="list"><div class="s" data-t="listEmpty">Results appear here.</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="note rtl" data-t="note">Public cameras only: government traffic and weather cameras and channels that publish their streams. No private cameras, no unsecured devices. Partner cameras will join through the Meerada camera agent, which blurs faces and plates on the camera's own machine before anything leaves it.</div>
+</div>
+<script>
+(function(){
+var T={
+ en:{h1:'Type a place. <em>See it live.</em>',ph:'An address, a city, a road — e.g. Golden Gate Bridge',go:'Show live',me:'Near me',fLive:'Live video',fClip:'Recent clip',fStill:'Live still (refreshes)',pick:'Search a place or click a dot on the map.',nearest:'Nearest cameras',listEmpty:'Results appear here.',notFound:'Place not found. Try another spelling.',noCams:'No public camera within 50 km yet. Showing the closest ones.',km:'km',live:'LIVE VIDEO',still:'LIVE STILL',clip:'RECENT CLIP',cams:'cameras',sources:'sources',needsKey:'needs key',upd:'updated',src:'Source',near:'near',note:'Public cameras only: government traffic and weather cameras and channels that publish their streams. No private cameras, no unsecured devices. Partner cameras will join through the Meerada camera agent, which blurs faces and plates on the camera\'s own machine before anything leaves it.',loading:'Loading cameras…',failed:'This camera is not answering right now.',fPartner:'Partner cameras',partner:'PARTNER · ANONYMIZED',activity:'activity',moving:'moving now',quiet:'quiet',moderate:'moderate',busy:'busy',faces:'faces blurred',plates:'plates blurred',anonNote:'Anonymized on the partner’s own computer before it left: faces, plates and everything that moves are blurred.'},
+ he:{h1:'מקלידים מקום. <em>רואים אותו בלייב.</em>',ph:'כתובת, עיר, כביש — למשל Golden Gate Bridge',go:'הצג לייב',me:'לידי',fLive:'וידאו חי',fClip:'קליפ אחרון',fStill:'תמונה חיה (מתרעננת)',pick:'חפשו מקום או לחצו על נקודה במפה.',nearest:'המצלמות הקרובות',listEmpty:'התוצאות יופיעו כאן.',notFound:'המקום לא נמצא. נסו כתיב אחר.',noCams:'אין עדיין מצלמה ציבורית ברדיוס 50 ק"מ. מוצגות הקרובות ביותר.',km:'ק"מ',live:'וידאו חי',still:'תמונה חיה',clip:'קליפ אחרון',cams:'מצלמות',sources:'מקורות',needsKey:'צריך מפתח',upd:'עודכן',src:'מקור',near:'ליד',note:'מצלמות ציבוריות בלבד: מצלמות תנועה ומזג אוויר ממשלתיות וערוצים שמפרסמים את השידור שלהם. אין מצלמות פרטיות ואין מכשירים לא מאובטחים. מצלמות שותפים יצטרפו דרך סוכן המצלמה של מיראדה, שמטשטש פנים ולוחיות רישוי על המחשב של המצלמה עצמה לפני שמשהו יוצא ממנו.',loading:'טוען מצלמות…',failed:'המצלמה לא עונה כרגע.',fPartner:'מצלמות שותפים',partner:'שותף · מטושטש',activity:'פעילות',moving:'בתנועה עכשיו',quiet:'שקט',moderate:'בינוני',busy:'עמוס',faces:'פנים טושטשו',plates:'לוחיות טושטשו',anonNote:'טושטש על המחשב של השותף לפני שיצא: פנים, לוחיות וכל מה שזז.'}
+};
+var lang=(localStorage.getItem('mlang')||((navigator.language||'').indexOf('he')===0?'he':'en'));
+function t(k){return (T[lang]&&T[lang][k])||T.en[k]||k}
+function applyLang(){
+  document.documentElement.setAttribute('data-lang',lang);document.documentElement.lang=lang;
+  document.querySelectorAll('[data-t]').forEach(function(el){el.innerHTML=t(el.getAttribute('data-t'))});
+  document.querySelectorAll('[data-ph]').forEach(function(el){el.placeholder=t(el.getAttribute('data-ph'))});
+  document.querySelectorAll('.lang a').forEach(function(a){a.classList.toggle('on',a.dataset.set===lang)});
+  renderStats();
+}
+document.querySelectorAll('.lang a').forEach(function(a){a.onclick=function(){lang=a.dataset.set;localStorage.setItem('mlang',lang);applyLang();if(cur)show(cur)}});
+
+var KIND={hls:'live',mp4:'clip',img:'still',yt:'live',frame:'still',agent:'partner'};
+var RELAY=(new URLSearchParams(location.search).get('relay'))||(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'http://127.0.0.1:8770':''), pstatsTimer=null;
+var BADGE={live:'b-live',clip:'b-clip',still:'b-still',partner:'b-partner'};
+var DATA=null, cams=[], cur=null, hls=null, timer=null;
+var map=L.map('map',{worldCopyJump:true,zoomControl:true,minZoom:1});map.fitBounds([[-45,-150],[68,175]]);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors'}).addTo(map);
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(map);
+var cluster=L.markerClusterGroup({chunkedLoading:true,maxClusterRadius:50,showCoverageOnHover:false});
+map.addLayer(cluster);
+var pin=null;
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function bust(u){return u+(u.indexOf('?')<0?'?':'&')+'_='+Date.now()}
+function dist(a,b,c,d){var R=6371,r=Math.PI/180,x=Math.sin((c-a)*r/2),y=Math.sin((d-b)*r/2);return 2*R*Math.asin(Math.sqrt(x*x+Math.cos(a*r)*Math.cos(c*r)*y*y))}
+function srcLabel(id){if(id==='partner')return 'Meerada Camera Agent';var s=(DATA.sources||[]).find(function(x){return x.id===id});return s?s.label+' · '+s.region:id}
+function thumb(c){if(c[5]==='agent')return RELAY+'/cam/'+c[6]+'.jpg';return c[5]==='yt'?('https://i.ytimg.com/vi/'+c[6]+'/mqdefault.jpg'):(c[7]||'')}
+
+function renderStats(){
+  var el=document.getElementById('stats');
+  if(!DATA){el.innerHTML='<span>'+t('loading')+'</span>';return}
+  var live=DATA.cams.filter(function(c){return c[5]==='hls'||c[5]==='yt'}).length;
+  var h='<span><b>'+DATA.cams.length.toLocaleString()+'</b> '+t('cams')+'</span><span><b>'+live.toLocaleString()+'</b> '+t('fLive').toLowerCase()+'</span>';
+  DATA.sources.forEach(function(s){h+='<span class="'+(s.status==='ok'?'':'off')+'" title="'+esc(s.label)+'">'+esc(s.status==='ok'?s.region:s.label)+' · '+(s.status==='ok'?'<b>'+s.count.toLocaleString()+'</b>':t('needsKey'))+'</span>'});
+  h+='<span>'+t('upd')+' '+esc((DATA.built||'').slice(0,10))+'</span>';
+  el.innerHTML=h;
+}
+
+function activeKinds(){var k={};document.querySelectorAll('#filters input').forEach(function(i){if(i.checked)k[i.value]=1});return k}
+function draw(){
+  var k=activeKinds();cluster.clearLayers();
+  var ms=[];cams.forEach(function(c){if(!k[c[5]])return;
+    var m=L.marker([c[2],c[3]],{icon:L.divIcon({className:'',html:'<div class="dot '+c[5]+'"></div>',iconSize:[12,12]})});
+    m.on('click',function(){show(c);nearest(c[2],c[3],c)});ms.push(m)});
+  cluster.addLayers(ms);
+}
+document.querySelectorAll('#filters input').forEach(function(i){i.onchange=draw});
+
+function stop(){if(hls){hls.destroy();hls=null}if(timer){clearInterval(timer);timer=null}if(pstatsTimer){clearInterval(pstatsTimer);pstatsTimer=null}document.querySelectorAll('#player img,#player video').forEach(function(m){m.onerror=null;m.removeAttribute('src')})}
+function show(c){
+  cur=c;stop();var p=document.getElementById('player'),k=c[5],u=c[6];p.innerHTML='';
+  var fail=function(){p.innerHTML='<div class="empty">'+t('failed')+'</div>'};
+  if(k==='hls'){var v=document.createElement('video');v.muted=true;v.autoplay=true;v.playsInline=true;v.controls=true;p.appendChild(v);
+    var still=function(){stop();if(c[7]){showStill(p,c[7])}else fail()};
+    if(window.Hls&&Hls.isSupported()){hls=new Hls({liveDurationInfinity:true});hls.loadSource(u);hls.attachMedia(v);hls.on(Hls.Events.ERROR,function(e,d){if(d.fatal)still()})}
+    else if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=u;v.onerror=still}else{still()}
+    v.play&&v.play().catch(function(){});
+    var mine=c;setTimeout(function(){if(cur===mine&&v.isConnected&&!(v.currentTime>0))still()},9000);
+  }else if(k==='mp4'){var v2=document.createElement('video');v2.muted=true;v2.autoplay=true;v2.loop=true;v2.playsInline=true;v2.src=bust(u);v2.onerror=function(){showStill(p,c[7])};p.appendChild(v2);
+    timer=setInterval(function(){v2.src=bust(u)},180000);
+  }else if(k==='img'){showStill(p,u);
+  }else if(k==='yt'){p.innerHTML='<iframe allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(u)+'?autoplay=1&mute=1"></iframe>';
+  }else if(k==='frame'){p.innerHTML='<iframe allowfullscreen src="'+esc(u)+'"></iframe>'
+  }else if(k==='agent'){var fu=RELAY+'/cam/'+encodeURIComponent(u)+'.jpg',mj=new Image(),busy=false;mj.alt='';mj.onerror=fail;mj.src=bust(fu);p.appendChild(mj);
+    timer=setInterval(function(){if(busy)return;busy=true;var n=new Image();n.onload=function(){mj.src=n.src;busy=false};n.onerror=function(){busy=false};n.src=bust(fu)},300);
+    pstatsTimer=setInterval(function(){partnerStats(c)},3000);setTimeout(function(){partnerStats(c)},300)}
+  var kind=KIND[k];
+  document.getElementById('pinfo').innerHTML='<h3><span class="badge '+BADGE[kind]+'">'+t(kind)+'</span>'+esc(c[1])+'</h3><div class="s">'+t('src')+': '+esc(srcLabel(c[4]))+' · '+c[2].toFixed(3)+', '+c[3].toFixed(3)+'</div>';
+  document.querySelectorAll('.item').forEach(function(el){el.classList.toggle('on',el.dataset.id===c[0])});
+}
+function partnerStats(c){fetch(RELAY+'/cams').then(function(r){return r.json()}).then(function(d){var x=d.cams.find(function(z){return z.key===c[6]});if(!x||cur!==c)return;var s=x.stats||{},a=s.avg60||{},n=s.now||{};
+  var el=document.getElementById('pstats');if(!el){el=document.createElement('div');el.id='pstats';el.className='pstats';document.getElementById('pinfo').appendChild(el)}
+  el.innerHTML='<span>'+t('activity')+' <b>'+t(s.level||'quiet')+'</b></span><span>'+t('moving')+' <b>'+(n.moving!=null?n.moving:'—')+'</b></span><span>'+t('faces')+' <b>'+(n.faces||0)+'</b></span><span>'+t('plates')+' <b>'+(n.plates||0)+'</b></span><div class="s" style="width:100%;margin-top:.2rem">'+t('anonNote')+'</div>'}).catch(function(){})}
+function showStill(p,u){var im=new Image();im.alt='';im.onerror=function(){p.innerHTML='<div class="empty">'+t('failed')+'</div>'};im.src=bust(u);p.innerHTML='';p.appendChild(im);
+  timer=setInterval(function(){var n=new Image();n.onload=function(){im.src=n.src};n.src=bust(u)},15000)}
+
+function nearest(lat,lon,sel,label){
+  var k=activeKinds();
+  var arr=cams.filter(function(c){return k[c[5]]}).map(function(c){return [dist(lat,lon,c[2],c[3]),c]}).sort(function(a,b){return a[0]-b[0]}).slice(0,24);
+  var h='',within=arr.filter(function(a){return a[0]<=50});
+  if(!within.length)h+='<div class="s" style="margin-bottom:.4rem">'+t('noCams')+'</div>';
+  arr.forEach(function(a){var c=a[1],kind=KIND[c[5]];
+    h+='<div class="item" data-id="'+esc(c[0])+'"><img loading="lazy" src="'+esc(thumb(c))+'" onerror="this.style.visibility=\'hidden\'"><div class="t"><div>'+esc(c[1])+'</div><div class="d"><span class="badge '+BADGE[kind]+'">'+t(kind)+'</span>'+a[0].toFixed(a[0]<10?1:0)+' '+t('km')+'</div></div></div>'});
+  var l=document.getElementById('list');l.innerHTML=h;
+  document.getElementById('listh').textContent=t('nearest')+(label?' · '+t('near')+' '+label:'');
+  l.querySelectorAll('.item').forEach(function(el){el.onclick=function(){var c=cams.find(function(x){return x[0]===el.dataset.id});if(c){show(c);map.setView([c[2],c[3]],Math.max(map.getZoom(),13))}}});
+  if(!sel&&arr.length){var best=arr.find(function(a){return a[1][5]==='hls'&&a[0]<=15})||arr[0];show(best[1])}
+}
+
+function goTo(lat,lon,label){
+  if(pin)map.removeLayer(pin);
+  pin=L.circleMarker([lat,lon],{radius:8,color:'#2DD4BF',weight:3,fillOpacity:.2}).addTo(map);
+  map.setView([lat,lon],12);nearest(lat,lon,null,label);
+}
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var q=document.getElementById('q').value.trim();if(!q)return;
+  var m=q.match(/^\s*(-?\d+(\.\d+)?)\s*,\s*(-?\d+(\.\d+)?)\s*$/);if(m){goTo(+m[1],+m[3],q);return}
+  fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&accept-language='+lang+'&q='+encodeURIComponent(q)).then(function(r){return r.json()}).then(function(r){
+    if(!r.length){document.getElementById('list').innerHTML='<div class="s">'+t('notFound')+'</div>';return}
+    goTo(+r[0].lat,+r[0].lon,r[0].display_name.split(',')[0]);
+  }).catch(function(){document.getElementById('list').innerHTML='<div class="s">'+t('notFound')+'</div>'});
+};
+document.getElementById('me').onclick=function(){if(!navigator.geolocation)return;navigator.geolocation.getCurrentPosition(function(p){goTo(p.coords.latitude,p.coords.longitude,'📍')})};
+
+applyLang();
+fetch('live/cameras.json').then(function(r){return r.json()}).then(function(d){DATA=d;cams=d.cams;renderStats();draw();loadPartners()});
+function loadPartners(){if(!RELAY)return;fetch(RELAY+'/cams').then(function(r){return r.json()}).then(function(d){
+  var rows=d.cams.filter(function(x){return x.online&&x.lat!=null}).map(function(x){return [x.key,x.name||x.key,+x.lat,+x.lon,'partner','agent',x.key,'']});
+  if(!rows.length)return;cams=rows.concat(DATA.cams);
+  DATA.sources=DATA.sources.filter(function(s){return s.id!=='partner'}).concat([{id:'partner',label:'Meerada Camera Agent',region:t('fPartner'),status:'ok',count:rows.length}]);renderStats();draw()}).catch(function(){})}
+})();
+</script>
+</body></html>
