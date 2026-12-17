@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T02:39Z",
+ "generated_at": "2026-12-17T09:22Z",
  "source": "openrouter public catalog",
- "count": 357,
+ "count": 356,
  "new_days": 21,
  "models": [
   {
@@ -27,18 +27,6 @@
    "age_days": 1,
    "free": false,
    "modalities": "text+image"
-  },
-  {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen: Qwen3.8 Flash Next",
-   "vendor": "qwen",
-   "price_in": 0.15,
-   "price_out": 0.5,
-   "context": 262144,
-   "created": "2026-12-15",
-   "age_days": 1,
-   "free": false,
-   "modalities": "text+image+video"
   },
   {
    "id": "scaledown/toolcall-fast:free",
@@ -104,8 +92,8 @@
    "id": "qwen/qwen4-35b-a3b",
    "name": "Qwen: Qwen4 35B A3B",
    "vendor": "qwen",
-   "price_in": 0.024,
-   "price_out": 0.144,
+   "price_in": 0.02,
+   "price_out": 0.15,
    "context": 1048576,
    "created": "2026-12-04",
    "age_days": 13,
@@ -156,7 +144,7 @@
    "price_out": 4.4,
    "context": 1048576,
    "created": "2026-12-02",
-   "age_days": 14,
+   "age_days": 15,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -204,7 +192,7 @@
    "price_out": 2.7,
    "context": 1048576,
    "created": "2026-11-30",
-   "age_days": 16,
+   "age_days": 17,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -228,7 +216,7 @@
    "price_out": 1.0,
    "context": 262144,
    "created": "2026-11-25",
-   "age_days": 21,
+   "age_days": 22,
    "free": false,
    "modalities": "text+image"
   },
@@ -612,7 +600,7 @@
    "price_out": 1.2505,
    "context": 1048576,
    "created": "2026-11-04",
-   "age_days": 42,
+   "age_days": 43,
    "free": false,
    "modalities": "text+image"
   },
@@ -716,7 +704,7 @@
    "id": "moonshotai/kimi-k3.1-pro",
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "vendor": "moonshotai",
-   "price_in": 0.21,
+   "price_in": 0.207,
    "price_out": 8.1,
    "context": 1048576,
    "created": "2026-10-23",
@@ -732,7 +720,7 @@
    "price_out": 0.6,
    "context": 1048576,
    "created": "2026-10-19",
-   "age_days": 58,
+   "age_days": 59,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -744,7 +732,7 @@
    "price_out": 0.25,
    "context": 1048576,
    "created": "2026-10-17",
-   "age_days": 60,
+   "age_days": 61,
    "free": false,
    "modalities": "text+image"
   },
@@ -756,7 +744,7 @@
    "price_out": 1.2,
    "context": 1048576,
    "created": "2026-10-17",
-   "age_days": 60,
+   "age_days": 61,
    "free": false,
    "modalities": "text+image"
   },
@@ -768,7 +756,7 @@
    "price_out": 3.0,
    "context": 262144,
    "created": "2026-10-17",
-   "age_days": 60,
+   "age_days": 61,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -776,8 +764,8 @@
    "id": "reflection/beam-1.0-501b-a23b",
    "name": "Reflection: Beam 1.0 501B A23B",
    "vendor": "reflection",
-   "price_in": 0.26,
-   "price_out": 1.0,
+   "price_in": 0.125,
+   "price_out": 0.4,
    "context": 1048576,
    "created": "2026-10-16",
    "age_days": 61,
@@ -792,7 +780,7 @@
    "price_out": 0.13,
    "context": 262144,
    "created": "2026-10-16",
-   "age_days": 61,
+   "age_days": 62,
    "free": false,
    "modalities": "text+image"
   },
@@ -1188,7 +1176,7 @@
    "price_out": 0.47,
    "context": 1000000,
    "created": "2026-09-21",
-   "age_days": 86,
+   "age_days": 87,
    "free": false,
    "modalities": "text+image+audio+video"
   },
@@ -1260,7 +1248,7 @@
    "price_out": 30.0,
    "context": 1000000,
    "created": "2026-09-11",
-   "age_days": 96,
+   "age_days": 97,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1272,7 +1260,7 @@
    "price_out": 6.0,
    "context": 1000000,
    "created": "2026-09-11",
-   "age_days": 96,
+   "age_days": 97,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -1284,7 +1272,7 @@
    "price_out": 0.48,
    "context": 1048576,
    "created": "2026-09-10",
-   "age_days": 97,
+   "age_days": 98,
    "free": false,
    "modalities": "text+image"
   },
@@ -1668,7 +1656,7 @@
    "price_out": 0.18,
    "context": 1048576,
    "created": "2026-07-31",
-   "age_days": 138,
+   "age_days": 139,
    "free": false,
    "modalities": "text"
   },
@@ -1932,7 +1920,7 @@
    "price_out": 30.0,
    "context": 1000000,
    "created": "2026-06-24",
-   "age_days": 175,
+   "age_days": 176,
    "free": false,
    "modalities": "text+image"
   },
@@ -1944,7 +1932,7 @@
    "price_out": 3.0,
    "context": 131072,
    "created": "2026-06-18",
-   "age_days": 181,
+   "age_days": 182,
    "free": false,
    "modalities": "image+text"
   },
@@ -1956,7 +1944,7 @@
    "price_out": 12.0,
    "context": 131072,
    "created": "2026-06-18",
-   "age_days": 181,
+   "age_days": 182,
    "free": false,
    "modalities": "image+text"
   },
@@ -2012,11 +2000,11 @@
    "id": "nvidia/nemotron-3-ultra-550b-a55b",
    "name": "NVIDIA: Nemotron 3 Ultra",
    "vendor": "nvidia",
-   "price_in": 0.5,
-   "price_out": 2.2,
+   "price_in": 0.3,
+   "price_out": 1.2,
    "context": 262144,
    "created": "2026-06-04",
-   "age_days": 195,
+   "age_days": 196,
    "free": false,
    "modalities": "text"
   },
@@ -2028,7 +2016,7 @@
    "price_out": 0.0,
    "context": 1000000,
    "created": "2026-06-04",
-   "age_days": 195,
+   "age_days": 196,
    "free": true,
    "modalities": "text"
   },
@@ -2184,7 +2172,7 @@
    "price_out": 1.8,
    "context": 1000000,
    "created": "2026-04-27",
-   "age_days": 233,
+   "age_days": 234,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2196,7 +2184,7 @@
    "price_out": 1.125,
    "context": 1000000,
    "created": "2026-04-27",
-   "age_days": 233,
+   "age_days": 234,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2208,7 +2196,7 @@
    "price_out": 0.9,
    "context": 262144,
    "created": "2026-04-27",
-   "age_days": 233,
+   "age_days": 234,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2265,10 +2253,10 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "vendor": "deepseek",
    "price_in": 0.8882,
-   "price_out": 1.5239,
+   "price_out": 1.5082,
    "context": 1048576,
    "created": "2026-04-24",
-   "age_days": 236,
+   "age_days": 237,
    "free": false,
    "modalities": "text"
   },
@@ -2280,7 +2268,7 @@
    "price_out": 0.18,
    "context": 1048576,
    "created": "2026-04-24",
-   "age_days": 236,
+   "age_days": 237,
    "free": false,
    "modalities": "text"
   },
@@ -2304,7 +2292,7 @@
    "price_out": -1000000.0,
    "context": 2000000,
    "created": "2026-04-21",
-   "age_days": 239,
+   "age_days": 240,
    "free": false,
    "modalities": "text"
   },
@@ -2360,8 +2348,8 @@
    "id": "google/gemma-4-26b-a4b-it",
    "name": "Google: Gemma 4 26B A4B ",
    "vendor": "google",
-   "price_in": 0.0765,
-   "price_out": 0.2295,
+   "price_in": 0.09,
+   "price_out": 0.27,
    "context": 262144,
    "created": "2026-04-03",
    "age_days": 257,
@@ -2640,7 +2628,7 @@
    "price_out": 1.5,
    "context": 1048576,
    "created": "2026-03-03",
-   "age_days": 288,
+   "age_days": 289,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -2796,7 +2784,7 @@
    "price_out": 1.56,
    "context": 1000000,
    "created": "2026-02-16",
-   "age_days": 303,
+   "age_days": 304,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2808,7 +2796,7 @@
    "price_out": 3.0,
    "context": 262144,
    "created": "2026-02-16",
-   "age_days": 303,
+   "age_days": 304,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2868,7 +2856,7 @@
    "price_out": 0.0,
    "context": 200000,
    "created": "2026-02-01",
-   "age_days": 318,
+   "age_days": 319,
    "free": true,
    "modalities": "text+image"
   },
@@ -2880,7 +2868,7 @@
    "price_out": 2.5,
    "context": 262144,
    "created": "2026-01-27",
-   "age_days": 323,
+   "age_days": 324,
    "free": false,
    "modalities": "text+image"
   },
@@ -2952,7 +2940,7 @@
    "price_out": 1.75,
    "context": 202752,
    "created": "2025-12-22",
-   "age_days": 359,
+   "age_days": 360,
    "free": false,
    "modalities": "text"
   },
@@ -3048,7 +3036,7 @@
    "price_out": -1000000.0,
    "context": 128000,
    "created": "2025-12-05",
-   "age_days": 376,
+   "age_days": 377,
    "free": false,
    "modalities": "text"
   },
@@ -3876,7 +3864,7 @@
    "price_out": 0.16,
    "context": 131072,
    "created": "2025-03-12",
-   "age_days": 644,
+   "age_days": 645,
    "free": false,
    "modalities": "text+image"
   },
@@ -3996,7 +3984,7 @@
    "price_out": 0.14,
    "context": 16384,
    "created": "2025-01-10",
-   "age_days": 705,
+   "age_days": 706,
    "free": false,
    "modalities": "text"
   },
@@ -4020,7 +4008,7 @@
    "price_out": 0.15,
    "context": 128000,
    "created": "2024-12-14",
-   "age_days": 732,
+   "age_days": 733,
    "free": false,
    "modalities": "text"
   },
