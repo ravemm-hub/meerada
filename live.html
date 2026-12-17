@@ -13,6 +13,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<script src="assets/live-ai.js"></script>
 <style>
 .wrap{max-width:1320px}
 html[data-lang=he] .rtl{direction:rtl;text-align:right}
@@ -57,6 +58,21 @@ html[data-lang=he] .rtl{direction:rtl;text-align:right}
 .b-partner{background:rgba(52,211,153,.16);color:#6EE7B7}
 .pstats{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.5rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted)}.pstats span{border:1px solid var(--line2);border-radius:8px;padding:.15rem .5rem}.pstats b{color:var(--text)}
 .note{margin-top:1.2rem}
+.ai-ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.ai-hud{position:absolute;top:8px;left:8px;z-index:3;background:rgba(9,13,22,.72);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:.25rem .55rem;font:600 .72rem "IBM Plex Mono",monospace;color:#EEF2F8;display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;max-width:calc(100% - 16px)}
+.ai-hud .ai-live{color:#34D399}.ai-hud .ai-fps{color:#8B96AB;font-weight:400}
+.player:fullscreen{aspect-ratio:auto}.player:fullscreen .ai-hud{font-size:1rem}
+.ai-ctl{display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.55rem}
+.ai-ctl button{font:500 .72rem "IBM Plex Sans",sans-serif;border:1px solid var(--line2);background:var(--panel2);color:var(--muted);border-radius:999px;padding:.2rem .6rem;cursor:pointer}
+.ai-ctl button.on{color:var(--text);border-color:#34D399;background:rgba(52,211,153,.1)}
+.ai-stats{margin-top:.55rem;font-size:.82rem}
+.ai-stats .ai-h{font:600 .68rem "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.3rem}
+.ai-row{display:flex;align-items:center;gap:.4rem;padding:.18rem 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.ai-row i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.ai-row b{margin-left:auto;font-variant-numeric:tabular-nums}.ai-row span{color:var(--muted);font:.72rem "IBM Plex Mono",monospace;min-width:5.5rem;text-align:end}
+html[data-lang=he] .ai-row b{margin-left:0;margin-right:auto}
+.ai-foot{margin-top:.35rem;color:var(--muted);font:.72rem "IBM Plex Mono",monospace}.ai-foot b{color:var(--text)}
+.stats span[data-src]{cursor:pointer;transition:.15s}.stats span[data-src]:hover{border-color:var(--teal);color:var(--text)}
 .lbar{position:relative}
 .mic{width:52px;padding:0!important;font-size:1.15rem!important}.mic.rec{background:#FB7185!important;color:#fff!important;animation:p 1.2s infinite}
 @keyframes p{50%{opacity:.6}}
@@ -113,7 +129,9 @@ html[data-lang=he] .sugg .k{margin-left:0;margin-right:auto}
     <div class="side">
       <div class="card">
         <div class="player" id="player"><div class="empty rtl" data-t="pick">Search a place or click a dot on the map.</div></div>
+        <div class="ai-ctl" id="aictl"></div>
         <div class="pinfo rtl" id="pinfo"></div>
+        <div class="ai-stats rtl" id="aistats"></div>
       </div>
       <div class="card rtl">
         <div class="h4" id="listh" data-t="nearest">Nearest cameras</div>
@@ -136,7 +154,7 @@ function applyLang(){
   document.querySelectorAll('[data-t]').forEach(function(el){el.innerHTML=t(el.getAttribute('data-t'))});
   document.querySelectorAll('[data-ph]').forEach(function(el){el.placeholder=t(el.getAttribute('data-ph'))});
   document.querySelectorAll('.lang a').forEach(function(a){a.classList.toggle('on',a.dataset.set===lang)});
-  renderStats();
+  renderStats();if(window.LiveAI)LiveAI.setLang(lang);
 }
 document.querySelectorAll('.lang a').forEach(function(a){a.onclick=function(){lang=a.dataset.set;localStorage.setItem('mlang',lang);applyLang();if(cur)show(cur)}});
 
@@ -162,9 +180,15 @@ function renderStats(){
   if(!DATA){el.innerHTML='<span>'+t('loading')+'</span>';return}
   var live=DATA.cams.filter(function(c){return c[5]==='hls'||c[5]==='yt'}).length;
   var h='<span><b>'+DATA.cams.length.toLocaleString()+'</b> '+t('cams')+'</span><span><b>'+live.toLocaleString()+'</b> '+t('fLive').toLowerCase()+'</span>';
-  DATA.sources.forEach(function(s){h+='<span class="'+(s.status==='ok'?'':'off')+'" title="'+esc(s.label)+'">'+esc(s.status==='ok'?s.region:s.label)+' · '+(s.status==='ok'?'<b>'+s.count.toLocaleString()+'</b>':t('needsKey'))+'</span>'});
+  DATA.sources.forEach(function(s){h+='<span '+(s.status==='ok'?'data-src="'+esc(s.id)+'"':'')+' class="'+(s.status==='ok'?'':'off')+'" title="'+esc(s.label)+'">'+esc(s.status==='ok'?s.region:s.label)+' · '+(s.status==='ok'?'<b>'+s.count.toLocaleString()+'</b>':t('needsKey'))+'</span>'});
   h+='<span>'+t('upd')+' '+esc((DATA.built||'').slice(0,10))+'</span>';
   el.innerHTML=h;
+  el.querySelectorAll('span[data-src]').forEach(function(sp){sp.onclick=function(){
+    var pts=cams.filter(function(c){return c[4]===sp.dataset.src}).map(function(c){return [c[2],c[3]]});if(!pts.length)return;
+    MODE=null;document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});draw();
+    map.flyToBounds(L.latLngBounds(pts),{padding:[30,30],duration:1.6,maxZoom:12});
+    var mid=pts[Math.floor(pts.length/2)];setTimeout(function(){var b=map.getCenter();nearest(b.lat,b.lng,null,sp.textContent.split(' · ').slice(0,-1).join(' · '))},1700);
+    document.getElementById('map').scrollIntoView({behavior:'smooth',block:'center'})}});
 }
 
 function activeKinds(){var k={};document.querySelectorAll('#filters input').forEach(function(i){if(i.checked)k[i.value]=1});return k}
@@ -186,17 +210,18 @@ function draw(){
 }
 document.querySelectorAll('#filters input').forEach(function(i){i.onchange=draw});
 
-function stop(){if(hls){hls.destroy();hls=null}if(timer){clearInterval(timer);timer=null}if(pstatsTimer){clearInterval(pstatsTimer);pstatsTimer=null}document.querySelectorAll('#player img,#player video').forEach(function(m){m.onerror=null;m.removeAttribute('src')})}
+function stop(){if(window.LiveAI)LiveAI.detach();if(hls){hls.destroy();hls=null}if(timer){clearInterval(timer);timer=null}if(pstatsTimer){clearInterval(pstatsTimer);pstatsTimer=null}document.querySelectorAll('#player img,#player video').forEach(function(m){m.onerror=null;m.removeAttribute('src')})}
 function show(c){
   cur=c;stop();var p=document.getElementById('player'),k=c[5],u=c[6];p.innerHTML='';
   var fail=function(){p.innerHTML='<div class="empty">'+t('failed')+'</div>'};
-  if(k==='hls'){var v=document.createElement('video');v.muted=true;v.autoplay=true;v.playsInline=true;v.controls=true;p.appendChild(v);
+  var ai=function(m){if(window.LiveAI)LiveAI.attach(m,p,{lang:lang,statsEl:document.getElementById('aistats'),controlsEl:document.getElementById('aictl')})};
+  if(k==='hls'){var v=document.createElement('video');v.muted=true;v.autoplay=true;v.playsInline=true;v.crossOrigin='anonymous';p.appendChild(v);ai(v);
     var still=function(){stop();if(c[7]){showStill(p,c[7])}else fail()};
     if(window.Hls&&Hls.isSupported()){hls=new Hls({liveDurationInfinity:true});hls.loadSource(u);hls.attachMedia(v);hls.on(Hls.Events.ERROR,function(e,d){if(d.fatal)still()})}
     else if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=u;v.onerror=still}else{still()}
     v.play&&v.play().catch(function(){});
-    var mine=c;setTimeout(function(){if(cur===mine&&v.isConnected&&!(v.currentTime>0))still()},9000);
-  }else if(k==='mp4'){var v2=document.createElement('video');v2.muted=true;v2.autoplay=true;v2.loop=true;v2.playsInline=true;v2.src=bust(u);v2.onerror=function(){showStill(p,c[7])};p.appendChild(v2);
+    var mine=c;setTimeout(function(){if(cur===mine&&v.isConnected&&v.readyState<2&&!(v.currentTime>0))still()},15000);
+  }else if(k==='mp4'){var v2=document.createElement('video');v2.muted=true;v2.autoplay=true;v2.loop=true;v2.playsInline=true;v2.crossOrigin='anonymous';v2.src=bust(u);v2.onerror=function(){showStill(p,c[7])};p.appendChild(v2);ai(v2);
     timer=setInterval(function(){v2.src=bust(u)},180000);
   }else if(k==='img'){showStill(p,u);
   }else if(k==='yt'){p.innerHTML='<iframe allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(u)+'?autoplay=1&mute=1"></iframe>';
@@ -213,8 +238,11 @@ function show(c){
 function partnerStats(c){fetch(RELAY+'/cams').then(function(r){return r.json()}).then(function(d){var x=d.cams.find(function(z){return z.key===c[6]});if(!x||cur!==c)return;var s=x.stats||{},a=s.avg60||{},n=s.now||{};
   var el=document.getElementById('pstats');if(!el){el=document.createElement('div');el.id='pstats';el.className='pstats';document.getElementById('pinfo').appendChild(el)}
   el.innerHTML='<span>'+t('activity')+' <b>'+t(s.level||'quiet')+'</b></span><span>'+t('moving')+' <b>'+(n.moving!=null?n.moving:'—')+'</b></span><span>'+t('faces')+' <b>'+(n.faces||0)+'</b></span><span>'+t('plates')+' <b>'+(n.plates||0)+'</b></span><div class="s" style="width:100%;margin-top:.2rem">'+t('anonNote')+'</div>'}).catch(function(){})}
-function showStill(p,u){var im=new Image();im.alt='';im.onerror=function(){p.innerHTML='<div class="empty">'+t('failed')+'</div>'};im.src=bust(u);p.innerHTML='';p.appendChild(im);
-  timer=setInterval(function(){var n=new Image();n.onload=function(){im.src=n.src};n.src=bust(u)},15000)}
+function showStill(p,u,plain){var im=new Image();im.alt='';if(!plain)im.crossOrigin='anonymous';
+  im.onerror=function(){if(!plain){if(timer){clearInterval(timer);timer=null}if(window.LiveAI)LiveAI.detach();showStill(p,u,true)}else p.innerHTML='<div class="empty">'+t('failed')+'</div>'};
+  im.src=bust(u);p.innerHTML='';p.appendChild(im);
+  if(!plain&&window.LiveAI)LiveAI.attach(im,p,{lang:lang,statsEl:document.getElementById('aistats'),controlsEl:document.getElementById('aictl')});
+  timer=setInterval(function(){var n=new Image();if(!plain)n.crossOrigin='anonymous';n.onload=function(){im.src=n.src};n.src=bust(u)},15000)}
 
 function nearest(lat,lon,sel,label){
   var k=activeKinds();
