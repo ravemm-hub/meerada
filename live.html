@@ -57,6 +57,23 @@ html[data-lang=he] .rtl{direction:rtl;text-align:right}
 .b-partner{background:rgba(52,211,153,.16);color:#6EE7B7}
 .pstats{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.5rem;font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted)}.pstats span{border:1px solid var(--line2);border-radius:8px;padding:.15rem .5rem}.pstats b{color:var(--text)}
 .note{margin-top:1.2rem}
+.lbar{position:relative}
+.mic{width:52px;padding:0!important;font-size:1.15rem!important}.mic.rec{background:#FB7185!important;color:#fff!important;animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.6}}
+.sugg{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:1200;background:#111827;border:1px solid var(--line2);border-radius:14px;overflow:hidden;display:none;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.sugg div{padding:.55rem .9rem;cursor:pointer;display:flex;gap:.6rem;align-items:center;font-size:.9rem}
+.sugg div:hover,.sugg div.on{background:var(--panel2)}
+.sugg .k{font-family:"IBM Plex Mono",monospace;font-size:.66rem;color:var(--muted);margin-left:auto}
+html[data-lang=he] .sugg .k{margin-left:0;margin-right:auto}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;margin:.7rem 0 .2rem}
+.chip{font:inherit;font-size:.82rem;border:1px solid var(--line2);background:var(--panel);color:var(--text);border-radius:999px;padding:.35rem .85rem;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--teal);transform:translateY(-1px)}
+.chip.on{background:rgba(45,212,191,.14);border-color:var(--teal)}
+.chip .n{font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted);margin-left:.35rem}
+.dot.ai{background:#34D399;width:20px;height:20px;box-shadow:0 0 0 4px rgba(52,211,153,.35),0 0 18px rgba(52,211,153,.8)}
+.ailink{display:inline-block;margin-top:.5rem;font-size:.85rem;font-weight:600;color:#05201C;background:#34D399;border-radius:10px;padding:.35rem .8rem;text-decoration:none}
+.tele{position:fixed;inset:0;pointer-events:none;z-index:2000;display:flex;align-items:center;justify-content:center;font:800 clamp(1.4rem,4vw,2.6rem) Archivo,sans-serif;color:#fff;text-shadow:0 4px 30px rgba(45,212,191,.8);opacity:0;transition:opacity .4s}
+.tele.on{opacity:1}
 </style>
 </head><body>
 <div class="wrap">
@@ -69,9 +86,19 @@ html[data-lang=he] .rtl{direction:rtl;text-align:right}
   </div>
   <form class="lbar" id="f">
     <input id="q" autocomplete="off" data-ph="ph" placeholder="An address, a city, a road — e.g. Golden Gate Bridge">
+    <button type="button" class="ghost mic" id="mic" title="Voice">🎤</button>
     <button type="submit" data-t="go">Show live</button>
     <button type="button" class="ghost" id="me" data-t="me">Near me</button>
+    <div class="sugg" id="sugg"></div>
   </form>
+  <div class="chips" id="chips">
+    <button class="chip" data-c="tele">🎲 <span data-t="cTele">Teleport me</span></button>
+    <button class="chip" data-c="golden">🌅 <span data-t="cGolden">Sunrise / sunset now</span><span class="n"></span></button>
+    <button class="chip" data-c="night">🌙 <span data-t="cNight">Night now</span><span class="n"></span></button>
+    <button class="chip" data-c="day">☀️ <span data-t="cDay">Daylight now</span><span class="n"></span></button>
+    <button class="chip" data-c="ai">📊 <span data-t="cAi">AI analysing live</span><span class="n"></span></button>
+  </div>
+  <div class="tele" id="tele"></div>
   <div class="stats" id="stats"></div>
   <div class="filters" id="filters">
     <label><input type="checkbox" value="hls" checked><span data-t="fLive">Live video</span></label>
@@ -99,8 +126,8 @@ html[data-lang=he] .rtl{direction:rtl;text-align:right}
 <script>
 (function(){
 var T={
- en:{h1:'Type a place. <em>See it live.</em>',ph:'An address, a city, a road — e.g. Golden Gate Bridge',go:'Show live',me:'Near me',fLive:'Live video',fClip:'Recent clip',fStill:'Live still (refreshes)',pick:'Search a place or click a dot on the map.',nearest:'Nearest cameras',listEmpty:'Results appear here.',notFound:'Place not found. Try another spelling.',noCams:'No public camera within 50 km yet. Showing the closest ones.',km:'km',live:'LIVE VIDEO',still:'LIVE STILL',clip:'RECENT CLIP',cams:'cameras',sources:'sources',needsKey:'needs key',upd:'updated',src:'Source',near:'near',note:'Public cameras only: government traffic and weather cameras and channels that publish their streams. No private cameras, no unsecured devices. Partner cameras will join through the Meerada camera agent, which blurs faces and plates on the camera\'s own machine before anything leaves it.',loading:'Loading cameras…',failed:'This camera is not answering right now.',fPartner:'Partner cameras',partner:'PARTNER · ANONYMIZED',activity:'activity',moving:'moving now',quiet:'quiet',moderate:'moderate',busy:'busy',faces:'faces blurred',plates:'plates blurred',anonNote:'Anonymized on the partner’s own computer before it left: faces, plates and everything that moves are blurred.'},
- he:{h1:'מקלידים מקום. <em>רואים אותו בלייב.</em>',ph:'כתובת, עיר, כביש — למשל Golden Gate Bridge',go:'הצג לייב',me:'לידי',fLive:'וידאו חי',fClip:'קליפ אחרון',fStill:'תמונה חיה (מתרעננת)',pick:'חפשו מקום או לחצו על נקודה במפה.',nearest:'המצלמות הקרובות',listEmpty:'התוצאות יופיעו כאן.',notFound:'המקום לא נמצא. נסו כתיב אחר.',noCams:'אין עדיין מצלמה ציבורית ברדיוס 50 ק"מ. מוצגות הקרובות ביותר.',km:'ק"מ',live:'וידאו חי',still:'תמונה חיה',clip:'קליפ אחרון',cams:'מצלמות',sources:'מקורות',needsKey:'צריך מפתח',upd:'עודכן',src:'מקור',near:'ליד',note:'מצלמות ציבוריות בלבד: מצלמות תנועה ומזג אוויר ממשלתיות וערוצים שמפרסמים את השידור שלהם. אין מצלמות פרטיות ואין מכשירים לא מאובטחים. מצלמות שותפים יצטרפו דרך סוכן המצלמה של מיראדה, שמטשטש פנים ולוחיות רישוי על המחשב של המצלמה עצמה לפני שמשהו יוצא ממנו.',loading:'טוען מצלמות…',failed:'המצלמה לא עונה כרגע.',fPartner:'מצלמות שותפים',partner:'שותף · מטושטש',activity:'פעילות',moving:'בתנועה עכשיו',quiet:'שקט',moderate:'בינוני',busy:'עמוס',faces:'פנים טושטשו',plates:'לוחיות טושטשו',anonNote:'טושטש על המחשב של השותף לפני שיצא: פנים, לוחיות וכל מה שזז.'}
+ en:{cTele:'Teleport me',cGolden:'Sunrise / sunset now',cNight:'Night now',cDay:'Daylight now',cAi:'AI analysing live',aiOpen:'Open the live AI analysis',teleTo:'Teleporting to',camsWord:'camera',placeWord:'place',listen:'Listening…',h1:'Type a place. <em>See it live.</em>',ph:'An address, a city, a road — e.g. Golden Gate Bridge',go:'Show live',me:'Near me',fLive:'Live video',fClip:'Recent clip',fStill:'Live still (refreshes)',pick:'Search a place or click a dot on the map.',nearest:'Nearest cameras',listEmpty:'Results appear here.',notFound:'Place not found. Try another spelling.',noCams:'No public camera within 50 km yet. Showing the closest ones.',km:'km',live:'LIVE VIDEO',still:'LIVE STILL',clip:'RECENT CLIP',cams:'cameras',sources:'sources',needsKey:'needs key',upd:'updated',src:'Source',near:'near',note:'Public cameras only: government traffic and weather cameras and channels that publish their streams. No private cameras, no unsecured devices. Partner cameras will join through the Meerada camera agent, which blurs faces and plates on the camera\'s own machine before anything leaves it.',loading:'Loading cameras…',failed:'This camera is not answering right now.',fPartner:'Partner cameras',partner:'PARTNER · ANONYMIZED',activity:'activity',moving:'moving now',quiet:'quiet',moderate:'moderate',busy:'busy',faces:'faces blurred',plates:'plates blurred',anonNote:'Anonymized on the partner’s own computer before it left: faces, plates and everything that moves are blurred.'},
+ he:{cTele:'שגר אותי',cGolden:'זריחה / שקיעה עכשיו',cNight:'לילה עכשיו',cDay:'יום עכשיו',cAi:'AI מנתח בלייב',aiOpen:'לניתוח ה-AI החי',teleTo:'משגר אל',camsWord:'מצלמה',placeWord:'מקום',listen:'מקשיב…',h1:'מקלידים מקום. <em>רואים אותו בלייב.</em>',ph:'כתובת, עיר, כביש — למשל Golden Gate Bridge',go:'הצג לייב',me:'לידי',fLive:'וידאו חי',fClip:'קליפ אחרון',fStill:'תמונה חיה (מתרעננת)',pick:'חפשו מקום או לחצו על נקודה במפה.',nearest:'המצלמות הקרובות',listEmpty:'התוצאות יופיעו כאן.',notFound:'המקום לא נמצא. נסו כתיב אחר.',noCams:'אין עדיין מצלמה ציבורית ברדיוס 50 ק"מ. מוצגות הקרובות ביותר.',km:'ק"מ',live:'וידאו חי',still:'תמונה חיה',clip:'קליפ אחרון',cams:'מצלמות',sources:'מקורות',needsKey:'צריך מפתח',upd:'עודכן',src:'מקור',near:'ליד',note:'מצלמות ציבוריות בלבד: מצלמות תנועה ומזג אוויר ממשלתיות וערוצים שמפרסמים את השידור שלהם. אין מצלמות פרטיות ואין מכשירים לא מאובטחים. מצלמות שותפים יצטרפו דרך סוכן המצלמה של מיראדה, שמטשטש פנים ולוחיות רישוי על המחשב של המצלמה עצמה לפני שמשהו יוצא ממנו.',loading:'טוען מצלמות…',failed:'המצלמה לא עונה כרגע.',fPartner:'מצלמות שותפים',partner:'שותף · מטושטש',activity:'פעילות',moving:'בתנועה עכשיו',quiet:'שקט',moderate:'בינוני',busy:'עמוס',faces:'פנים טושטשו',plates:'לוחיות טושטשו',anonNote:'טושטש על המחשב של השותף לפני שיצא: פנים, לוחיות וכל מה שזז.'}
 };
 var lang=(localStorage.getItem('mlang')||((navigator.language||'').indexOf('he')===0?'he':'en'));
 function t(k){return (T[lang]&&T[lang][k])||T.en[k]||k}
@@ -141,9 +168,18 @@ function renderStats(){
 }
 
 function activeKinds(){var k={};document.querySelectorAll('#filters input').forEach(function(i){if(i.checked)k[i.value]=1});return k}
+var MODE=null,FEEDS=[];
+function sunElev(lat,lon,d){var r=Math.PI/180,n=d/86400000-10957.5,L=(280.46+.9856474*n)%360,g=(357.528+.9856003*n)%360,
+  lam=L+1.915*Math.sin(g*r)+.02*Math.sin(2*g*r),eps=23.439-4e-7*n,ra=Math.atan2(Math.cos(eps*r)*Math.sin(lam*r),Math.cos(lam*r))/r,
+  dec=Math.asin(Math.sin(eps*r)*Math.sin(lam*r))/r,gmst=(18.697374558+24.06570982441908*n)%24,ha=(gmst*15+lon-ra)*r;
+  return Math.asin(Math.sin(lat*r)*Math.sin(dec*r)+Math.cos(lat*r)*Math.cos(dec*r)*Math.cos(ha))/r}
+function modeOk(c,now){if(!MODE)return true;var e=sunElev(c[2],c[3],now);
+  return MODE==='golden'?(e>-5&&e<7):MODE==='night'?e<-6:MODE==='day'?e>7:true}
+function chipCounts(){if(!cams.length)return;var now=Date.now(),g=0,n=0,d=0;cams.forEach(function(c){var e=sunElev(c[2],c[3],now);if(e>-5&&e<7)g++;else if(e<-6)n++;else if(e>7)d++});
+  var set=function(k,v){var el=document.querySelector('.chip[data-c='+k+'] .n');if(el)el.textContent=v.toLocaleString()};set('golden',g);set('night',n);set('day',d);set('ai',FEEDS.length);var ab=document.querySelector('.chip[data-c=ai]');if(ab)ab.style.display=FEEDS.length?'':'none'}
 function draw(){
-  var k=activeKinds();cluster.clearLayers();
-  var ms=[];cams.forEach(function(c){if(!k[c[5]])return;
+  var k=activeKinds(),now=Date.now();cluster.clearLayers();
+  var ms=[];cams.forEach(function(c){if(!k[c[5]]||!modeOk(c,now))return;
     var m=L.marker([c[2],c[3]],{icon:L.divIcon({className:'',html:'<div class="dot '+c[5]+'"></div>',iconSize:[12,12]})});
     m.on('click',function(){show(c);nearest(c[2],c[3],c)});ms.push(m)});
   cluster.addLayers(ms);
@@ -169,7 +205,9 @@ function show(c){
     timer=setInterval(function(){if(busy)return;busy=true;var n=new Image();n.onload=function(){mj.src=n.src;busy=false};n.onerror=function(){busy=false};n.src=bust(fu)},300);
     pstatsTimer=setInterval(function(){partnerStats(c)},3000);setTimeout(function(){partnerStats(c)},300)}
   var kind=KIND[k];
-  document.getElementById('pinfo').innerHTML='<h3><span class="badge '+BADGE[kind]+'">'+t(kind)+'</span>'+esc(c[1])+'</h3><div class="s">'+t('src')+': '+esc(srcLabel(c[4]))+' · '+c[2].toFixed(3)+', '+c[3].toFixed(3)+'</div>';
+  var fd=FEEDS.find(function(f){return f.cam===c[0]});
+  document.getElementById('pinfo').innerHTML='<h3><span class="badge '+BADGE[kind]+'">'+t(kind)+'</span>'+esc(c[1])+'</h3><div class="s">'+t('src')+': '+esc(srcLabel(c[4]))+' · '+c[2].toFixed(3)+', '+c[3].toFixed(3)+'</div>'+
+    (fd?'<a class="ailink" href="analyst.html?f='+encodeURIComponent(fd.slug)+'">📊 '+t('aiOpen')+(fd.ped_h!=null?' · '+fd.ped_h+'🚶/h · '+fd.veh_h+'🚗/h':'')+'</a>':'');
   document.querySelectorAll('.item').forEach(function(el){el.classList.toggle('on',el.dataset.id===c[0])});
 }
 function partnerStats(c){fetch(RELAY+'/cams').then(function(r){return r.json()}).then(function(d){var x=d.cams.find(function(z){return z.key===c[6]});if(!x||cur!==c)return;var s=x.stats||{},a=s.avg60||{},n=s.now||{};
@@ -194,9 +232,9 @@ function nearest(lat,lon,sel,label){
 function goTo(lat,lon,label){
   if(pin)map.removeLayer(pin);
   pin=L.circleMarker([lat,lon],{radius:8,color:'#2DD4BF',weight:3,fillOpacity:.2}).addTo(map);
-  map.setView([lat,lon],12);nearest(lat,lon,null,label);
+  map.flyTo([lat,lon],13,{duration:1.6});nearest(lat,lon,null,label);
 }
-document.getElementById('f').onsubmit=function(e){e.preventDefault();var q=document.getElementById('q').value.trim();if(!q)return;
+document.getElementById('f').onsubmit=function(e){e.preventDefault();sg.style.display='none';var q=document.getElementById('q').value.trim();if(!q)return;
   var m=q.match(/^\s*(-?\d+(\.\d+)?)\s*,\s*(-?\d+(\.\d+)?)\s*$/);if(m){goTo(+m[1],+m[3],q);return}
   fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&accept-language='+lang+'&q='+encodeURIComponent(q)).then(function(r){return r.json()}).then(function(r){
     if(!r.length){document.getElementById('list').innerHTML='<div class="s">'+t('notFound')+'</div>';return}
@@ -206,7 +244,47 @@ document.getElementById('f').onsubmit=function(e){e.preventDefault();var q=docum
 document.getElementById('me').onclick=function(){if(!navigator.geolocation)return;navigator.geolocation.getCurrentPosition(function(p){goTo(p.coords.latitude,p.coords.longitude,'📍')})};
 
 applyLang();
-fetch('live/cameras.json').then(function(r){return r.json()}).then(function(d){DATA=d;cams=d.cams;renderStats();draw();loadPartners()});
+fetch('live/cameras.json').then(function(r){return r.json()}).then(function(d){DATA=d;cams=d.cams;renderStats();draw();loadPartners();chipCounts();loadFeeds()});
+var aiLayer=L.layerGroup().addTo(map);
+function loadFeeds(){fetch('live/feeds/index.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(ix){
+  FEEDS=(ix.feeds||[]).filter(function(f){return f.lat!=null&&f.updated&&Date.now()/1000-f.updated<900});aiLayer.clearLayers();
+  FEEDS.forEach(function(f){L.marker([f.lat,f.lon],{zIndexOffset:1000,icon:L.divIcon({className:'',html:'<div class="dot ai"></div>',iconSize:[20,20]})}).addTo(aiLayer)
+    .bindTooltip('📊 '+esc(f.name)+(f.ped_h!=null?' · '+f.ped_h+'🚶/h · '+f.veh_h+'🚗/h':'')).on('click',function(){var c=cams.find(function(x){return x[0]===f.cam});if(c){show(c);nearest(c[2],c[3],c)}})});
+  chipCounts()}).catch(function(){})}
+setInterval(function(){chipCounts();if(MODE&&MODE!=='ai')draw()},60000);
+function teleport(){
+  var now=Date.now(),pool=cams.filter(function(c){return c[5]==='hls'&&modeOk(c,now)});if(!pool.length)pool=cams.filter(function(c){return c[5]==='hls'});
+  var c=pool[Math.floor(Math.random()*pool.length)],tl=document.getElementById('tele');
+  tl.textContent='🎲 '+t('teleTo')+' '+c[1];tl.classList.add('on');setTimeout(function(){tl.classList.remove('on')},1700);
+  map.flyTo([c[2],c[3]],14,{duration:2.2});setTimeout(function(){show(c);nearest(c[2],c[3],c)},900);
+}
+document.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){var m=b.dataset.c;
+  if(m==='tele'){teleport();return}
+  if(m==='ai'){if(!FEEDS.length)return;var f=FEEDS[Math.floor(Math.random()*FEEDS.length)];location.href='analyst.html?f='+encodeURIComponent(f.slug);return}
+  MODE=MODE===m?null:m;document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x.dataset.c===MODE)});draw();
+  if(MODE){map.flyTo([20,0],2,{duration:1.2})}}});
+// instant suggestions: cameras by name (local) + places (OpenStreetMap)
+var sg=document.getElementById('sugg'),qi=document.getElementById('q'),sgT=null,sgItems=[],sgOn=-1;
+function sgRender(){sg.innerHTML=sgItems.map(function(it,i){return '<div data-i="'+i+'" class="'+(i===sgOn?'on':'')+'">'+it.ic+' '+esc(it.label)+'<span class="k">'+esc(it.k)+'</span></div>'}).join('');sg.style.display=sgItems.length?'block':'none';
+  sg.querySelectorAll('div').forEach(function(d){d.onmousedown=function(e){e.preventDefault();sgPick(sgItems[+d.dataset.i])}})}
+function sgPick(it){sg.style.display='none';qi.value=it.label;if(it.cam){var c=it.cam;if(pin)map.removeLayer(pin);map.flyTo([c[2],c[3]],15,{duration:1.4});show(c);nearest(c[2],c[3],c)}else goTo(it.lat,it.lon,it.label.split(',')[0])}
+qi.addEventListener('input',function(){var q=qi.value.trim().toLowerCase();clearTimeout(sgT);if(q.length<2){sgItems=[];sgRender();return}
+  var local=cams.filter(function(c){return c[1]&&c[1].toLowerCase().indexOf(q)>=0}).sort(function(a,b){return (b[5]==='hls')-(a[5]==='hls')}).slice(0,5)
+    .map(function(c){return {ic:c[5]==='hls'?'🔴':'📷',label:c[1],k:t(KIND[c[5]]),cam:c}});
+  sgItems=local;sgOn=-1;sgRender();
+  sgT=setTimeout(function(){fetch('https://nominatim.openstreetmap.org/search?format=json&limit=5&accept-language='+lang+'&q='+encodeURIComponent(qi.value.trim())).then(function(r){return r.json()}).then(function(r){
+    if(qi.value.trim().toLowerCase()!==q)return;
+    var seen={};sgItems=r.map(function(p){return {ic:'📍',label:p.display_name,k:t('placeWord'),lat:+p.lat,lon:+p.lon}}).filter(function(x){var k=x.label.split(',').slice(0,3).join(',');if(seen[k])return false;seen[k]=1;return true}).concat(local).slice(0,8);sgRender()}).catch(function(){})},350)});
+qi.addEventListener('keydown',function(e){if(sg.style.display!=='block')return;
+  if(e.key==='ArrowDown'){sgOn=Math.min(sgItems.length-1,sgOn+1);sgRender();e.preventDefault()}
+  else if(e.key==='ArrowUp'){sgOn=Math.max(0,sgOn-1);sgRender();e.preventDefault()}
+  else if(e.key==='Enter'&&sgOn>=0){e.preventDefault();sgPick(sgItems[sgOn])}else if(e.key==='Escape'){sg.style.display='none'}});
+qi.addEventListener('blur',function(){setTimeout(function(){sg.style.display='none'},150)});
+// voice search
+(function(){var SR=window.SpeechRecognition||window.webkitSpeechRecognition,mb=document.getElementById('mic');if(!SR){mb.style.display='none';return}
+  mb.onclick=function(){var r=new SR();r.lang=lang==='he'?'he-IL':'en-US';r.interimResults=false;mb.classList.add('rec');qi.placeholder=t('listen');
+    r.onresult=function(e){qi.value=e.results[0][0].transcript;document.getElementById('f').requestSubmit()};
+    r.onend=function(){mb.classList.remove('rec');qi.placeholder=t('ph')};r.start()}})();
 function loadPartners(){if(!RELAY)return;fetch(RELAY+'/cams').then(function(r){return r.json()}).then(function(d){
   var rows=d.cams.filter(function(x){return x.online&&x.lat!=null}).map(function(x){return [x.key,x.name||x.key,+x.lat,+x.lon,'partner','agent',x.key,'']});
   if(!rows.length)return;cams=rows.concat(DATA.cams);
