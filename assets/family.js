@@ -7,9 +7,6 @@
     { href: "index.html", id: "index", ic: "🔍", name: "Search AI", tag: "what the AI engines answer — next to Google" },
     { href: "lab.html", id: "lab", ic: "📊", name: "Exchange", tag: "every model, measured hourly" },
     { href: "manager.html", id: "manager", ic: "🎛️", name: "Manager", tag: "one app for every model" },
-    { href: "visibility.html", id: "visibility", ic: "📍", name: "Search Lab", tag: "how the AI engines choose" },
-    { href: "cases.html", id: "cases", ic: "🧪", name: "Cases", tag: "before and after" },
-    { href: "live.html", id: "live", ic: "📹", name: "Live World", tag: "type a place, see it live" },
     { href: "tribes.html", id: "tribes", ic: "📱", name: "Meerada app", tag: "the city app — iPhone and Android" },
     { href: "company.html", id: "company", ic: "🏢", name: "Company", tag: "who we are" }
   ];
@@ -59,7 +56,7 @@
   };
   var foot = '<footer id="mfoot"><div class="w"><div class="title">More from Meerada</div><div class="cols">'
     + '<div class="about"><img src="' + B + 'assets/meerada-wordmark.png" alt="Meerada"><b>Meerada</b> is the AI operations company: we <b>measure</b> the AI engines and the models behind them, <b>work the gap</b> for businesses, and <b>build</b> AI-powered apps. One rule under everything: measure what is real.</div>'
-    + col("Search AI", [["Search AI — the engines next to Google", "index.html"], ["Ask any question", "search.html"], ["Every measured question", "s/"], ["Businesses Google lists that the AI never names", "gap/"], ["How the engines choose", "visibility.html"], ["Before/after cases", "cases.html"], ["Guides", "guides/"]])
+    + col("Search AI", [["Search AI — every AI engine at once", "index.html"], ["Ask any question", "search.html"], ["Get your business into the answer", "index.html#claim"]])
     + col("Models", [["Exchange — every model, measured hourly", "lab.html"], ["Which model for me?", "pick.html"], ["Grade board", "grade.html"], ["Manager — one app for every model", "manager.html"], ["Handshake — switch models with history", "handshake.html"], ["RSS: grade moves & new models", "feed.xml"]])
     + col("Meerada app", [["Meerada for iPhone — App Store", "https://apps.apple.com/app/id6780445573", "store"], ["Meerada for Android — Google Play", "https://play.google.com/store/apps/details?id=com.tryber.social", "store"], ["About the app", "tribes.html"]])
     + col("Company", [["About Meerada", "company.html"], ["Pricing", "pricing.html"], ["Open source on GitHub", "https://github.com/ravemm-hub/meerada"], ["Contact", "mailto:hello@meerada.app"]])
