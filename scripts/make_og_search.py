@@ -46,7 +46,7 @@ def main() -> None:
     d.text((66, 182), "not the web.", font=font("ariblk.ttf", 74), fill=TEAL)
     d.text(
         (70, 286),
-        "Ranks by what ChatGPT, Claude, Gemini and Perplexity\nactually answer — not by links. Google beside it, for contrast.",
+        "Ranks by what ChatGPT, Claude and the other AI engines\nactually answer — not by links. Google beside it, for contrast.",
         font=font("segoeui.ttf", 26),
         fill=MUTED,
         spacing=8,
