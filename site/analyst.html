@@ -1,0 +1,247 @@
+<!doctype html><html lang="en" data-lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live street analyst · Meerada Live World</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#090D16">
+<script src="assets/family.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/search.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
+<style>
+.wrap{max-width:1320px}
+[data-l]{display:none}html[data-lang=en] [data-l=en],html[data-lang=he] [data-l=he]{display:revert}
+html[data-lang=he] .rtl{direction:rtl;text-align:right}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.top{display:flex;gap:1rem;align-items:flex-end;flex-wrap:wrap;margin:1.1rem 0 .9rem}
+.top h1{font-size:clamp(1.5rem,3.4vw,2.3rem);margin:.15rem 0;letter-spacing:-.02em}
+.addr{color:var(--muted);font-size:.9rem}
+.lang{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:.72rem;color:var(--muted)}.lang a{cursor:pointer;margin:0 .3rem}
+html[data-lang=he] .lang{margin-left:0;margin-right:auto}
+.feeds{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.9rem}
+.feeds a{font-size:.8rem;border:1px solid var(--line2);border-radius:999px;padding:.25rem .75rem;color:var(--muted);text-decoration:none}
+.feeds a.on{border-color:var(--teal);color:var(--text);background:rgba(45,212,191,.08)}
+.pulse{display:inline-block;width:8px;height:8px;border-radius:50%;background:#FB7185;margin-right:.35rem;box-shadow:0 0 0 0 rgba(251,113,133,.6);animation:p 1.6s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px rgba(251,113,133,0)}100%{box-shadow:0 0 0 0 rgba(251,113,133,0)}}
+.g2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1rem}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+@media(max-width:980px){.g2,.g3{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line2);border-radius:var(--r);padding:1rem;min-width:0}
+.h4{font-size:.74rem;font-family:"IBM Plex Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 .6rem;display:flex;gap:.5rem;align-items:center}
+.h4 .sp{flex:1}
+.player{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden;position:relative}
+.player video,.player img{width:100%;height:100%;object-fit:contain;display:block}
+.tabs{display:flex;gap:.3rem}.tabs a{font-size:.72rem;cursor:pointer;border:1px solid var(--line2);border-radius:999px;padding:.12rem .55rem;color:var(--muted);text-transform:none;letter-spacing:0}
+.tabs a.on{color:var(--text);border-color:var(--teal)}
+#mini{height:100%;min-height:330px;border-radius:12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem;margin:1rem 0}
+.tile{background:var(--panel);border:1px solid var(--line2);border-radius:14px;padding:.8rem .9rem}
+.tile .v{font:800 1.7rem/1.1 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.tile .l{color:var(--muted);font-size:.78rem;margin-top:.2rem}
+.tile .x{color:var(--dim);font-size:.7rem;margin-top:.15rem;font-family:"IBM Plex Mono",monospace}
+.chart{position:relative}.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:#1F2937;border:1px solid var(--line2);border-radius:8px;padding:.35rem .55rem;font-size:.75rem;white-space:nowrap;display:none;z-index:5}
+.legend{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.75rem;color:var(--muted);margin-top:.4rem}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:.3rem;vertical-align:-1px}
+.ins{display:flex;flex-direction:column;gap:.55rem}
+.ins div{border-left:3px solid var(--teal);padding:.2rem .7rem;font-size:.9rem;line-height:1.5}
+html[data-lang=he] .ins div{border-left:0;border-right:3px solid var(--teal)}
+.kv{width:100%;border-collapse:collapse;font-size:.85rem}.kv td{padding:.35rem .2rem;border-bottom:1px solid rgba(255,255,255,.06)}.kv td:last-child{text-align:end;font-variant-numeric:tabular-nums;font-family:"IBM Plex Mono",monospace}
+.split{display:flex;height:22px;border-radius:6px;overflow:hidden;gap:2px;margin:.3rem 0 .2rem}
+.split div{display:flex;align-items:center;justify-content:center;font-size:.7rem;color:#05201C;font-weight:600;min-width:0}
+.places{max-height:320px;overflow:auto;font-size:.85rem}
+.places div{display:flex;gap:.5rem;padding:.3rem 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.places .k{color:var(--dim);font-size:.72rem;font-family:"IBM Plex Mono",monospace}
+.places .m{margin-left:auto;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:.75rem;flex:none}
+html[data-lang=he] .places .m{margin-left:0;margin-right:auto}
+.places a{color:var(--text)}
+.s{color:var(--muted);font-size:.8rem}
+.alert{font-size:.8rem;padding:.25rem 0;border-bottom:1px solid rgba(255,255,255,.05);font-family:"IBM Plex Mono",monospace;color:var(--muted)}
+.note{margin:1.2rem 0;color:var(--dim);font-size:.78rem;line-height:1.55}
+.status{font-family:"IBM Plex Mono",monospace;font-size:.7rem;color:var(--muted)}
+.wait{padding:3rem 1rem;text-align:center;color:var(--muted)}
+</style>
+</head><body>
+<div class="wrap">
+  <div class="top rtl">
+    <div style="min-width:0">
+      <div class="kicker"><span class="pulse"></span>Meerada Live World · <span data-l="en">live street analyst</span><span data-l="he">אנליסט רחוב חי</span></div>
+      <h1 id="name">…</h1>
+      <div class="addr" id="addr"></div>
+    </div>
+    <div class="lang"><a data-set="en">English</a>·<a data-set="he">עברית</a></div>
+  </div>
+  <div class="feeds rtl" id="feeds"></div>
+  <div id="main"><div class="wait"><span data-l="en">Connecting to the analyst…</span><span data-l="he">מתחבר לאנליסט…</span></div></div>
+</div>
+<script>
+(function(){
+var P=new URLSearchParams(location.search), FEEDS=(P.get('feeds')||'live/feeds/').replace(/\/?$/,'/'), slug=P.get('f');
+var lang=localStorage.getItem('mlang')||((navigator.language||'').indexOf('he')===0?'he':'en');
+function setLang(l){lang=l;document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;if(ST)render()}
+document.querySelectorAll('.lang a').forEach(function(a){a.onclick=function(){localStorage.setItem('mlang',a.dataset.set);setLang(a.dataset.set)}});
+setLang(lang);
+function B(en,he){return '<span data-l="en">'+en+'</span><span data-l="he">'+he+'</span>'}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function n0(x){return x==null?'—':Math.round(x).toLocaleString()}
+var C={person:'#338ced',veh:'#e76624',bus:'#00a888',two:'#e24d8b'};
+var ST=null,CTX=null,CAMS=null,built=false,hls=null,mini=null,view='live',lastFrame=0;
+
+fetch(FEEDS+'index.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(ix){
+  if(!slug&&ix.feeds.length)slug=ix.feeds[0].slug;
+  document.getElementById('feeds').innerHTML=ix.feeds.map(function(f){return '<a href="?f='+encodeURIComponent(f.slug)+(P.get('feeds')?'&feeds='+encodeURIComponent(P.get('feeds')):'')+'" class="'+(f.slug===slug?'on':'')+'">'+esc(f.name)+(f.ped_h!=null?' · '+n0(f.ped_h)+'🚶/h':'')+'</a>'}).join('');
+  poll();setInterval(poll,20000);
+}).catch(function(){document.getElementById('main').innerHTML='<div class="wait">'+B('No analyst is running right now.','אין כרגע אנליסט פעיל.')+'</div>'});
+
+function poll(){
+  Promise.all([fetch(FEEDS+slug+'/state.json',{cache:'no-store'}).then(function(r){return r.json()}),
+               CTX?Promise.resolve(CTX):fetch(FEEDS+slug+'/context.json',{cache:'no-store'}).then(function(r){return r.json()}).catch(function(){return null})])
+  .then(function(a){ST=a[0];CTX=a[1];render()}).catch(function(e){console.error('analyst',e)});
+}
+
+function skeleton(){
+  document.getElementById('main').innerHTML=
+  '<div class="g2"><div class="card"><div class="h4">'+B('Live','לייב')+'<span class="sp"></span><span class="tabs"><a data-v="live" class="on">'+B('Live video','וידאו חי')+'</a><a data-v="ai">'+B('What the AI sees','מה ה-AI רואה')+'</a><a data-v="heat">'+B('Where people walk','איפה הולכים')+'</a></span></div><div class="player" id="player"></div><div class="status" id="status" style="margin-top:.5rem"></div></div>'+
+  '<div class="card"><div class="h4">'+B('Where it is','איפה זה')+'<span class="sp"></span><span class="tabs"><a id="zin">'+B('Street','רחוב')+'</a><a id="zout">'+B('Area','אזור')+'</a></span></div><div id="mini"></div></div></div>'+
+  '<div class="tiles" id="tiles"></div>'+
+  '<div class="card"><div class="h4">'+B('Insights for business','תובנות עסקיות')+'</div><div class="ins rtl" id="ins"></div></div>'+
+  '<div class="g2" style="margin-top:1rem"><div class="card"><div class="h4">'+B('Last 3 hours, per minute','3 השעות האחרונות, לפי דקה')+'</div><div class="chart" id="ch1"></div><div class="chart" id="ch2" style="margin-top:.6rem"></div></div>'+
+  '<div class="card"><div class="h4">'+B('By hour of day (local time)','לפי שעה ביום (שעון מקומי)')+'</div><div class="chart" id="ch3"></div><div class="chart" id="ch4" style="margin-top:.6rem"></div><div class="s" id="dailyNote"></div></div></div>'+
+  '<div class="g3" style="margin-top:1rem"><div class="card rtl"><div class="h4">'+B('Traffic signal','רמזור')+'</div><div id="sig"></div></div>'+
+  '<div class="card rtl"><div class="h4">'+B('Safety: preventable risk','בטיחות: סיכון שניתן למנוע')+'</div><div id="safe"></div></div>'+
+  '<div class="card rtl"><div class="h4">'+B('Flows by direction (last 3 h)','זרימה לפי כיוון (3 שעות)')+'</div><div id="dirs"></div></div></div>'+
+  '<div class="g2" style="margin-top:1rem"><div class="card rtl"><div class="h4">'+B('Businesses &amp; buildings around the camera','עסקים ובניינים סביב המצלמה')+'</div><div class="places" id="near"></div></div>'+
+  '<div class="card rtl"><div class="h4">'+B('Area highlights','נקודות עניין באזור')+'</div><div class="places" id="far"></div></div></div>'+
+  '<div class="note rtl">'+B('Public government traffic camera. Counts come from on-device computer vision: people and vehicles are detected, tracked and counted when they cross the counting lines through the centre of the view; nothing identifies a person or a plate, and only numbers and blurred frames are kept. Hourly and daily figures are measured where enough minutes exist and projected from a typical urban day elsewhere. Signal and safety notes are estimates from video, to be checked against controller and crash data before acting. Places come from OpenStreetMap and Wikipedia.',
+   'מצלמת תנועה ציבורית ממשלתית. הספירה נעשית בראייה ממוחשבת: אנשים ורכבים מזוהים, נעקבים ונספרים כשהם חוצים את קווי הספירה במרכז הפריים; שום דבר לא מזהה אדם או לוחית רישוי, ונשמרים רק מספרים ופריימים מטושטשים. נתוני שעה ויום נמדדים היכן שיש מספיק דקות, ובשאר השעות מוקרנים לפי יום עירוני טיפוסי. הערות הרמזור והבטיחות הן הערכות מהווידאו, ויש לאמת אותן מול נתוני בקר הרמזור והתאונות לפני פעולה. המקומות מ-OpenStreetMap ומוויקיפדיה.')+'</div>';
+  document.querySelectorAll('.tabs a[data-v]').forEach(function(a){a.onclick=function(){view=a.dataset.v;document.querySelectorAll('.tabs a[data-v]').forEach(function(b){b.classList.toggle('on',b===a)});player(true)}});
+  built=true;
+}
+
+function player(force){
+  var p=document.getElementById('player');if(!p)return;
+  if(view==='live'){
+    if(!force&&p.querySelector('video'))return;
+    if(hls){hls.destroy();hls=null}p.innerHTML='';var v=document.createElement('video');v.muted=true;v.autoplay=true;v.playsInline=true;v.controls=true;p.appendChild(v);
+    var u=ST.cam.url;if(window.Hls&&Hls.isSupported()){hls=new Hls({liveDurationInfinity:true});hls.loadSource(u);hls.attachMedia(v)}else{v.src=u}v.play&&v.play().catch(function(){});
+  }else{
+    if(hls){hls.destroy();hls=null}
+    var f=FEEDS+slug+'/'+(view==='ai'?'frame.jpg':'heatmap.jpg')+'?_='+Math.round(ST.updated);
+    var im=p.querySelector('img');if(!im){p.innerHTML='';im=new Image();im.alt='';p.appendChild(im)}im.src=f;
+  }
+}
+
+function tile(v,en,he,x){return '<div class="tile"><div class="v">'+v+'</div><div class="l">'+B(en,he)+'</div>'+(x?'<div class="x">'+x+'</div>':'')+'</div>'}
+
+function render(){
+  if(!ST)return;if(!built)skeleton();
+  var c=ST.cam,a=(CTX&&CTX.address)||{};
+  document.getElementById('name').textContent=c.name;document.title=c.name+' · Meerada Live World';
+  var w=(CTX&&CTX.weather)||{},lt='';
+  if(w.utc_offset_s!=null){var d=new Date(Date.now()+w.utc_offset_s*1000);lt=d.toISOString().slice(11,16)}
+  document.getElementById('addr').innerHTML=esc([a.house&&a.street?a.house+' '+a.street:a.street,a.suburb,a.city,a.state,a.country].filter(Boolean).join(', '))+
+    (lt?' · '+B('local time','שעה מקומית')+' '+lt:'')+(w.temp_c!=null?' · '+Math.round(w.temp_c)+'°C'+(w.precip_mm>0?' · 🌧':''):'');
+  player(false);
+  var age=Math.round(Date.now()/1000-ST.updated);
+  document.getElementById('status').innerHTML=(ST.stream_ok?'🟢 ':'🔴 ')+B('analysing','מנתח')+' · '+ST.fps+' fps · '+B('updated','עודכן')+' '+age+'s · '+n0(ST.minutes_total)+' '+B('minutes of data','דקות נתונים')+' · '+B('in view now','בפריים כעת')+': 🚶'+ST.now.person+' 🚗'+(ST.now.car+ST.now.bus+ST.now.truck);
+  var r=ST.rates['60m']||ST.rates['15m']||{},dl=ST.daily||{};
+  var dv=dl.veh&&dl.veh.estimate,dp=dl.person&&dl.person.estimate;
+  document.getElementById('tiles').innerHTML=
+    tile(n0(r.person),'pedestrians / hour','הולכי רגל לשעה',r.obs_min?B('last ','ב-')+r.obs_min+B(' min measured',' דק׳ שנמדדו'):'')+
+    tile(n0(r.veh),'vehicles / hour','רכבים לשעה',n0(r.car)+' '+B('cars','מכוניות')+' · '+n0(r.truck)+' '+B('trucks','משאיות'))+
+    tile(n0(r.bus),'buses / hour','אוטובוסים לשעה')+
+    tile(n0(r.two),'two-wheelers / hour','דו-גלגלי לשעה',B('bikes, motorbikes, scooters','אופניים, אופנועים, קורקינטים'))+
+    tile(n0(dv),'vehicles a day','רכבים ביום',dl.veh?(dl.veh.projected?B('projected from ','מוקרן מ-')+dl.veh.hours_measured+B(' h measured',' שעות שנמדדו'):B('measured','נמדד')):B('needs 5+ min per hour','נדרשות 5+ דק׳ בשעה'))+
+    tile(n0(dp),'pedestrians a day','הולכי רגל ביום',dl.person?(dl.person.projected?B('projected','מוקרן'):B('measured','נמדד')):'')+
+    tile(ST.dwell_ped?ST.dwell_ped.p50+'s':'—','median time a pedestrian stays in view','זמן שהייה חציוני של הולך רגל',ST.dwell_ped?Math.round(100*ST.dwell_ped.linger15)+'% '+B('stay 15 s+','נשארים 15ש׳+'):'');
+  document.getElementById('ins').innerHTML=(ST.insights||[]).map(function(i){return '<div>'+esc(i[lang]||i.en)+'</div>'}).join('');
+  var se=ST.series||[];
+  line('ch1',se.map(function(x){return [x.t,x.obs?x.ped*60/x.obs:0]}),C.person,B('Pedestrians crossing (per minute)','הולכי רגל חוצים (לדקה)'));
+  line('ch2',se.map(function(x){return [x.t,x.obs?x.veh*60/x.obs:0]}),C.veh,B('Vehicles crossing (per minute)','רכבים חוצים (לדקה)'));
+  var hs=ST.hours||{};
+  bars('ch3',hs,'person',C.person,B('Pedestrians per hour','הולכי רגל לשעה'));
+  bars('ch4',hs,'veh',C.veh,B('Vehicles per hour','רכבים לשעה'));
+  document.getElementById('dailyNote').innerHTML=Object.keys(hs).length<24?B('Bars fill in as the analyst runs through the day; daily totals are projected until all 24 hours are measured.','העמודות מתמלאות ככל שהאנליסט רץ לאורך היום; הסכום היומי מוקרן עד שכל 24 השעות נמדדות.'):'';
+  signal();safety();dirs();places();mapInit();
+}
+
+function line(id,pts,col,title){
+  var el=document.getElementById(id);var W=600,H=150,pl=34,pb=18,pt=18;
+  if(pts.length<2){el.innerHTML='<div class="s">'+title+': '+B('collecting…','אוסף…')+'</div>';return}
+  var t0=pts[0][0],t1=pts[pts.length-1][0],mx=Math.max(1,Math.max.apply(null,pts.map(function(p){return p[1]})));
+  var X=function(t){return pl+(W-pl-6)*(t-t0)/Math.max(1,t1-t0)},Y=function(v){return pt+(H-pt-pb)*(1-v/mx)};
+  var d=pts.map(function(p,i){return (i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)}).join(' ');
+  var g='';[0,.5,1].forEach(function(f){var v=mx*f;g+='<line x1="'+pl+'" x2="'+W+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="rgba(255,255,255,.07)"/><text x="'+(pl-6)+'" y="'+(Y(v)+4)+'" fill="#8B96AB" font-size="10" text-anchor="end">'+Math.round(v)+'</text>'});
+  var tl=function(t){return new Date(t*1000).toTimeString().slice(0,5)};
+  el.innerHTML='<div class="s" style="margin-bottom:.2rem">'+title+'</div><svg viewBox="0 0 '+W+' '+H+'">'+g+'<path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="2" stroke-linejoin="round"/><text x="'+pl+'" y="'+(H-4)+'" fill="#8B96AB" font-size="10">'+tl(t0)+'</text><text x="'+W+'" y="'+(H-4)+'" fill="#8B96AB" font-size="10" text-anchor="end">'+tl(t1)+'</text><line class="cx" y1="'+pt+'" y2="'+(H-pb)+'" stroke="rgba(255,255,255,.35)" style="display:none"/><circle class="cd" r="4" fill="'+col+'" stroke="#111827" stroke-width="2" style="display:none"/><rect x="'+pl+'" y="0" width="'+(W-pl)+'" height="'+H+'" fill="transparent"/></svg><div class="tip"></div>';
+  var svg=el.querySelector('svg'),tip=el.querySelector('.tip'),cx=el.querySelector('.cx'),cd=el.querySelector('.cd');
+  svg.onmousemove=function(e){var b=svg.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width,t=t0+(x-pl)/(W-pl-6)*(t1-t0);
+    var p=pts.reduce(function(a,q){return Math.abs(q[0]-t)<Math.abs(a[0]-t)?q:a});cx.setAttribute('x1',X(p[0]));cx.setAttribute('x2',X(p[0]));cx.style.display='';cd.setAttribute('cx',X(p[0]));cd.setAttribute('cy',Y(p[1]));cd.style.display='';
+    tip.style.display='block';tip.innerHTML=tl(p[0])+' · <b>'+Math.round(p[1])+'</b>';tip.style.left=Math.min(b.width-90,X(p[0])*b.width/W+8)+'px';tip.style.top='18px'};
+  svg.onmouseleave=function(){tip.style.display='none';cx.style.display='none';cd.style.display='none'};
+}
+
+function bars(id,hs,key,col,title){
+  var el=document.getElementById(id),W=600,H=140,pl=34,pb=18,pt=10,bw=(W-pl)/24;
+  var vals=[];for(var h=0;h<24;h++){var x=hs[String(h)];vals.push(x?x[key]:null)}
+  var mx=Math.max(1,Math.max.apply(null,vals.map(function(v){return v||0})));
+  var s='';for(h=0;h<24;h++){var v=vals[h],x0=pl+h*bw+1,hh=v?(H-pt-pb)*v/mx:0;
+    s+=v!=null?'<path data-h="'+h+'" d="M'+x0+' '+(H-pb)+'V'+(H-pb-hh+3)+'q0 -3 3 -3h'+(bw-8)+'q3 0 3 3V'+(H-pb)+'z" fill="'+col+'"/>':'<rect x="'+x0+'" y="'+(H-pb-2)+'" width="'+(bw-2)+'" height="2" fill="rgba(255,255,255,.12)"/>';
+    if(h%3===0)s+='<text x="'+(x0+bw/2-1)+'" y="'+(H-4)+'" fill="#8B96AB" font-size="10" text-anchor="middle">'+h+'</text>'}
+  s+='<text x="'+(pl-6)+'" y="'+(pt+8)+'" fill="#8B96AB" font-size="10" text-anchor="end">'+Math.round(mx)+'</text>';
+  el.innerHTML='<div class="s" style="margin-bottom:.2rem">'+title+'</div><svg viewBox="0 0 '+W+' '+H+'">'+s+'</svg><div class="tip"></div>';
+  var tip=el.querySelector('.tip'),svg=el.querySelector('svg');
+  el.querySelectorAll('path[data-h]').forEach(function(p){p.onmousemove=function(e){var b=svg.getBoundingClientRect(),h=+p.dataset.h,x=hs[String(h)];tip.style.display='block';tip.innerHTML=h+':00 · <b>'+n0(x[key])+'</b> · '+x.obs_min+' '+B('min measured','דק׳ נמדדו');tip.style.left=Math.min(b.width-160,e.clientX-b.left+10)+'px';tip.style.top='10px'};p.onmouseleave=function(){tip.style.display='none'}});
+}
+
+function signal(){
+  var s=ST.signal||{},el=document.getElementById('sig');
+  if(s.status==='warming'){el.innerHTML='<div class="s">'+B('Learning the signal cycle (needs 3 minutes of video)…','לומד את מחזור הרמזור (נדרשות 3 דקות וידאו)…')+' '+s.seconds+'s</div>';return}
+  var h='';
+  if(s.status==='no_cycle'){h+='<div class="s">'+B('No clear signal cycle yet (or the camera faces a free-flow road). Keeps learning.','עדיין אין מחזור רמזור ברור (או שהמצלמה מול כביש בלי רמזור). ממשיך ללמוד.')+'</div>'}
+  else{h+='<table class="kv"><tr><td>'+B('Observed cycle','מחזור נצפה')+'</td><td>'+s.cycle_s+' s</td></tr><tr><td>'+B('Confidence','ביטחון')+'</td><td>'+Math.round(100*s.confidence)+'%</td></tr></table>';
+    var rc=s.recommend;if(rc){var tot=rc.now_green_v+rc.now_green_h||1,tot2=rc.green_v+rc.green_h||1;
+      h+='<div class="s" style="margin-top:.6rem">'+B('Green split now','חלוקת ירוק כיום')+'</div><div class="split"><div style="flex:'+rc.now_green_v+';background:'+C.person+'">↕ '+rc.now_green_v+'s</div><div style="flex:'+rc.now_green_h+';background:'+C.veh+'">↔ '+rc.now_green_h+'s</div></div>'+
+      '<div class="s">'+B('Recommended for current demand (Webster)','מומלץ לביקוש הנוכחי (וובסטר)')+' · '+rc.cycle_s+'s</div><div class="split"><div style="flex:'+rc.green_v+';background:'+C.person+'">↕ '+rc.green_v+'s</div><div style="flex:'+rc.green_h+';background:'+C.veh+'">↔ '+rc.green_h+'s</div></div>'}}
+  h+='<table class="kv" style="margin-top:.5rem"><tr><td>'+B('Flow ↕ (up/down in view)','זרימה ↕ (מעלה/מטה בפריים)')+'</td><td>'+n0(s.flow_v)+'/h</td></tr><tr><td>'+B('Flow ↔ (left/right)','זרימה ↔ (ימין/שמאל)')+'</td><td>'+n0(s.flow_h)+'/h</td></tr><tr><td>'+B('Vehicles waiting (avg)','רכבים ממתינים (ממוצע)')+'</td><td>'+(s.stopped_avg!=null?s.stopped_avg:'—')+'</td></tr></table>';
+  el.innerHTML=h;
+}
+function safety(){
+  var r=ST.rates['60m']||ST.rates['15m']||{},s=ST.signal||{},sp=ST.speed_veh;
+  var h='<table class="kv"><tr><td>'+B('Pedestrian/rider near misses','כמעט-תאונות הולכי רגל/רוכבים')+'</td><td>'+(r.near_ped!=null?r.near_ped:'—')+'/h</td></tr><tr><td>'+B('Vehicle path conflicts','התנגשויות נתיב בין רכבים')+'</td><td>'+(r.near_veh!=null?r.near_veh:'—')+'/h</td></tr><tr><td>'+B('Both directions moving at once','שני הצירים נעים יחד')+'</td><td>'+(s.both_moving!=null?Math.round(100*s.both_moving)+'%':'—')+'</td></tr><tr><td>'+B('Vehicle speed p85 (lengths/s)','מהירות p85 (אורכי רכב/ש׳)')+'</td><td>'+(sp?sp.p85:'—')+'</td></tr><tr><td>'+B('Stopped 20 s+ last hour','עמדו 20ש׳+ בשעה האחרונה')+'</td><td>'+n0(ST.parked_last_hour)+'</td></tr></table>';
+  var al=(ST.alerts||[]).slice(-5).reverse();
+  if(al.length)h+='<div class="s" style="margin:.6rem 0 .2rem">'+B('Latest events','אירועים אחרונים')+'</div>'+al.map(function(x){return '<div class="alert">⚠ '+(x.kind==='ped'?B(x.who+' vs '+x.vehicle,x.who+' מול '+x.vehicle):B('vehicle vs vehicle','רכב מול רכב'))+' · '+x.ttc+'s</div>'}).join('');
+  document.getElementById('safe').innerHTML=h;
+}
+function dirs(){
+  var d=ST.directions||{},nm={veh:B('Vehicles','רכבים'),ped:B('Pedestrians','הולכי רגל'),two:B('Two-wheelers','דו-גלגלי')},ar={up:'↑',down:'↓',left:'←',right:'→'};
+  var h='<table class="kv">';Object.keys(nm).forEach(function(k){var x=d[k]||{},tot=0;for(var q in x)tot+=x[q];if(!tot)return;
+    h+='<tr><td>'+nm[k]+'</td><td>'+['up','down','left','right'].filter(function(q){return x[q]}).map(function(q){return ar[q]+' '+Math.round(100*x[q]/tot)+'%'}).join(' · ')+'</td></tr>'});
+  document.getElementById('dirs').innerHTML=h+'</table><div class="s" style="margin-top:.4rem">'+B('Directions as seen on screen.','הכיוונים כפי שהם נראים במסך.')+'</div>';
+}
+var KIND={shop:['Shop','חנות'],amenity:['Place','מקום'],office:['Office','משרד'],leisure:['Leisure','פנאי'],tourism:['Tourism','תיירות'],historic:['Historic','היסטורי'],railway:['Station','תחנה'],building:['Building','בניין'],craft:['Workshop','סדנה'],healthcare:['Health','בריאות']};
+function kindL(k){var a=k.split(':'),b=KIND[a[0]]||['Place','מקום'];return B(b[0]+(a[1]&&a[1]!=='yes'?' · '+a[1].replace(/_/g,' '):''),b[1]+(a[1]&&a[1]!=='yes'?' · '+a[1].replace(/_/g,' '):''))}
+function places(){
+  if(!CTX){return}
+  document.getElementById('near').innerHTML=(CTX.near||[]).map(function(p){return '<div><span>'+esc(lang==='he'&&p.name_he?p.name_he:p.name)+'<br><span class="k">'+kindL(p.kind)+'</span></span><span class="m">'+p.m+' '+B('m','מ׳')+'</span></div>'}).join('')||'<div class="s">'+B('Nothing mapped nearby.','לא מופה דבר בסביבה.')+'</div>';
+  var w=(lang==='he'&&CTX.wiki_he&&CTX.wiki_he.length)?CTX.wiki_he:CTX.wiki||[];
+  document.getElementById('far').innerHTML=w.slice(0,8).map(function(p){return '<div><a href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(p.title)+'</a><span class="m">'+(p.m>=1000?(p.m/1000).toFixed(1)+' '+B('km','ק״מ'):p.m+' '+B('m','מ׳'))+'</span></div>'}).join('')+
+    (CTX.highlights||[]).slice(0,14).map(function(p){return '<div><span>'+esc(lang==='he'&&p.name_he?p.name_he:p.name)+'<br><span class="k">'+kindL(p.kind)+'</span></span><span class="m">'+(p.m>=1000?(p.m/1000).toFixed(1)+' '+B('km','ק״מ'):p.m+' '+B('m','מ׳'))+'</span></div>'}).join('');
+}
+function mapInit(){
+  if(mini||!document.getElementById('mini'))return;
+  var c=ST.cam;mini=L.map('mini',{zoomControl:true,attributionControl:true}).setView([c.lat,c.lon],16);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Esri, &copy; OpenStreetMap'}).addTo(mini);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(mini);
+  L.circle([c.lat,c.lon],{radius:200,color:'#2DD4BF',weight:1,fillOpacity:.05}).addTo(mini);
+  L.circleMarker([c.lat,c.lon],{radius:9,color:'#fff',weight:2,fillColor:'#FB7185',fillOpacity:1}).addTo(mini).bindTooltip('📹 '+esc(c.name));
+  if(CTX){(CTX.near||[]).forEach(function(p){L.circleMarker([p.lat,p.lon],{radius:4,color:'#111827',weight:1,fillColor:'#338ced',fillOpacity:.95}).addTo(mini).bindTooltip(esc(p.name))});
+    (CTX.highlights||[]).forEach(function(p){L.circleMarker([p.lat,p.lon],{radius:5,color:'#111827',weight:1,fillColor:'#d28e05',fillOpacity:.95}).addTo(mini).bindTooltip(esc(p.name))})}
+  document.getElementById('zin').onclick=function(){mini.setView([c.lat,c.lon],17)};
+  document.getElementById('zout').onclick=function(){mini.setView([c.lat,c.lon],13)};
+}
+})();
+</script>
+</body></html>

@@ -266,6 +266,76 @@ def calgary():
     return rows
 
 
+def keep_live(rows, label, workers=48):
+    """Keep a camera as live video only if its playlist answers now and the browser may read it
+    (CORS); otherwise fall back to its still, or drop it."""
+    import urllib.request
+
+    def alive(r):
+        try:
+            req = urllib.request.Request(r[6], headers={"User-Agent": UA, "Origin": "https://meerada.app"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                cors = resp.headers.get("Access-Control-Allow-Origin", "")
+                return b"#EXTM3U" in resp.read(300) and cors in ("*", "https://meerada.app")
+        except Exception:
+            return False
+
+    hls = [r for r in rows if r[5] == "hls"]
+    with cf.ThreadPoolExecutor(workers) as ex:
+        for r, ok in zip(hls, ex.map(alive, hls)):
+            if not ok:
+                r[5], r[6] = ("img", r[7]) if r[7] else ("dead", "")
+    rows = [r for r in rows if r[5] != "dead"]
+    print(f"  {label} live video {sum(r[5] == 'hls' for r in rows)} of {len(hls)} listed", file=sys.stderr)
+    return rows
+
+
+def cars_program():
+    """Castle Rock 'CARS' 511 backends (CO, MN, IA, IN, KS, NE, MA, SD): one schema, live HLS + stills."""
+    rows = []
+    for xx in ("co", "mn", "ia", "in", "ks", "ne", "ma", "sd"):
+        try:
+            cams = jget(f"https://{xx}tg.carsprogram.org/cameras_v1/api/cameras")
+        except Exception as e:
+            print(f"  cars {xx}: {e}", file=sys.stderr)
+            continue
+        for c in cams:
+            loc = c.get("location") or {}
+            if not c.get("active", True) or not ok_coord(loc.get("latitude"), loc.get("longitude")):
+                continue
+            for i, v in enumerate(c.get("views") or []):
+                url, still = v.get("url") or "", v.get("videoPreviewUrl") or ""
+                if v.get("type") == "WMP" and ".m3u8" in url and "token=" not in url:
+                    kind = "hls"
+                elif v.get("type") == "STILL_IMAGE" and url:
+                    kind, still = "img", url
+                elif still:
+                    kind, url = "img", still
+                else:
+                    continue
+                rows.append(row(f"{xx}{c['id']}-{i}", v.get("name") or c.get("name"), loc["latitude"], loc["longitude"],
+                                "cars", kind, url, still))
+                break  # one view per camera on the map
+    return keep_live(rows, "cars")
+
+
+def missouri():
+    """Missouri DOT traveler map: live HLS."""
+    rows = [row(f"mo{i}", (c.get("location") or "").replace("_", " "), c.get("y"), c.get("x"), "modot", "hls", c["html"])
+            for i, c in enumerate(jget("https://traveler.modot.org/timconfig/feed/desktop/StreamingCams2.json"))
+            if c.get("html") and not c.get("err") and ok_coord(c.get("y"), c.get("x"))]
+    return keep_live(rows, "modot")
+
+
+def delaware():
+    """Delaware DOT: live HLS."""
+    d = jget("https://tmc.deldot.gov/json/videocamera.json")
+    rows = [row(f"de{c['id']}", c.get("title"), c.get("lat"), c.get("lon"), "deldot", "hls", c["urls"]["m3u8s"])
+            for c in d["videoCameras"]
+            if c.get("enabled") and (c.get("urls") or {}).get("m3u8s") and ok_coord(c.get("lat"), c.get("lon"))]
+    return keep_live(rows, "deldot")
+
+
 def windy():
     """Windy Webcams (tens of thousands worldwide). Needs WINDY_API_KEY."""
     key = os.environ.get("WINDY_API_KEY")
@@ -356,6 +426,9 @@ SOURCES = {
     "ottawa": ("City of Ottawa", "Canada · Ottawa", ottawa),
     "toronto": ("City of Toronto", "Canada · Toronto", toronto),
     "calgary": ("City of Calgary", "Canada · Calgary", calgary),
+    "cars": ("State 511 (CARS)", "US · CO MN IA IN KS NE MA SD", cars_program),
+    "modot": ("MoDOT", "US · Missouri", missouri),
+    "deldot": ("DelDOT", "US · Delaware", delaware),
     "windy": ("Windy Webcams", "Worldwide (key needed)", windy),
     "youtube": ("YouTube Live", "Worldwide (key needed)", youtube),
 }
