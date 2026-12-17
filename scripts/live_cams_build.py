@@ -198,6 +198,74 @@ def iceland():
     return rows
 
 
+def spain_dgt():
+    """Spain DGT national access point, DATEX II camera publication (open reuse, attribution)."""
+    rows = []
+    root = ET.fromstring(get("https://nap.dgt.es/datex2/v3/dgt/DevicePublication/camaras_datex2_v36.xml", timeout=90))
+    tag = lambda e: e.tag.rsplit("}", 1)[-1]
+    for dev in root.iter():
+        if tag(dev) != "device":
+            continue
+        f = {}
+        for e in dev.iter():
+            t = tag(e)
+            if t in ("latitude", "longitude", "deviceUrl", "roadName", "roadDestination", "typeOfDevice") and t not in f:
+                f[t] = (e.text or "").strip()
+        if f.get("typeOfDevice", "camera") != "camera" or not f.get("deviceUrl") or not ok_coord(f.get("latitude"), f.get("longitude")):
+            continue
+        name = f"{f.get('roadName', '')} → {f.get('roadDestination', '')}".strip(" →")
+        rows.append(row(f"es{dev.get('id')}", name, f["latitude"], f["longitude"], "dgt", "img", f["deviceUrl"], f["deviceUrl"]))
+    return rows
+
+
+def austin():
+    """City of Austin open data, traffic cameras."""
+    rows = []
+    for c in jget("https://datahub.austintexas.gov/resource/b4k4-adkb.json?$limit=5000"):
+        loc = (c.get("location") or {}).get("coordinates") or []
+        if c.get("camera_status") != "TURNED_ON" or len(loc) < 2 or not c.get("screenshot_address"):
+            continue
+        if ok_coord(loc[1], loc[0]):
+            rows.append(row(f"atx{c['camera_id']}", (c.get("location_name") or "").strip(), loc[1], loc[0], "austin", "img",
+                            c["screenshot_address"], c["screenshot_address"]))
+    return rows
+
+
+def ottawa():
+    """City of Ottawa traffic cameras (City of Ottawa open data licence)."""
+    rows = []
+    for c in jget("https://traffic.ottawa.ca/service/camera")["cameras"]:
+        if ok_coord(c.get("latitude"), c.get("longitude")):
+            url = f"https://traffic.ottawa.ca/beta/camera?id={c['id']}"
+            rows.append(row(f"ott{c['id']}", c.get("name"), c["latitude"], c["longitude"], "ottawa", "img", url, url))
+    return rows
+
+
+def toronto():
+    """City of Toronto open data (Open Government Licence – Toronto)."""
+    rows = []
+    url = ("https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/a3309088-5fd4-4d34-8297-77c8301840ac/resource/"
+           "4a568300-c7f8-496d-b150-dff6f5dc6d4f/download/traffic-camera-list-4326.geojson")
+    for f in jget(url)["features"]:
+        p, g = f["properties"], f["geometry"]["coordinates"]
+        lon, lat = (g[0] if isinstance(g[0], list) else g)[:2]
+        if ok_coord(lat, lon) and p.get("IMAGEURL"):
+            rows.append(row(f"tor{p['REC_ID']}", f"{p.get('MAINROAD', '')} / {p.get('CROSSROAD', '')}", lat, lon, "toronto", "img",
+                            p["IMAGEURL"], p["IMAGEURL"]))
+    return rows
+
+
+def calgary():
+    """City of Calgary open data (Open Government Licence – Calgary)."""
+    rows = []
+    for c in jget("https://data.calgary.ca/resource/k7p9-kppz.json?$limit=5000"):
+        pt = (c.get("point") or {}).get("coordinates") or []
+        url = (c.get("camera_url") or {}).get("url")
+        if len(pt) >= 2 and url and ok_coord(pt[1], pt[0]):
+            rows.append(row(f"yyc{url.rsplit('/', 1)[-1]}", c.get("camera_location"), pt[1], pt[0], "calgary", "img", url, url))
+    return rows
+
+
 def windy():
     """Windy Webcams (tens of thousands worldwide). Needs WINDY_API_KEY."""
     key = os.environ.get("WINDY_API_KEY")
@@ -283,6 +351,11 @@ SOURCES = {
     "hk-td": ("Transport Department", "Hong Kong", hongkong),
     "nzta": ("NZ Transport Agency", "New Zealand", newzealand),
     "sg-lta": ("LTA", "Singapore", singapore),
+    "dgt": ("DGT", "Spain", spain_dgt),
+    "austin": ("City of Austin", "US · Austin", austin),
+    "ottawa": ("City of Ottawa", "Canada · Ottawa", ottawa),
+    "toronto": ("City of Toronto", "Canada · Toronto", toronto),
+    "calgary": ("City of Calgary", "Canada · Calgary", calgary),
     "windy": ("Windy Webcams", "Worldwide (key needed)", windy),
     "youtube": ("YouTube Live", "Worldwide (key needed)", youtube),
 }
