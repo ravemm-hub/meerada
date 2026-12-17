@@ -1,0 +1,57 @@
+{
+ "device_id": "demo-tlv-01",
+ "device_key": "PUT-THE-KEY-FROM-relay.py-add-device",
+ "relay_url": "http://127.0.0.1:8770",
+ "status_port": 8771,
+ "idle_interval": 30,
+ "cameras": [
+  {
+   "id": "trafalgar",
+   "name": "Trafalgar Square (demo: TfL clip as a partner camera)",
+   "lat": 51.5074,
+   "lon": -0.12765,
+   "source": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06502.mp4",
+   "loop": true,
+   "fps": 4,
+   "masks": []
+  },
+  {
+   "id": "piccadilly",
+   "name": "Piccadilly Circus (demo: TfL clip as a partner camera)",
+   "lat": 51.5096,
+   "lon": -0.13484,
+   "source": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.07450.mp4",
+   "loop": true,
+   "fps": 4,
+   "masks": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.22,
+      0.0
+     ],
+     [
+      0.22,
+      0.12
+     ],
+     [
+      0.0,
+      0.12
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "la-i105",
+   "name": "I-105 at Downey Ave, Los Angeles (demo: Caltrans live as a partner camera)",
+   "lat": 33.91295,
+   "lon": -118.1516,
+   "source": "https://wzmedia.dot.ca.gov/D7/CCTV-317.stream/playlist.m3u8",
+   "fps": 4,
+   "masks": []
+  }
+ ]
+}
