@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-19T01:17Z",
+ "generated_at": "2026-12-19T05:12Z",
  "source": "openrouter public catalog",
- "count": 360,
+ "count": 359,
  "new_days": 21,
  "models": [
+  {
+   "id": "prime-intellect/intellect-4",
+   "name": "Prime Intellect: INTELLECT-4",
+   "vendor": "prime-intellect",
+   "price_in": 0.1,
+   "price_out": 0.4,
+   "context": 1048576,
+   "created": "2026-12-19",
+   "age_days": 0,
+   "free": false,
+   "modalities": "text"
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "vendor": "prime-intellect",
+   "price_in": 0.0,
+   "price_out": 0.0,
+   "context": 1048576,
+   "created": "2026-12-19",
+   "age_days": 0,
+   "free": true,
+   "modalities": "text"
+  },
   {
    "id": "google/gemini-helium",
    "name": "Google: Gemini Helium",
@@ -92,7 +116,7 @@
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "vendor": "deepseek",
-   "price_in": 0.034,
+   "price_in": 0.15,
    "price_out": 0.6,
    "context": 1048576,
    "created": "2026-12-14",
@@ -156,7 +180,7 @@
    "price_out": 0.15,
    "context": 1048576,
    "created": "2026-12-04",
-   "age_days": 14,
+   "age_days": 15,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -168,7 +192,7 @@
    "price_out": 0.175,
    "context": 1048576,
    "created": "2026-12-04",
-   "age_days": 14,
+   "age_days": 15,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -204,7 +228,7 @@
    "price_out": 4.4,
    "context": 1048576,
    "created": "2026-12-02",
-   "age_days": 16,
+   "age_days": 17,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -324,7 +348,7 @@
    "price_out": 0.099,
    "context": 1048576,
    "created": "2026-11-21",
-   "age_days": 27,
+   "age_days": 28,
    "free": false,
    "modalities": "text+image"
   },
@@ -336,7 +360,7 @@
    "price_out": 0.24,
    "context": 262144,
    "created": "2026-11-21",
-   "age_days": 27,
+   "age_days": 28,
    "free": false,
    "modalities": "text+image"
   },
@@ -444,7 +468,7 @@
    "price_out": 4.275,
    "context": 1000000,
    "created": "2026-11-16",
-   "age_days": 32,
+   "age_days": 33,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -552,7 +576,7 @@
    "price_out": 40.0,
    "context": 1000000,
    "created": "2026-11-09",
-   "age_days": 39,
+   "age_days": 40,
    "free": false,
    "modalities": "text+image+file"
   },
@@ -660,7 +684,7 @@
    "price_out": 1.2505,
    "context": 1048576,
    "created": "2026-11-04",
-   "age_days": 44,
+   "age_days": 45,
    "free": false,
    "modalities": "text+image"
   },
@@ -764,8 +788,8 @@
    "id": "moonshotai/kimi-k3.1-pro",
    "name": "MoonshotAI: Kimi K3.1 Pro",
    "vendor": "moonshotai",
-   "price_in": 1.35,
-   "price_out": 6.75,
+   "price_in": 0.207,
+   "price_out": 8.1,
    "context": 1048576,
    "created": "2026-10-23",
    "age_days": 56,
@@ -780,7 +804,7 @@
    "price_out": 0.6,
    "context": 1048576,
    "created": "2026-10-19",
-   "age_days": 60,
+   "age_days": 61,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -816,7 +840,7 @@
    "price_out": 3.0,
    "context": 262144,
    "created": "2026-10-17",
-   "age_days": 62,
+   "age_days": 63,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -1236,7 +1260,7 @@
    "price_out": 0.47,
    "context": 1000000,
    "created": "2026-09-21",
-   "age_days": 88,
+   "age_days": 89,
    "free": false,
    "modalities": "text+image+audio+video"
   },
@@ -1284,7 +1308,7 @@
    "price_out": 0.15,
    "context": 128000,
    "created": "2026-09-12",
-   "age_days": 97,
+   "age_days": 98,
    "free": false,
    "modalities": "text"
   },
@@ -1296,7 +1320,7 @@
    "price_out": 0.23,
    "context": 128000,
    "created": "2026-09-12",
-   "age_days": 97,
+   "age_days": 98,
    "free": false,
    "modalities": "text"
   },
@@ -1968,7 +1992,7 @@
    "price_out": 30.0,
    "context": 1000000,
    "created": "2026-06-24",
-   "age_days": 177,
+   "age_days": 178,
    "free": false,
    "modalities": "text+image"
   },
@@ -1980,7 +2004,7 @@
    "price_out": 3.0,
    "context": 131072,
    "created": "2026-06-18",
-   "age_days": 183,
+   "age_days": 184,
    "free": false,
    "modalities": "image+text"
   },
@@ -1992,7 +2016,7 @@
    "price_out": 12.0,
    "context": 131072,
    "created": "2026-06-18",
-   "age_days": 183,
+   "age_days": 184,
    "free": false,
    "modalities": "image+text"
   },
@@ -2220,7 +2244,7 @@
    "price_out": 1.8,
    "context": 1000000,
    "created": "2026-04-27",
-   "age_days": 235,
+   "age_days": 236,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2232,7 +2256,7 @@
    "price_out": 1.125,
    "context": 1000000,
    "created": "2026-04-27",
-   "age_days": 235,
+   "age_days": 236,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2244,7 +2268,7 @@
    "price_out": 0.878,
    "context": 262144,
    "created": "2026-04-27",
-   "age_days": 235,
+   "age_days": 236,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2256,7 +2280,7 @@
    "price_out": 3.2,
    "context": 262144,
    "created": "2026-04-27",
-   "age_days": 235,
+   "age_days": 236,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2268,7 +2292,7 @@
    "price_out": 3.04,
    "context": 262144,
    "created": "2026-04-27",
-   "age_days": 235,
+   "age_days": 236,
    "free": false,
    "modalities": "text+image+video"
   },
@@ -2304,7 +2328,7 @@
    "price_out": 1.5082,
    "context": 1048576,
    "created": "2026-04-24",
-   "age_days": 238,
+   "age_days": 239,
    "free": false,
    "modalities": "text"
   },
@@ -2316,7 +2340,7 @@
    "price_out": 0.18,
    "context": 1048576,
    "created": "2026-04-24",
-   "age_days": 238,
+   "age_days": 239,
    "free": false,
    "modalities": "text"
   },
@@ -2340,7 +2364,7 @@
    "price_out": -1000000.0,
    "context": 2000000,
    "created": "2026-04-21",
-   "age_days": 241,
+   "age_days": 242,
    "free": false,
    "modalities": "text"
   },
@@ -2372,8 +2396,8 @@
    "id": "z-ai/glm-5.1",
    "name": "Z.ai: GLM 5.1",
    "vendor": "z-ai",
-   "price_in": 1.4,
-   "price_out": 4.4,
+   "price_in": 0.94,
+   "price_out": 2.95,
    "context": 204800,
    "created": "2026-04-07",
    "age_days": 255,
@@ -2597,18 +2621,6 @@
    "modalities": "text+image"
   },
   {
-   "id": "z-ai/glm-5-turbo",
-   "name": "Z.ai: GLM 5 Turbo",
-   "vendor": "z-ai",
-   "price_in": 1.2,
-   "price_out": 4.0,
-   "context": 202752,
-   "created": "2026-03-15",
-   "age_days": 278,
-   "free": false,
-   "modalities": "text"
-  },
-  {
    "id": "nvidia/nemotron-3-super-120b-a12b",
    "name": "NVIDIA: Nemotron 3 Super",
    "vendor": "nvidia",
@@ -2636,8 +2648,8 @@
    "id": "qwen/qwen3.5-9b",
    "name": "Qwen: Qwen3.5-9B",
    "vendor": "qwen",
-   "price_in": 0.085,
-   "price_out": 0.125,
+   "price_in": 0.06,
+   "price_out": 0.088,
    "context": 262144,
    "created": "2026-03-10",
    "age_days": 283,
@@ -2676,7 +2688,7 @@
    "price_out": 1.5,
    "context": 1048576,
    "created": "2026-03-03",
-   "age_days": 290,
+   "age_days": 291,
    "free": false,
    "modalities": "text+image+video+file+audio"
   },
@@ -2864,8 +2876,8 @@
    "id": "z-ai/glm-5",
    "name": "Z.ai: GLM 5",
    "vendor": "z-ai",
-   "price_in": 1.0,
-   "price_out": 3.2,
+   "price_in": 0.6,
+   "price_out": 1.92,
    "context": 204800,
    "created": "2026-02-11",
    "age_days": 310,
@@ -2904,7 +2916,7 @@
    "price_out": 0.0,
    "context": 200000,
    "created": "2026-02-01",
-   "age_days": 320,
+   "age_days": 321,
    "free": true,
    "modalities": "text+image"
   },
@@ -2916,7 +2928,7 @@
    "price_out": 2.5,
    "context": 262144,
    "created": "2026-01-27",
-   "age_days": 325,
+   "age_days": 326,
    "free": false,
    "modalities": "text+image"
   },
@@ -2984,11 +2996,11 @@
    "id": "z-ai/glm-4.7",
    "name": "Z.ai: GLM 4.7",
    "vendor": "z-ai",
-   "price_in": 0.6,
-   "price_out": 2.2,
+   "price_in": 0.4,
+   "price_out": 1.75,
    "context": 202752,
    "created": "2025-12-22",
-   "age_days": 361,
+   "age_days": 362,
    "free": false,
    "modalities": "text"
   },
@@ -3084,7 +3096,7 @@
    "price_out": -1000000.0,
    "context": 128000,
    "created": "2025-12-05",
-   "age_days": 378,
+   "age_days": 379,
    "free": false,
    "modalities": "text"
   },
@@ -3449,18 +3461,6 @@
    "modalities": "text"
   },
   {
-   "id": "z-ai/glm-4.5v",
-   "name": "Z.ai: GLM 4.5V",
-   "vendor": "z-ai",
-   "price_in": 0.6,
-   "price_out": 1.8,
-   "context": 65536,
-   "created": "2025-08-11",
-   "age_days": 494,
-   "free": false,
-   "modalities": "text+image"
-  },
-  {
    "id": "openai/gpt-5",
    "name": "OpenAI: GPT-5",
    "vendor": "openai",
@@ -3500,8 +3500,8 @@
    "id": "openai/gpt-oss-120b",
    "name": "OpenAI: gpt-oss-120b",
    "vendor": "openai",
-   "price_in": 0.09,
-   "price_out": 0.36,
+   "price_in": 0.037,
+   "price_out": 0.17,
    "context": 131072,
    "created": "2025-08-05",
    "age_days": 500,
@@ -3565,18 +3565,6 @@
    "context": 262144,
    "created": "2025-07-29",
    "age_days": 507,
-   "free": false,
-   "modalities": "text"
-  },
-  {
-   "id": "z-ai/glm-4.5",
-   "name": "Z.ai: GLM 4.5",
-   "vendor": "z-ai",
-   "price_in": 0.6,
-   "price_out": 2.2,
-   "context": 131072,
-   "created": "2025-07-25",
-   "age_days": 511,
    "free": false,
    "modalities": "text"
   },
@@ -3912,7 +3900,7 @@
    "price_out": 0.45,
    "context": 131072,
    "created": "2025-03-12",
-   "age_days": 646,
+   "age_days": 647,
    "free": false,
    "modalities": "text+image"
   },
@@ -3936,7 +3924,7 @@
    "price_out": 8.0,
    "context": 128000,
    "created": "2025-03-07",
-   "age_days": 651,
+   "age_days": 652,
    "free": false,
    "modalities": "text+image"
   },
@@ -3948,7 +3936,7 @@
    "price_out": 15.0,
    "context": 200000,
    "created": "2025-03-07",
-   "age_days": 651,
+   "age_days": 652,
    "free": false,
    "modalities": "text+image"
   },
@@ -3960,7 +3948,7 @@
    "price_out": 8.0,
    "context": 128000,
    "created": "2025-03-07",
-   "age_days": 651,
+   "age_days": 652,
    "free": false,
    "modalities": "text"
   },
@@ -4040,8 +4028,8 @@
    "id": "deepseek/deepseek-chat",
    "name": "DeepSeek: DeepSeek V3",
    "vendor": "deepseek",
-   "price_in": 0.32,
-   "price_out": 0.89,
+   "price_in": 0.2574,
+   "price_out": 1.0287,
    "context": 163840,
    "created": "2024-12-26",
    "age_days": 722,
