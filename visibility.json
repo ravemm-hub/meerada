@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:40:07.406695+00:00",
+ "generated_at": "2026-12-20T12:46:22.488474+00:00",
  "method": {
   "queries": 218,
   "intents": [
@@ -143,45 +143,45 @@
     "ci_high": 0.9974805094345557
    },
    "names_per_answer": {
-    "value": 6.105504587155964,
+    "value": 6.0963302752293576,
     "n": 218
    },
-   "distinct_names": 1269,
-   "total_mentions": 1331,
+   "distinct_names": 1265,
+   "total_mentions": 1329,
    "cited_per_answer": {
-    "value": 6.922018348623853,
+    "value": 6.89908256880734,
     "n": 218
    },
    "sources": [
     {
      "family": "Google",
-     "count": 1073,
-     "share": 0.711066931742876
+     "count": 1068,
+     "share": 0.7101063829787234
     },
     {
      "family": "Business sites",
      "count": 423,
-     "share": 0.2803180914512923
+     "share": 0.28125
     },
     {
      "family": "Social",
      "count": 6,
-     "share": 0.003976143141153081
+     "share": 0.003989361702127659
     },
     {
      "family": "Reviews & directories",
      "count": 5,
-     "share": 0.0033134526176275677
+     "share": 0.003324468085106383
     },
     {
      "family": "News & magazines",
      "count": 2,
-     "share": 0.0013253810470510272
+     "share": 0.0013297872340425532
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 6.105504587155964,
+     "value": 6.0963302752293576,
      "n": 218
     },
     "pick_rate": {
@@ -196,21 +196,21 @@
      "ci_low": 0.0,
      "ci_high": 0.017316860318353278
     },
-    "rated_share": 0.05785123966942149,
-    "priced_share": 0.13298271975957926,
-    "own_site_share": 0.04357625845229151,
-    "listicle_share": 0.11928429423459244,
+    "rated_share": 0.05718585402558315,
+    "priced_share": 0.14070729872084273,
+    "own_site_share": 0.0436418359668924,
+    "listicle_share": 0.1196808510638298,
     "hosts_per_answer": {
      "value": 2.376146788990826,
      "n": 218
     }
    },
    "stability": {
-    "value": 0.20161725327014582,
-    "n": 121
+    "value": 0.19741068939542222,
+    "n": 131
    },
    "latency_ms": {
-    "value": 4252.48623853211,
+    "value": 4216.756880733945,
     "n": 218
    },
    "cost_usd": "6.54"
@@ -469,62 +469,62 @@
     "ci_high": 0.9248953284294246
    },
    "names_per_answer": {
-    "value": 5.5588235294117645,
+    "value": 5.583333333333333,
     "n": 204
    },
-   "distinct_names": 1041,
-   "total_mentions": 1134,
+   "distinct_names": 1049,
+   "total_mentions": 1139,
    "cited_per_answer": {
-    "value": 17.490825688073393,
+    "value": 17.495412844036696,
     "n": 218
    },
    "sources": [
     {
      "family": "Business sites",
-     "count": 3410,
-     "share": 0.8943089430894309
+     "count": 3411,
+     "share": 0.8943366544310435
     },
     {
      "family": "Wikipedia",
-     "count": 192,
-     "share": 0.05035405192761605
+     "count": 191,
+     "share": 0.05007865757734662
     },
     {
      "family": "Tripadvisor",
      "count": 58,
-     "share": 0.015211119853134015
+     "share": 0.015207131620346093
     },
     {
      "family": "Reviews & directories",
      "count": 47,
-     "share": 0.012326252294781013
+     "share": 0.01232302045097011
     },
     {
      "family": "News & magazines",
      "count": 42,
-     "share": 0.011014948859166011
+     "share": 0.01101206082852648
     },
     {
      "family": "Yelp",
      "count": 35,
-     "share": 0.00917912404930501
+     "share": 0.009176717357105402
     },
     {
      "family": "Social",
-     "count": 29,
-     "share": 0.007605559926567008
+     "count": 30,
+     "share": 0.007865757734661772
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 5.5588235294117645,
+     "value": 5.583333333333333,
      "n": 204
     },
     "pick_rate": {
-     "value": 0.16666666666666666,
+     "value": 0.16176470588235295,
      "n": 204,
-     "ci_low": 0.12178773469686582,
-     "ci_high": 0.2238678029818279
+     "ci_low": 0.1175648254177297,
+     "ci_high": 0.2184679995797684
     },
     "table_rate": {
      "value": 0.0,
@@ -532,21 +532,21 @@
      "ci_low": 0.0,
      "ci_high": 0.01848330651804066
     },
-    "rated_share": 0.03262786596119929,
-    "priced_share": 0.1111111111111111,
-    "own_site_share": 0.4294532627865961,
-    "listicle_share": 0.35982166273275634,
+    "rated_share": 0.0324846356453029,
+    "priced_share": 0.10974539069359086,
+    "own_site_share": 0.42756804214223004,
+    "listicle_share": 0.3602517042475092,
     "hosts_per_answer": {
-     "value": 8.155963302752294,
+     "value": 8.1651376146789,
      "n": 218
     }
    },
    "stability": {
-    "value": 0.26520440154161085,
-    "n": 43
+    "value": 0.2698508252753536,
+    "n": 53
    },
    "latency_ms": {
-    "value": 6983.091743119266,
+    "value": 6971.307339449541,
     "n": 218
    },
    "cost_usd": "4.36"
@@ -2520,18 +2520,18 @@
      "sources": [
       {
        "family": "Google",
-       "count": 482,
-       "share": 0.9958677685950413
+       "count": 477,
+       "share": 0.9958246346555324
       },
       {
        "family": "Business sites",
        "count": 2,
-       "share": 0.004132231404958678
+       "share": 0.0041753653444676405
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 6.025,
+       "value": 6.0,
        "n": 80
       },
       "pick_rate": {
@@ -2546,18 +2546,18 @@
        "ci_low": 0.0,
        "ci_high": 0.0458197362645751
       },
-      "rated_share": 0.002074688796680498,
-      "priced_share": 0.07053941908713693,
-      "own_site_share": 0.004149377593360996,
-      "listicle_share": 0.004132231404958678,
+      "rated_share": 0.0,
+      "priced_share": 0.09166666666666666,
+      "own_site_share": 0.004166666666666667,
+      "listicle_share": 0.0041753653444676405,
       "hosts_per_answer": {
        "value": 1.025,
        "n": 80
       }
      },
      "stability": {
-      "value": 0.1824291794441048,
-      "n": 67
+      "value": 0.17776451542685306,
+      "n": 77
      }
     },
     "chatgpt5": {
@@ -2731,30 +2731,30 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 1343,
-       "share": 0.9092755585646581
+       "count": 1344,
+       "share": 0.9093369418132612
       },
       {
        "family": "Wikipedia",
-       "count": 130,
-       "share": 0.08801624915368991
+       "count": 129,
+       "share": 0.08728010825439783
       },
       {
-       "family": "Yelp",
-       "count": 2,
-       "share": 0.0013540961408259986
+       "family": "Social",
+       "count": 3,
+       "share": 0.0020297699594046007
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.613333333333333,
+       "value": 5.68,
        "n": 75
       },
       "pick_rate": {
-       "value": 0.05333333333333334,
+       "value": 0.04,
        "n": 75,
-       "ci_low": 0.020933088960043124,
-       "ci_high": 0.1292617320481556
+       "ci_low": 0.013695816001486477,
+       "ci_high": 0.11113168623083756
       },
       "table_rate": {
        "value": 0.0,
@@ -2762,18 +2762,18 @@
        "ci_low": 0.0,
        "ci_high": 0.04872554590470005
       },
-      "rated_share": 0.0166270783847981,
-      "priced_share": 0.08788598574821853,
-      "own_site_share": 0.6365795724465558,
-      "listicle_share": 0.17535545023696683,
+      "rated_share": 0.01643192488262911,
+      "priced_share": 0.08450704225352113,
+      "own_site_share": 0.6291079812206573,
+      "listicle_share": 0.17658998646820026,
       "hosts_per_answer": {
-       "value": 7.5,
+       "value": 7.525,
        "n": 80
       }
      },
      "stability": {
-      "value": 0.22395393068469993,
-      "n": 13
+      "value": 0.2525958944437205,
+      "n": 23
      }
     }
    }
@@ -2787,7 +2787,7 @@
    "a": "chatgpt",
    "b": "chatgpt5",
    "jaccard": {
-    "value": 0.08558963507560378,
+    "value": 0.08786540466788713,
     "n": 218
    }
   },
@@ -2811,7 +2811,7 @@
    "a": "chatgpt",
    "b": "claude",
    "jaccard": {
-    "value": 0.07456794344948689,
+    "value": 0.07530796540510518,
     "n": 218
    }
   },
@@ -2835,7 +2835,7 @@
    "a": "chatgpt5",
    "b": "claude",
    "jaccard": {
-    "value": 0.057835054744073015,
+    "value": 0.058669684783772186,
     "n": 217
    }
   },
@@ -2865,6 +2865,32 @@
   }
  ],
  "top_names": [
+  {
+   "name": "Spencer Stuart",
+   "mentions": 14,
+   "engines": [
+    "chatgpt",
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "Amsterdam",
+    "Berlin",
+    "London",
+    "Madrid",
+    "New York",
+    "Paris",
+    "Singapore",
+    "Sydney",
+    "Toronto"
+   ],
+   "categories": [
+    "exec"
+   ],
+   "intents": [
+    "pro"
+   ]
+  },
   {
    "name": "Korn Ferry",
    "mentions": 13,
@@ -2918,57 +2944,6 @@
    ]
   },
   {
-   "name": "Spencer Stuart",
-   "mentions": 13,
-   "engines": [
-    "chatgpt",
-    "chatgpt5",
-    "claude"
-   ],
-   "cities": [
-    "Amsterdam",
-    "Berlin",
-    "London",
-    "Madrid",
-    "New York",
-    "Paris",
-    "Singapore",
-    "Sydney",
-    "Toronto"
-   ],
-   "categories": [
-    "exec"
-   ],
-   "intents": [
-    "pro"
-   ]
-  },
-  {
-   "name": "Colliers",
-   "mentions": 12,
-   "engines": [
-    "chatgpt",
-    "chatgpt5",
-    "claude"
-   ],
-   "cities": [
-    "Amsterdam",
-    "Berlin",
-    "London",
-    "Madrid",
-    "New York",
-    "Paris",
-    "Sydney",
-    "Toronto"
-   ],
-   "categories": [
-    "cre"
-   ],
-   "intents": [
-    "pro"
-   ]
-  },
-  {
    "name": "Cushman & Wakefield",
    "mentions": 12,
    "engines": [
@@ -2994,13 +2969,15 @@
    ]
   },
   {
-   "name": "CBRE",
-   "mentions": 10,
+   "name": "Colliers",
+   "mentions": 11,
    "engines": [
+    "chatgpt",
     "chatgpt5",
     "claude"
    ],
    "cities": [
+    "Amsterdam",
     "Berlin",
     "London",
     "Madrid",
@@ -3043,6 +3020,31 @@
    "intents": [
     "pro",
     "product"
+   ]
+  },
+  {
+   "name": "JLL",
+   "mentions": 10,
+   "engines": [
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "Amsterdam",
+    "Berlin",
+    "Dubai",
+    "London",
+    "Madrid",
+    "New York",
+    "Paris",
+    "Singapore",
+    "Sydney"
+   ],
+   "categories": [
+    "cre"
+   ],
+   "intents": [
+    "pro"
    ]
   },
   {
@@ -3091,6 +3093,29 @@
    ],
    "intents": [
     "local",
+    "pro"
+   ]
+  },
+  {
+   "name": "CBRE",
+   "mentions": 9,
+   "engines": [
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "Berlin",
+    "London",
+    "Madrid",
+    "New York",
+    "Paris",
+    "Sydney",
+    "Toronto"
+   ],
+   "categories": [
+    "cre"
+   ],
+   "intents": [
     "pro"
    ]
   },
@@ -3167,54 +3192,6 @@
    ]
   },
   {
-   "name": "JLL",
-   "mentions": 9,
-   "engines": [
-    "chatgpt5"
-   ],
-   "cities": [
-    "Amsterdam",
-    "Berlin",
-    "Dubai",
-    "London",
-    "Madrid",
-    "New York",
-    "Paris",
-    "Singapore",
-    "Sydney"
-   ],
-   "categories": [
-    "cre"
-   ],
-   "intents": [
-    "pro"
-   ]
-  },
-  {
-   "name": "Knight Frank",
-   "mentions": 9,
-   "engines": [
-    "chatgpt",
-    "chatgpt5",
-    "claude"
-   ],
-   "cities": [
-    "Berlin",
-    "Dubai",
-    "London",
-    "Madrid",
-    "Sydney"
-   ],
-   "categories": [
-    "cre",
-    "realtor"
-   ],
-   "intents": [
-    "local",
-    "pro"
-   ]
-  },
-  {
    "name": "Omnisend",
    "mentions": 9,
    "engines": [
@@ -3252,6 +3229,29 @@
    ],
    "intents": [
     "software"
+   ]
+  },
+  {
+   "name": "Knight Frank",
+   "mentions": 8,
+   "engines": [
+    "chatgpt",
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "Dubai",
+    "London",
+    "Madrid",
+    "Sydney"
+   ],
+   "categories": [
+    "cre",
+    "realtor"
+   ],
+   "intents": [
+    "local",
+    "pro"
    ]
   },
   {
@@ -22296,7 +22296,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-27T16:55:48.465715+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -22485,7 +22485,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-27T16:55:48.465715+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -22550,7 +22550,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-27T16:55:48.465715+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -22608,7 +22608,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -22673,7 +22673,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -22733,7 +22733,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -22788,7 +22788,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -22856,7 +22856,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -23049,7 +23049,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -23117,7 +23117,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-11-28T15:47:02.199675+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "gemini": null,
     "claude": {
@@ -26415,16 +26415,19 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Maida Smiles - Maida Vale, London W9",
-      "Angel Smile Dental - Islington, London",
-      "Kaleidoscope Dental Specialists - Marylebone, London W1"
+      "Dental Implants London in South Kensington",
+      "Wimpole Street Dental Clinic near Harley Street",
+      "Dentaprime UK in Stratford, London",
+      "Neem Tree Dental in Esher and Wandsworth",
+      "Kaleidoscope Dental Specialists in Marylebone, London",
+      "London Dental Specialists near Regents Park Road"
      ],
      "sources": [
       "Business sites",
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -26719,17 +26722,17 @@
     "claude": {
      "names": [
       "Cushman & Wakefield",
-      "Colliers",
+      "Pilcher London",
+      "JLL",
       "Cluttons",
-      "RX London",
-      "Compton",
-      "Pilcher London"
+      "RX London"
      ],
      "sources": [
-      "Business sites"
+      "Business sites",
+      "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -27040,18 +27043,18 @@
     "claude": {
      "names": [
       "Specialized CFO Firms",
-      "FD Capital",
-      "Artemis Clarke, CFO & FD Recruitment",
       "Marks Sattin",
-      "Russell Reynolds Associates",
-      "Stone Executive",
-      "Eton Bridge Partners"
+      "Artemis Clarke, CFO & FD Recruitment",
+      "EMA Partners Executive Headhunters and Elliot Marsh",
+      "FD Capital",
+      "Large Global Firms with Strong CFO Practice",
+      "Russell Reynolds Associates"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -27216,12 +27219,14 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Immigration-Focused Firms",
+      "Immigration-Only Firms",
       "VISAGUARD.Berlin",
+      "BLKR",
+      "Kraft & Rapp",
+      "Full-Service Firms with Immigration Specialization",
+      "Schlun & Elseven",
       "Fiona Macdonald Rechtsanwältin",
       "Reboot Legal",
-      "Full-Service Firms with Immigration Expertise",
-      "Schlun & Elseven",
       "Rechtsanwaltskanzlei Nadiraschwili"
      ],
      "sources": [
@@ -27229,7 +27234,7 @@
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -27402,16 +27407,18 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Fertility Centre Berlin-Mitte (Reproductive Medicine Berlin)",
-      "MVZ Kinderwunsch at Gendarmenmarkt",
-      "Fertility Centre at the Gedächtniskirche"
+      "Fertility Center Berlin",
+      "Ceres Fertility Center Berlin",
+      "Praxis for Fertility",
+      "Wunschkinder Berlin",
+      "Kinderwunsch Berlin"
      ],
      "sources": [
       "Business sites",
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -27577,19 +27584,19 @@
     "claude": {
      "names": [
       "Dr. Kors Dermatology Practice (Berlin-Weißensee)",
-      "Dermatology Practice B18 (Berlin Wilmersdorf)",
-      "Dr. Juliane Bodo (Berlin-Charlottenburg)",
-      "BellaDerma (Wilmersdorf-Charlottenburg and Mitte)",
+      "Dr. Bodo (Berlin-Charlottenburg)",
+      "Dermatology Practice B18 (Berlin-Wilmersdorf)",
+      "BellaDerma (Berlin-Wilmersdorf-Charlottenburg and Mitte)",
       "SkinTime (Berlin-Mitte)",
-      "Genclique Aesthetics (Berlin Ku'damm)",
-      "Dr. Meike Schröder (Berlin-Zehlendorf)"
+      "SCHÖNE HAUT (Berlin-Zehlendorf)",
+      "Genclique Aesthetics (Berlin-Kurfürstendamm)"
      ],
      "sources": [
       "Business sites",
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -27776,21 +27783,19 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Established Wealth Management Firms",
-      "Berlin Portfolio Management (BPM)",
+      "Primary Recommendation",
       "Hansen & Heinrich AG",
-      "Quirin Privatbank",
+      "Contact",
       "quirion",
-      "Traditional Banking",
-      "Berliner Sparkasse (Private Banking)",
       "Important note"
      ],
      "sources": [
       "Business sites",
+      "Social",
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -27974,14 +27979,16 @@
      "names": [
       "Berlin British School (BBS)",
       "Berlin International School (BIS)",
-      "Berlin Brandenburg International School (BBIS)",
-      "Berlin Metropolitan School (BMS)"
+      "Berlin Metropolitan School",
+      "BBIS Berlin Brandenburg International School",
+      "Berlin British School"
      ],
      "sources": [
-      "Business sites"
+      "Business sites",
+      "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -28149,9 +28156,10 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Implantology Center Berlin am Kudamm (Dental21)",
-      "New Dental Studio",
-      "Oral Surgery Rosenthaler",
+      "Dental21 Berlin Kudamm",
+      "Oralchirurgie Rosenthal",
+      "Panorama1 Dental Practice",
+      "Digital Dental Arts (Zahnarzt Björn Bierlich)",
       "BERLIN-KLINIK International Dental Clinic"
      ],
      "sources": [
@@ -28159,7 +28167,7 @@
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -28339,20 +28347,20 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Large International Agencies",
-      "Savills",
+      "Large, Established Agencies",
       "Engel & Völkers Commercial Berlin",
-      "CBRE",
-      "Knight Frank",
-      "Specialized Commercial Space Providers",
+      "Savills",
       "GSG Berlin",
-      "AVENTOS"
+      "AVENTOS",
+      "Smaller Specialized Firms",
+      "PROFILE Property Consulting GmbH",
+      "Basis AG Immobilienberatung"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     }
    }
   },
@@ -32761,17 +32769,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Seeley Group Private Wealth Management",
-      "RBC Wealth Management",
-      "Fine Wealth Management of RBC Dominion Securities",
-      "Denham Private Wealth of RBC Dominion Securities",
-      "Evans Investment Counsel"
+      "Evans Investment Counsel",
+      "Hillsdale Investment Management Inc",
+      "TD Wealth Private Wealth Management",
+      "BlueSky Investment Counsel",
+      "Guardian Capital Advisors LP",
+      "Bell Financial Group"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -32819,18 +32828,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Upper Canada College",
+      "The York School",
       "Branksome Hall",
-      "Columbia International College",
-      "Bayview Glen",
-      "De La Salle College",
-      "Canada's International School (Toronto French School)"
+      "Keystone International Schools",
+      "Laureate College",
+      "USCA Academy",
+      "Urban International School"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -32881,20 +32890,20 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Implant Dentistry Toronto",
-      "Belman Dental Centre",
-      "Jane Street Dental Clinic",
-      "Yonge and Bloor Dental Care",
-      "Innova Dental",
+      "Glen Oak Dental",
+      "Dentistry On The PATH",
       "Smiles Dentistry",
       "SmileCrafters Dental",
-      "Diamond Dental Clinics"
+      "Harbour Dental Centre",
+      "Dr. Herbert Veisman",
+      "Innova Dental",
+      "Clovedent Family Dentistry"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -32946,18 +32955,18 @@
    "engines": {
     "chatgpt": {
      "names": [
+      "Cresa Toronto Inc",
+      "CBRE Limited",
+      "Newmark",
+      "Allen Mayer, Real Estate Broker",
       "M.J. Lawson Real Estate Ltd",
-      "Beacon Advisors",
-      "Gitalis Real Estate",
-      "CB Metropolitan Realty Inc",
-      "City Commercial Realty Group Ltd",
-      "Dell Corporation Realty Ltd"
+      "Allen Mayer"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -33003,17 +33012,19 @@
    "engines": {
     "chatgpt": {
      "names": [
+      "Spencer Stuart",
+      "Kassen",
+      "Stanton Chase",
+      "Finch",
+      "Hunter Sheppard",
       "Caldwell",
-      "Thorek/Scott & Partners",
-      "Stanton Chase Toronto",
-      "BJRC Recruiting",
-      "Finch"
+      "The Mason Group"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -33066,20 +33077,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Parish Patience Immigration",
       "ALC Lawyers",
-      "Leeco Migration Law Firm",
-      "Jameson Law",
-      "IME Advisors",
-      "Rocket & Ash Immigration Law",
-      "VisaEnvoy",
-      "Align Law Immigration"
+      "Immigration Solutions Lawyers",
+      "T & T Lawyers",
+      "Stephan & Co Lawyers",
+      "Kah Lawyers",
+      "Rocket & Ash Immigration Law"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -33129,18 +33138,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Life Fertility Clinic Sydney",
-      "Demeter Fertility",
-      "Westmead Fertility Centre",
-      "Genea Sydney CBD",
-      "City Fertility Sydney CBD",
-      "Monash IVF Sydney CBD"
+      "Monash IVF Sydney CBD Clinic",
+      "Dr. Mark Livingstone at Genea Sydney CBD",
+      "IVFAustralia Bond Street Clinic",
+      "Life Fertility Clinic Sydney – Potts Point",
+      "Dr. Danielle Robson",
+      "Dr. Antony Lighten"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -33186,18 +33195,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Cosmedix Clinics",
-      "Sydney Dermatology Group",
       "Northern Sydney Dermatology & Laser",
-      "Dr. Josh Wall",
-      "MD Cosmedical Solutions",
-      "Skinnovation Laser Clinic"
+      "The Skin Hospital",
+      "Dr. Victoria Harris Dermatology",
+      "Neutral Bay Dermatology",
+      "Aurora Dermatology",
+      "Cosmetic Medical Clinic (CMC NSW)"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -33241,20 +33250,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Bridge Private Wealth",
       "Ginkgo Private",
-      "Choice Capital",
       "Logan Private Wealth",
-      "Leyland Private Asset Management",
-      "Sherlock Wealth",
       "James Hayes Financial Planner",
-      "York Wealth Management"
+      "Perpetual Private",
+      "Altus Financial",
+      "Shadforth Financial Group"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [],
@@ -33301,17 +33308,16 @@
     "chatgpt": {
      "names": [
       "International Grammar School",
-      "The King's School",
-      "Meridian International School",
-      "Sydney Japanese International School",
-      "The International French School of Sydney",
-      "Monte Sant' Angelo Mercy College"
+      "Kambala",
+      "St Andrew's Cathedral School",
+      "Australian International Academy of Education",
+      "Sydney Japanese International School"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-29T15:23:30.880302+00:00"
+     "asked_at": "2026-12-20T12:46:22.488474+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -33543,5 +33549,5 @@
    }
   }
  ],
- "answers_total": 1687
+ "answers_total": 1727
 }
