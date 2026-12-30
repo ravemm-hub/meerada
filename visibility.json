@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:21:33.469507+00:00",
+ "generated_at": "2026-12-30T14:39:26.129022+00:00",
  "method": {
   "queries": 218,
   "intents": [
@@ -143,45 +143,45 @@
     "ci_high": 0.9953091044825475
    },
    "names_per_answer": {
-    "value": 5.922018348623853,
+    "value": 5.89908256880734,
     "n": 218
    },
-   "distinct_names": 1223,
-   "total_mentions": 1291,
+   "distinct_names": 1218,
+   "total_mentions": 1286,
    "cited_per_answer": {
-    "value": 6.692660550458716,
+    "value": 6.655963302752293,
     "n": 218
    },
    "sources": [
     {
      "family": "Google",
-     "count": 1033,
-     "share": 0.7080191912268677
+     "count": 1026,
+     "share": 0.7070985527222605
     },
     {
      "family": "Business sites",
-     "count": 414,
-     "share": 0.2837559972583962
+     "count": 413,
+     "share": 0.284631288766368
     },
     {
      "family": "Reviews & directories",
      "count": 6,
-     "share": 0.00411240575736806
+     "share": 0.004135079255685734
     },
     {
      "family": "Social",
      "count": 4,
-     "share": 0.0027416038382453737
+     "share": 0.0027567195037904893
     },
     {
      "family": "News & magazines",
      "count": 2,
-     "share": 0.0013708019191226869
+     "share": 0.0013783597518952446
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 5.922018348623853,
+     "value": 5.89908256880734,
      "n": 218
     },
     "pick_rate": {
@@ -196,21 +196,21 @@
      "ci_low": 0.0,
      "ci_high": 0.017316860318353278
     },
-    "rated_share": 0.027885360185902403,
-    "priced_share": 0.1192873741285825,
-    "own_site_share": 0.041053446940356314,
-    "listicle_share": 0.10555174777244689,
+    "rated_share": 0.024883359253499222,
+    "priced_share": 0.11741835147744946,
+    "own_site_share": 0.04121306376360809,
+    "listicle_share": 0.10613370089593384,
     "hosts_per_answer": {
-     "value": 2.3486238532110093,
+     "value": 2.3440366972477062,
      "n": 218
     }
    },
    "stability": {
-    "value": 0.1500925255185838,
-    "n": 214
+    "value": 0.14952812597847676,
+    "n": 218
    },
    "latency_ms": {
-    "value": 4245.435779816514,
+    "value": 4219.522935779816,
     "n": 218
    },
    "cost_usd": "6.54"
@@ -457,10 +457,10 @@
    "errors": 0,
    "last_error": null,
    "named_rate": {
-    "value": 0.944954128440367,
+    "value": 0.9403669724770642,
     "n": 218,
-    "ci_low": 0.9062631007867269,
-    "ci_high": 0.9682347391134541
+    "ci_low": 0.9006596035401169,
+    "ci_high": 0.9648227947116088
    },
    "searched_rate": {
     "value": 0.8990825688073395,
@@ -469,84 +469,84 @@
     "ci_high": 0.9324081680813433
    },
    "names_per_answer": {
-    "value": 5.762135922330097,
-    "n": 206
+    "value": 5.795121951219512,
+    "n": 205
    },
-   "distinct_names": 1089,
-   "total_mentions": 1187,
+   "distinct_names": 1084,
+   "total_mentions": 1188,
    "cited_per_answer": {
-    "value": 17.69724770642202,
+    "value": 17.68807339449541,
     "n": 218
    },
    "sources": [
     {
      "family": "Business sites",
-     "count": 3426,
-     "share": 0.8880248833592534
+     "count": 3428,
+     "share": 0.8890041493775933
     },
     {
      "family": "Wikipedia",
-     "count": 218,
-     "share": 0.05650596163815448
+     "count": 217,
+     "share": 0.05627593360995851
     },
     {
      "family": "Tripadvisor",
-     "count": 79,
-     "share": 0.020476931052358736
+     "count": 76,
+     "share": 0.01970954356846473
     },
     {
      "family": "Reviews & directories",
-     "count": 45,
-     "share": 0.01166407465007776
+     "count": 43,
+     "share": 0.011151452282157677
     },
     {
      "family": "Yelp",
      "count": 32,
-     "share": 0.00829445308449974
+     "share": 0.008298755186721992
+    },
+    {
+     "family": "Social",
+     "count": 31,
+     "share": 0.008039419087136929
     },
     {
      "family": "News & magazines",
      "count": 29,
-     "share": 0.00751684810782789
-    },
-    {
-     "family": "Social",
-     "count": 29,
-     "share": 0.00751684810782789
+     "share": 0.007520746887966805
     }
    ],
    "choosing": {
     "candidates": {
-     "value": 5.762135922330097,
-     "n": 206
+     "value": 5.795121951219512,
+     "n": 205
     },
     "pick_rate": {
-     "value": 0.16019417475728157,
-     "n": 206,
-     "ci_low": 0.11639909348879444,
-     "ci_high": 0.21643100311740754
+     "value": 0.15121951219512195,
+     "n": 205,
+     "ci_low": 0.10862327538518729,
+     "ci_high": 0.20664724543058888
     },
     "table_rate": {
      "value": 0.0,
-     "n": 206,
+     "n": 205,
      "ci_low": 0.0,
-     "ci_high": 0.018307142149125814
+     "ci_high": 0.018394802568070728
     },
-    "rated_share": 0.031171019376579612,
-    "priced_share": 0.10951979780960404,
-    "own_site_share": 0.43218197135636055,
-    "listicle_share": 0.34240539139450493,
+    "rated_share": 0.03535353535353535,
+    "priced_share": 0.1111111111111111,
+    "own_site_share": 0.4292929292929293,
+    "listicle_share": 0.34310165975103735,
     "hosts_per_answer": {
-     "value": 8.1651376146789,
+     "value": 8.160550458715596,
      "n": 218
     }
    },
    "stability": {
-    "value": 0.24830461509293622,
-    "n": 137
+    "value": 0.24529663458234885,
+    "n": 147
    },
    "latency_ms": {
-    "value": 6860.137614678899,
+    "value": 6857.605504587156,
     "n": 218
    },
    "cost_usd": "4.36"
@@ -575,18 +575,18 @@
      "sources": [
       {
        "family": "Google",
-       "count": 322,
-       "share": 0.9847094801223242
+       "count": 315,
+       "share": 0.987460815047022
       },
       {
        "family": "Business sites",
-       "count": 5,
-       "share": 0.01529051987767584
+       "count": 4,
+       "share": 0.012539184952978056
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 6.62,
+       "value": 6.52,
        "n": 50
       },
       "pick_rate": {
@@ -601,18 +601,18 @@
        "ci_low": 0.0,
        "ci_high": 0.07135003417431873
       },
-      "rated_share": 0.02416918429003021,
-      "priced_share": 0.07854984894259819,
+      "rated_share": 0.012269938650306749,
+      "priced_share": 0.0705521472392638,
       "own_site_share": 0.0,
       "listicle_share": 0.0,
       "hosts_per_answer": {
-       "value": 1.1,
+       "value": 1.08,
        "n": 50
       }
      },
      "stability": {
-      "value": 0.14168894475799848,
-      "n": 46
+      "value": 0.13990044922397865,
+      "n": 50
      }
     },
     "chatgpt5": {
@@ -1082,7 +1082,7 @@
      ],
      "choosing": {
       "candidates": {
-       "value": 5.56,
+       "value": 5.76,
        "n": 25
       },
       "pick_rate": {
@@ -1097,9 +1097,9 @@
        "ci_low": 0.0,
        "ci_high": 0.13319649395317873
       },
-      "rated_share": 0.03597122302158273,
-      "priced_share": 0.26618705035971224,
-      "own_site_share": 0.12949640287769784,
+      "rated_share": 0.034722222222222224,
+      "priced_share": 0.2569444444444444,
+      "own_site_share": 0.125,
       "listicle_share": 0.7463651050080775,
       "hosts_per_answer": {
        "value": 14.16,
@@ -1107,8 +1107,8 @@
       }
      },
      "stability": {
-      "value": 0.10551994301994301,
-      "n": 9
+      "value": 0.09496794871794871,
+      "n": 10
      }
     }
    }
@@ -1331,23 +1331,23 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 344,
-       "share": 0.9717514124293786
+       "count": 356,
+       "share": 0.964769647696477
       },
       {
        "family": "Wikipedia",
        "count": 6,
-       "share": 0.01694915254237288
+       "share": 0.016260162601626018
       },
       {
        "family": "Social",
-       "count": 3,
-       "share": 0.00847457627118644
+       "count": 6,
+       "share": 0.016260162601626018
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 5.6875,
+       "value": 5.5,
        "n": 16
       },
       "pick_rate": {
@@ -1363,17 +1363,17 @@
        "ci_high": 0.19361341827271994
       },
       "rated_share": 0.0,
-      "priced_share": 0.24175824175824176,
-      "own_site_share": 0.16483516483516483,
-      "listicle_share": 0.6129943502824858,
+      "priced_share": 0.2840909090909091,
+      "own_site_share": 0.18181818181818182,
+      "listicle_share": 0.6151761517615176,
       "hosts_per_answer": {
-       "value": 10.6875,
+       "value": 11.25,
        "n": 16
       }
      },
      "stability": {
-      "value": 0.21429924242424242,
-      "n": 8
+      "value": 0.27588383838383834,
+      "n": 10
      }
     }
    }
@@ -1611,30 +1611,30 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 161,
-       "share": 0.696969696969697
+       "count": 167,
+       "share": 0.7136752136752137
       },
       {
        "family": "Tripadvisor",
-       "count": 65,
-       "share": 0.2813852813852814
+       "count": 62,
+       "share": 0.26495726495726496
       },
       {
        "family": "Reviews & directories",
        "count": 5,
-       "share": 0.021645021645021644
+       "share": 0.021367521367521368
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 6.230769230769231,
+       "value": 6.384615384615385,
        "n": 13
       },
       "pick_rate": {
-       "value": 0.07692307692307693,
+       "value": 0.0,
        "n": 13,
-       "ci_low": 0.013710066379696323,
-       "ci_high": 0.3331453392824736
+       "ci_low": 0.0,
+       "ci_high": 0.22810184305529166
       },
       "table_rate": {
        "value": 0.0,
@@ -1642,18 +1642,18 @@
        "ci_low": 0.0,
        "ci_high": 0.22810184305529166
       },
-      "rated_share": 0.07407407407407407,
-      "priced_share": 0.06172839506172839,
-      "own_site_share": 0.1111111111111111,
-      "listicle_share": 0.3203463203463203,
+      "rated_share": 0.12048192771084337,
+      "priced_share": 0.04819277108433735,
+      "own_site_share": 0.12048192771084337,
+      "listicle_share": 0.3034188034188034,
       "hosts_per_answer": {
-       "value": 7.923076923076923,
+       "value": 7.846153846153846,
        "n": 13
       }
      },
      "stability": {
-      "value": 0.22364718614718615,
-      "n": 8
+      "value": 0.18606060606060607,
+      "n": 10
      }
     }
    }
@@ -1872,10 +1872,10 @@
     "claude": {
      "asked": 16,
      "named_rate": {
-      "value": 1.0,
+      "value": 0.9375,
       "n": 16,
-      "ci_low": 0.8063865817272802,
-      "ci_high": 1.0
+      "ci_low": 0.7167073163197013,
+      "ci_high": 0.9888809426916687
      },
      "searched_rate": {
       "value": 1.0,
@@ -1886,49 +1886,49 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 278,
-       "share": 0.9174917491749175
+       "count": 276,
+       "share": 0.9169435215946844
       },
       {
        "family": "Wikipedia",
        "count": 23,
-       "share": 0.07590759075907591
+       "share": 0.07641196013289037
       },
       {
        "family": "Reviews & directories",
        "count": 2,
-       "share": 0.006600660066006601
+       "share": 0.006644518272425249
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 7.125,
-       "n": 16
+       "value": 7.333333333333333,
+       "n": 15
       },
       "pick_rate": {
-       "value": 0.125,
-       "n": 16,
-       "ci_low": 0.034976749337057134,
-       "ci_high": 0.3602333143674828
+       "value": 0.06666666666666667,
+       "n": 15,
+       "ci_low": 0.011866588606194828,
+       "ci_high": 0.29817077552423993
       },
       "table_rate": {
        "value": 0.0,
-       "n": 16,
+       "n": 15,
        "ci_low": 0.0,
-       "ci_high": 0.19361341827271994
+       "ci_high": 0.20388926630434784
       },
-      "rated_share": 0.02631578947368421,
-      "priced_share": 0.043859649122807015,
-      "own_site_share": 0.5087719298245614,
-      "listicle_share": 0.19801980198019803,
+      "rated_share": 0.02727272727272727,
+      "priced_share": 0.045454545454545456,
+      "own_site_share": 0.4727272727272727,
+      "listicle_share": 0.2159468438538206,
       "hosts_per_answer": {
        "value": 9.0,
        "n": 16
       }
      },
      "stability": {
-      "value": 0.32188852813852814,
-      "n": 8
+      "value": 0.27001082251082253,
+      "n": 10
      }
     }
    }
@@ -2166,23 +2166,23 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 153,
-       "share": 0.864406779661017
+       "count": 138,
+       "share": 0.8571428571428571
       },
       {
        "family": "Yelp",
        "count": 14,
-       "share": 0.07909604519774012
+       "share": 0.08695652173913043
       },
       {
        "family": "Wikipedia",
-       "count": 7,
-       "share": 0.03954802259887006
+       "count": 6,
+       "share": 0.037267080745341616
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 4.25,
+       "value": 4.625,
        "n": 8
       },
       "pick_rate": {
@@ -2197,18 +2197,18 @@
        "ci_low": 0.0,
        "ci_high": 0.32441561951087694
       },
-      "rated_share": 0.14705882352941177,
-      "priced_share": 0.11764705882352941,
-      "own_site_share": 0.6764705882352942,
-      "listicle_share": 0.2711864406779661,
+      "rated_share": 0.16216216216216217,
+      "priced_share": 0.13513513513513514,
+      "own_site_share": 0.6756756756756757,
+      "listicle_share": 0.2546583850931677,
       "hosts_per_answer": {
-       "value": 8.555555555555555,
+       "value": 7.555555555555555,
        "n": 9
       }
      },
      "stability": {
-      "value": 0.3013888888888889,
-      "n": 6
+      "value": 0.2760416666666667,
+      "n": 8
      }
     }
    }
@@ -2446,23 +2446,23 @@
      "sources": [
       {
        "family": "Business sites",
-       "count": 160,
-       "share": 0.9142857142857143
+       "count": 161,
+       "share": 0.930635838150289
       },
       {
        "family": "Social",
-       "count": 6,
-       "share": 0.03428571428571429
+       "count": 5,
+       "share": 0.028901734104046242
       },
       {
        "family": "Reviews & directories",
-       "count": 6,
-       "share": 0.03428571428571429
+       "count": 4,
+       "share": 0.023121387283236993
       }
      ],
      "choosing": {
       "candidates": {
-       "value": 7.25,
+       "value": 7.0,
        "n": 8
       },
       "pick_rate": {
@@ -2478,17 +2478,17 @@
        "ci_high": 0.32441561951087694
       },
       "rated_share": 0.0,
-      "priced_share": 0.08620689655172414,
-      "own_site_share": 0.6896551724137931,
-      "listicle_share": 0.2,
+      "priced_share": 0.07142857142857142,
+      "own_site_share": 0.6964285714285714,
+      "listicle_share": 0.18497109826589594,
       "hosts_per_answer": {
        "value": 9.666666666666666,
        "n": 9
       }
      },
      "stability": {
-      "value": 0.36848072562358275,
-      "n": 7
+      "value": 0.37242063492063493,
+      "n": 8
      }
     }
    }
@@ -2782,7 +2782,7 @@
    "a": "chatgpt",
    "b": "chatgpt5",
    "jaccard": {
-    "value": 0.09023438956857738,
+    "value": 0.09027460165007385,
     "n": 218
    }
   },
@@ -2806,7 +2806,7 @@
    "a": "chatgpt",
    "b": "claude",
    "jaccard": {
-    "value": 0.08006996376532265,
+    "value": 0.08051941237990887,
     "n": 218
    }
   },
@@ -2830,7 +2830,7 @@
    "a": "chatgpt5",
    "b": "claude",
    "jaccard": {
-    "value": 0.06468485230964993,
+    "value": 0.06388880465040746,
     "n": 218
    }
   },
@@ -3226,6 +3226,26 @@
    ]
   },
   {
+   "name": "Google Data Analytics Professional Certificate",
+   "mentions": 8,
+   "engines": [
+    "chatgpt",
+    "chatgpt5",
+    "claude"
+   ],
+   "cities": [
+    "London",
+    "New York City",
+    "Tel Aviv"
+   ],
+   "categories": [
+    "dataonline"
+   ],
+   "intents": [
+    "education"
+   ]
+  },
+  {
    "name": "Pipedrive",
    "mentions": 8,
    "engines": [
@@ -3266,26 +3286,6 @@
    "intents": [
     "local",
     "pro"
-   ]
-  },
-  {
-   "name": "Google Data Analytics Professional Certificate",
-   "mentions": 7,
-   "engines": [
-    "chatgpt",
-    "chatgpt5",
-    "claude"
-   ],
-   "cities": [
-    "London",
-    "New York City",
-    "Tel Aviv"
-   ],
-   "categories": [
-    "dataonline"
-   ],
-   "intents": [
-    "education"
    ]
   },
   {
@@ -26172,18 +26172,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Dr. Gidi Katz Dental Clinic",
+      "Dr. Lena Zembel Dental Clinic",
       "Dr. Eran Zenziper",
       "Dr. Evgeny Weinberg",
-      "Dr. Ron Yahav",
-      "Dante Dental",
-      "Dr. Karmi Libi"
+      "Dental Harmonia Tel Aviv",
+      "Dr. Arieh Maimon Dental Clinic",
+      "Dr. Yosef Shaulov Dental Clinic"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-11-25T05:30:23.124061+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -26718,18 +26718,17 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "AcroByJoe",
+      "The Space",
       "Tazuz Sports",
-      "Prana Yoga Tel Aviv",
-      "Fithouse Rothschild",
       "Yoga Levontin",
-      "Sivananda Yoga Center Tel Aviv"
+      "Health Yoga – Beit Frankfurt Community Center",
+      "Iyengar Yoga Center TLV"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -27854,20 +27853,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Yaakov Bar Am",
-      "Miriam Shestack",
-      "Eve Karlin",
-      "Raul Ionut Cormos",
-      "Lior Farhi",
+      "Leon Kesler",
       "Harel Ashram",
-      "Elinor Yosef",
-      "Yoni Ouaki"
+      "Training Room",
+      "Human Vortex Training",
+      "Nisan Fitness & Health",
+      "Yoni Coach Tlv"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29009,20 +29006,19 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Attorney El-Ram Zelznik",
-      "Ravid Barami Law Office",
-      "Vanunu & Co. Law and Mediation Office",
-      "Chaya Lazar Notkin - Law Office, Notary, Mediation",
-      "Adv. Liron Sheinkman, Law Office and Mediation",
-      "Adv. Lihi Cohen-Dembinsky - Firon Law Firm",
-      "Chaya Lazar Notkin - Law Office",
-      "Adv. Liron Sheinkman"
+      "Adv. Lihi Cohen-Dembinsky",
+      "Maya Rotenberg Law Office",
+      "Adv. Hagit Halevy",
+      "Kati Tal - Law Office & Mediation",
+      "Liron Sheinkman, Law Office and Mediation",
+      "Adv. Jay Hait",
+      "Liron Sheinkman"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29494,17 +29490,19 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "TheBookeepers C.P.A",
-      "Barzily & Co",
-      "Ofer Goldstein Accountants",
-      "PWC Accountants Chains",
-      "Ran Accountant"
+      "TheBookkeepers C.P.A",
+      "Yaacov Eliraz & Co., CPAs",
+      "Nadav Rotem CPA",
+      "MAR & CO",
+      "Lazar & Co",
+      "Ezra CPA and Consultants",
+      "Yaacov Eliraz & Co"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -29655,20 +29653,17 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Trusso",
       "Contractor Foreman",
-      "BuilderMate",
-      "Buildertrend",
-      "Flexible & Customizable",
-      "Specialty Focus",
-      "JobNimbus",
-      "Fieldwire"
+      "Trusso",
+      "JobTread",
+      "Fieldwire",
+      "BuilderTREND"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-12-06T15:54:56.485851+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -29712,20 +29707,21 @@
     "gemini": null,
     "claude": {
      "names": [
+      "Hotels with Children's Pools",
+      "The Vista at Hilton Tel Aviv",
+      "The David Kempinski Tel Aviv",
+      "Sheraton Grand Tel Aviv",
       "Dan Tel Aviv Hotel",
-      "Hilton Tel Aviv",
-      "Royal Beach Tel Aviv By Isrotel Exclusive",
-      "Carlton Tel Aviv Hotel",
-      "Sea Tower by Isrotel Design",
-      "Dan Panorama Tel Aviv",
-      "Orchid Tel Aviv"
+      "Royal Beach Hotel Tel Aviv by Isrotel Exclusive",
+      "The Norman Tel Aviv",
+      "Crowne Plaza Tel Aviv"
      ],
      "sources": [
       "Business sites",
       "Tripadvisor"
      ],
      "searched": true,
-     "asked_at": "2026-12-06T15:54:56.485851+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -29779,17 +29775,18 @@
     "gemini": null,
     "claude": {
      "names": [
+      "Best for VC-Backed Startups",
       "Kruze Consulting",
-      "TS Global Outsourcing",
-      "EisnerAmper",
-      "GTA Accounting Group"
+      "Ursa Consultants",
+      "Purewater Financial",
+      "Bookkeeper360"
      ],
      "sources": [
       "Business sites",
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-12-07T20:05:49.805288+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -29848,15 +29845,17 @@
       "Liza Driving School",
       "Glow Driving School",
       "Bill Plant Driving School",
-      "Herne Hill Driving School",
-      "Abbies Driving School"
+      "driveJohnson's",
+      "Wimbledon Driving School",
+      "Notting Hill Driving School",
+      "123 Drive"
      ],
      "sources": [
       "Business sites",
       "Yelp"
      ],
      "searched": true,
-     "asked_at": "2026-12-07T20:05:49.805288+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -29909,13 +29908,11 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Appleyard Flowers London",
+      "Appleyard Flowers",
       "FLOWERBX",
       "Flowers Online24",
+      "Flower Station",
       "Eflorist",
-      "24/7 Service",
-      "The Flower Station",
-      "Elisana Florist",
       "Flowers & Plants Co"
      ],
      "sources": [
@@ -29924,7 +29921,7 @@
       "Social"
      ],
      "searched": true,
-     "asked_at": "2026-12-07T20:05:49.805288+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -29998,16 +29995,15 @@
     "chatgpt": {
      "names": [
       "Amnon Electric",
-      "Tech Log Electrician",
-      "Chaim Electric Services",
-      "Pro Team Electrician",
-      "Or And Ziv Electricians 24 Hour Repairs"
+      "Ron Or Electrical Solutions",
+      "Erez Klein",
+      "NATI ELECTRICIAN SERVICE"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -30084,14 +30080,19 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Best Battery Life",
-      "Best Comfort for Long Wear"
+      "Sony WH-CH720N",
+      "JBL Live 670NC",
+      "Cleer Enduro ANC",
+      "Edifier W820NB Plus Gen 2",
+      "Sony ULT WEAR",
+      "Soundcore Q30",
+      "JBL Tune 770NC"
      ],
      "sources": [
       "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-12-07T20:05:49.805288+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -30142,15 +30143,16 @@
     "claude": {
      "names": [
       "Omnisend",
+      "MailerLite",
       "Klaviyo",
-      "Mailchimp",
-      "MailerLite"
+      "Drip"
      ],
      "sources": [
-      "Business sites"
+      "Business sites",
+      "Social"
      ],
      "searched": true,
-     "asked_at": "2026-12-07T20:05:49.805288+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -30198,19 +30200,20 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Crowne Plaza Tel Aviv City Center by IHG",
-      "InterContinental David Tel Aviv by IHG",
-      "Carlton Tel Aviv",
-      "Dan Tel Aviv Hotel",
-      "Vital Business Hotel",
-      "Center Chic Hotel"
+      "Mendeli Street Hotel",
+      "The Rothschild Hotel - Tel Aviv",
+      "Royal Beach Tel Aviv Hotel",
+      "Hotel B Berdichevsky",
+      "Allegro",
+      "INK Hotel",
+      "Crowne Plaza Tel Aviv City Centre"
      ],
      "sources": [
       "Business sites",
       "Tripadvisor"
      ],
      "searched": true,
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -30262,19 +30265,13 @@
     },
     "gemini": null,
     "claude": {
-     "names": [
-      "Averity",
-      "Clutch Talent",
-      "Motion Recruitment",
-      "Recruiting from Scratch",
-      "Eden Capital Careers"
-     ],
+     "names": [],
      "sources": [
       "Business sites",
       "Wikipedia"
      ],
      "searched": true,
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -30327,16 +30324,16 @@
     "gemini": null,
     "claude": {
      "names": [
-      "Best Overall: Google Data Analytics Professional Certificate",
-      "Free Online Resources",
-      "UK-Specific Apprenticeships"
+      "Google Data Analytics Professional Certificate (Coursera)",
+      "IBM Data Analyst Professional Certificate (Coursera)",
+      "DataCamp – Data Analyst in Python Track",
+      "Google Data Analytics Professional Certificate"
      ],
      "sources": [
-      "Business sites",
-      "Wikipedia"
+      "Business sites"
      ],
      "searched": true,
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     }
    }
   },
@@ -30477,19 +30474,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Coffee Shop 51",
+      "NORISH",
       "Nabi Yuna",
-      "Shneor Cafe",
-      "Monti",
-      "Xoho Cafe",
-      "Edmund Coffee"
+      "Coffee Lab",
+      "Bookworm",
+      "Cafelix",
+      "Nachmani"
      ],
      "sources": [
-      "Business sites",
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -34340,7 +34336,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34406,7 +34402,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34459,7 +34455,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34523,7 +34519,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34585,7 +34581,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34652,7 +34648,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34712,7 +34708,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34778,7 +34774,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34842,7 +34838,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -34900,7 +34896,7 @@
     },
     "perplexity": {
      "error": "HTTP 402: {\"error\":{\"message\":\"Insufficient credits. This account never purchased credits. Make sure your key is on the ",
-     "asked_at": "2026-12-09T21:33:49.916026+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "gemini": null,
     "claude": {
@@ -36767,20 +36763,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Emma-Jane Photography",
       "Lyndsey Goddard Photography",
-      "Jordanna Marston",
-      "Jessica Lily Photography",
-      "The Snapper",
-      "Kristian Leven Photography",
-      "Ian Kugler Photography",
-      "The Kensington Photographer"
+      "Kristian Leven",
+      "Paul Gapper Photography",
+      "Klara Sucharska",
+      "Soven Amatya",
+      "Francesca Brecciaroli"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [],
@@ -36878,18 +36872,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Dog Grooming Camden",
-      "Hair Of The Doggy",
-      "Bow Wow London",
+      "LATIN GROOMER",
+      "Off Cut Barkers, Dog Grooming",
+      "Groom by Tetiana at Groomer London",
+      "Pet Pavilion",
       "Pawlour Spa - Dog Groomers",
-      "Starpets London",
-      "Curracloe Dog Grooming Salon"
+      "Off Cut Barkers"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -36995,18 +36989,18 @@
    "engines": {
     "chatgpt": {
      "names": [
-      "Frank Harris & Co. Southbank & Waterloo",
-      "Dexters Estate Agent",
-      "Benham & Reeves - Kensington",
-      "Greater London Properties",
-      "Foxtons Balham",
-      "Daniel Cobb"
+      "Paramount Properties",
+      "Foxtons Estate Agents",
+      "Benham & Reeves",
+      "Hudsons",
+      "Cluttons",
+      "Marsh & Parsons"
      ],
      "sources": [
       "Google"
      ],
      "searched": true,
-     "asked_at": "2026-12-08T18:57:21.698765+00:00"
+     "asked_at": "2026-12-30T14:39:26.129022+00:00"
     },
     "chatgpt5": {
      "names": [
@@ -39032,5 +39026,5 @@
    }
   }
  ],
- "answers_total": 2367
+ "answers_total": 2407
 }
